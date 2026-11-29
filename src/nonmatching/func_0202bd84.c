@@ -157,8 +157,8 @@ void func_0202bd84(int param_1)
 LAB_0202be42:
   iVar6 = ((unsigned int)0x0202c09c);
   iVar9 = ((unsigned int)0x0202c098);
-  if (((*(uint *)(param_1 + ((unsigned int)0x0202c098)) & 2) != 0) &&
-     ((*(uint *)(param_1 + ((unsigned int)0x0202c098)) & 0x10) == 0)) {
+  if (!(((*(uint *)(param_1 + ((unsigned int)0x0202c098)) & 2) != 0) &&
+     ((*(uint *)(param_1 + ((unsigned int)0x0202c098)) & 0x10) == 0))) {} else {
     func_0x0209d404(iVar2,(int)(short)*(undefined4 *)(param_1 + ((unsigned int)0x0202c09c)));
     if ((*(uint *)(param_1 + iVar9) & 4) != 0) {
       func_0202b2b8(param_1,*(undefined4 *)(param_1 + iVar6 + 0x48));
@@ -292,16 +292,15 @@ LAB_0202c10c:
   }
   if (((*(short *)(param_1 + 0xab0) != 0xb) &&
       (uVar3 = *(uint *)(param_1 + ((unsigned int)0x0202c194)), (uVar3 & 1) != 0)) && ((uVar3 & 0x10) == 0)) {
-    if ((uVar3 & 4) == 0) {
-      func_02037b8c(iVar13,1);
-      sVar1 = *(short *)(iVar2 + 0x100);
-      uVar11 = 4;
-    }
-    else {
+    if (!((uVar3 & 4) == 0)) {
       func_02037800(iVar13,1,0);
       func_02037b8c(iVar13,0);
       sVar1 = *(short *)(iVar2 + 0x100);
       uVar11 = 1;
+    } else {
+      func_02037b8c(iVar13,1);
+      sVar1 = *(short *)(iVar2 + 0x100);
+      uVar11 = 4;
     }
     func_02037ba4(iVar13,(int)sVar1,1,uVar11);
     *(uint *)(param_1 + ((unsigned int)0x0202c194)) = *(uint *)(param_1 + ((unsigned int)0x0202c194)) & 0xfffffffe | 2;

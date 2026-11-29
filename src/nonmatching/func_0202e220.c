@@ -852,12 +852,7 @@ LAB_0202e672:
         iVar19 = *(int *)(*(int *)(iVar11 + 0x48) + 0xa8);
         pbVar1 = abStack_204 + iVar21;
         uVar20 = *(uint *)(iVar19 + (uint)*pbVar1 * 0x48);
-        if (uVar14 == 0) {
-          uVar20 = uVar20 & 0xfffffffd | 1;
-        }
-        else {
-          uVar20 = uVar20 | 3;
-        }
+        if (!(uVar14 == 0)) { uVar20 = uVar20 | 3; } else { uVar20 = uVar20 & 0xfffffffd | 1; }
         iVar21 = iVar21 + 1;
         *(uint *)(iVar19 + (uint)*pbVar1 * 0x48) = uVar20;
       } while (iVar21 < iVar17);

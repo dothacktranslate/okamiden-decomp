@@ -91,11 +91,11 @@ extern int func_0205e0c0();
 void func_0203e414(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  uint iVar2;
+  undefined4 local_70;
   int local_88;
   int local_90;
   int local_80;
-  undefined4 local_70;
+  uint iVar2;
   int local_60 [4];
   int local_38;
   int local_1c;

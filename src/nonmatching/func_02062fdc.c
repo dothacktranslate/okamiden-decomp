@@ -87,19 +87,14 @@ extern int LZCOUNT();
 uint func_02062fdc(int param_1,int param_2,uint param_3)
 
 {
-  int *piVar6;
+  uint uVar2;
+  bool bVar1;
   int iVar4;
   int *piVar5;
-  bool bVar1;
-  uint uVar2;
+  int *piVar6;
   int iVar3;
 
-  if (param_1 == 0) {
-    uVar2 = 0x10;
-  }
-  else {
-    uVar2 = param_1 + 0xfU & 0xfffffff0;
-  }
+  if (!(param_1 == 0)) { uVar2 = param_1 + 0xfU & 0xfffffff0; } else { uVar2 = 0x10; }
   if (((unsigned int)0x02063130) <= uVar2) {
     return 0;
   }
@@ -108,7 +103,9 @@ uint func_02062fdc(int param_1,int param_2,uint param_3)
     do {
       piVar6 = *(int **)(((unsigned int)0x02063140) + iVar3 * 4);
       if ((piVar6[2] != 0) && (uVar2 <= (uint)(piVar6[1] - *piVar6))) {
-        iVar4 = piVar6[1] - uVar2;
+        {
+            iVar4 = piVar6[1] - uVar2;
+        }
         piVar6[1] = iVar4;
         iVar3 = piVar6[5];
         goto LAB_020630a4;

@@ -93,11 +93,11 @@ undefined8 func_0201ef10(uint param_1,uint param_2)
   int iVar8;
   int iVar10;
   byte bVar12;
-  int iVar1;
   uint uVar3;
   uint uVar5;
   uint uVar7;
   uint uVar9;
+  int iVar1;
   bool bVar11;
 
   if (param_2 < ((unsigned int)0x0201f0a0)) {
@@ -123,7 +123,7 @@ undefined8 func_0201ef10(uint param_1,uint param_2)
       }
     }
     iVar10 = (int)uVar5 >> 1;
-    if (!(bool)((byte)uVar5 & 1)) {
+    if (!(!(bool)((byte)uVar5 & 1))) {} else {
       iVar10 = iVar10 + -1;
       iVar8 = (int)param_1 >> 0x1f;
       param_1 = param_1 << 1;
@@ -137,7 +137,7 @@ undefined8 func_0201ef10(uint param_1,uint param_2)
     do {
       iVar8 = (uVar2 + uVar7);
       if (iVar8 <= (int)uVar3) {
-        uVar7 = iVar8 + uVar2;
+        uVar7 = (uVar2 + iVar8);
         uVar3 = uVar3 - iVar8;
         uVar4 = uVar4 + uVar2;
       }
@@ -163,7 +163,7 @@ undefined8 func_0201ef10(uint param_1,uint param_2)
     uVar3 = uVar3 * 2 - ((int)uVar5 >> 0x1f);
     uVar5 = 0x40000000;
     do {
-      uVar9 = iVar8 + uVar5;
+      uVar9 = (uVar5 + iVar8);
       bVar11 = uVar3 <= uVar7;
       if (uVar7 == uVar3) {
         bVar11 = uVar6 <= uVar9;

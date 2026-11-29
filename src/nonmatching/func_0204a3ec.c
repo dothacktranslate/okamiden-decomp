@@ -177,21 +177,23 @@ undefined4 func_0204a3ec(int param_1)
 {
   undefined1 auStack_58 [64];
   int local_68;
-  char *local_70;
+  int iVar5;
   char *local_74;
   undefined1 auStack_7c [8];
   int local_80;
-  undefined4 uVar8;
   undefined *puVar7;
+  undefined4 uVar8;
+  char *local_70;
   int iVar6;
-  int iVar5;
   int iVar3;
   int iVar4;
   bool bVar2;
   char cVar1;
 
   bVar2 = true;
-  iVar3 = func_020499ac(param_1,&local_80);
+  {
+      iVar3 = func_020499ac(param_1,&local_80);
+  }
   iVar4 = func_020464b0(param_1,local_80 + 2);
   if (!(iVar4 == 0)) {
     iVar4 = func_020465d8(param_1,local_80 + 2);
@@ -218,7 +220,7 @@ undefined4 func_0204a3ec(int param_1)
   func_02046898(param_1,puVar7,uVar8);
   func_02046898(param_1,((unsigned int)0x0204a660),0x10);
   iVar6 = func_0204a77c(iVar3,iVar4,auStack_7c);
-  while (iVar6 != 0) {
+  while ((iVar6 != 0)) {
     iVar5 = iVar4 + 1;
     if (!((iVar5 <= 0xc) || (!bVar2))) {
       iVar6 = func_0204a77c(iVar3,iVar4 + 0xb,auStack_7c);
@@ -226,7 +228,7 @@ undefined4 func_0204a3ec(int param_1)
         func_02046898(param_1,((unsigned int)0x0204a664),5);
         iVar6 = func_0204a77c(iVar3,iVar4 + 0xb,auStack_7c);
         iVar4 = iVar5;
-        while (iVar6 != 0) {
+        for (; iVar6 != 0; ) {
           iVar6 = func_0204a77c(iVar3,iVar4 + 0xb,auStack_7c);
           iVar4 = iVar4 + 1;
         }

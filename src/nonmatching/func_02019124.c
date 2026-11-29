@@ -97,14 +97,14 @@ undefined4 func_02019124(int param_1,byte *param_2,undefined4 param_3)
   int iVar2;
   byte *pbVar8;
   int iVar10;
-  byte *pbVar12;
+  uint uVar9;
   byte *pbVar14;
   byte *pbVar16;
   ushort uVar1;
   uint uVar11;
   byte *pbVar5;
   undefined4 uVar7;
-  uint uVar9;
+  byte *pbVar12;
   int iVar3;
   byte *pbVar13;
   byte *pbVar15;

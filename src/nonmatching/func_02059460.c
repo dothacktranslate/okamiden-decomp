@@ -91,12 +91,12 @@ extern int func_02058c90();
 void func_02059460(int *param_1,undefined4 param_2,uint param_3,uint param_4,int param_5,int param_6)
 
 {
-  int iVar9;
+  int iVar4;
   int iVar2;
   int local_3c;
   int iVar6;
   int iVar7;
-  int iVar4;
+  int iVar9;
   uint uVar8;
   uint uVar3;
   uint uVar5;
@@ -111,7 +111,7 @@ void func_02059460(int *param_1,undefined4 param_2,uint param_3,uint param_4,int
   iVar4 = (int)((uint)*(byte *)(param_1 + 3) * 0x40) >> 3;
   local_3c = iVar4 * (((int)(local_2c + ((uint)((int)local_2c >> 2) >> 0x1d)) >> 3) * iVar7 +
                      ((int)(uVar8 + ((uint)((int)uVar8 >> 2) >> 0x1d)) >> 3)) + *param_1;
-  uVar5 = param_4 + param_6 + 7 & 0xfffffff8;
+  uVar5 = (param_6 + param_4) + 7 & 0xfffffff8;
   if ((int)uVar5 <= (int)local_2c) {
     return;
   }

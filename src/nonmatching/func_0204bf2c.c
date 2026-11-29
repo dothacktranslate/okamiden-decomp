@@ -100,9 +100,9 @@ void func_0204bf2c(int param_1,int param_2,int param_3)
   int iVar5;
   int *piVar6;
   int iVar7;
-  int iVar4;
   int iVar8;
   uint uVar9;
+  int iVar4;
   int iVar10;
 
   uVar9 = (uint)*(byte *)(param_2 + 0x49);
@@ -121,7 +121,7 @@ void func_0204bf2c(int param_1,int param_2,int param_3)
     }
     iVar10 = func_02052828(param_1,iVar4,1);
     iVar8 = 0;
-    if (0 < iVar4) {
+    if (!!(0 < iVar4)) {
       do {
         iVar7 = *(int *)(param_1 + 8) + iVar4 * -8;
         iVar1 = iVar8 * 8;

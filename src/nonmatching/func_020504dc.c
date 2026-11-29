@@ -94,17 +94,19 @@ extern int func_020501a4();
 int func_020504dc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
+  undefined4 uStack_1c;
+  uint local_20;
+  int iVar6;
+  int iVar5;
   int iVar1;
   undefined4 uVar2;
   int iVar3;
   uint uVar4;
-  int iVar5;
-  int iVar6;
-  uint local_20;
-  undefined4 uStack_1c;
 
   uStack_1c = param_4;
-  iVar5 = func_02047988(param_1,1,&local_20);
+  {
+      iVar5 = func_02047988(param_1,1,&local_20);
+  }
   uVar2 = func_02047aa8(param_1,2,1);
   iVar1 = func_020501a4(uVar2,local_20);
   uVar2 = func_02047aa8(param_1,3,iVar1);
@@ -112,10 +114,10 @@ int func_020504dc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   if (iVar1 <= 0) {
     iVar1 = 1;
   }
-  if (uVar4 > local_20) {
+  if (!(uVar4 > local_20)) {} else {
     uVar4 = local_20;
   }
-  if (iVar1 <= (int)uVar4) {
+  if (!(iVar1 <= (int)uVar4)) {} else {
     iVar6 = (uVar4 - iVar1) + 1;
     if (iVar1 + iVar6 <= (int)uVar4) {
       func_02047714(param_1,((unsigned int)0x020505bc));

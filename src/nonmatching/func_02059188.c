@@ -207,22 +207,23 @@ void func_02059188(int *param_1,int *param_2,undefined4 param_3,undefined4 param
     return;
   }
   uVar8 = puVar14[2] + uVar10 + 7;
-  if ((int)puVar14[2] < 1) {
+  if (!((int)puVar14[2] < 1)) {
+    puVar14[4] = puVar14[2] >> 3;
+  } else {
     puVar14[4] = 0;
   }
-  else {
-    puVar14[4] = puVar14[2] >> 3;
-  }
-  if (!((int)puVar14[3] < 1)) {
-    uVar13 = puVar14[3] >> 3;
-  } else {
+  if (!(!((int)puVar14[3] < 1))) {
     uVar13 = 0;
+  } else {
+    uVar13 = puVar14[3] >> 3;
   }
   uVar9 = uVar8 >> 3;
-  if (uVar5 <= uVar8 >> 3) {
+  if (!(uVar5 <= uVar8 >> 3)) {} else {
     uVar9 = uVar5;
   }
-  uVar8 = iVar12 + 7;
+  {
+      uVar8 = iVar12 + 7;
+  }
   uVar6 = puVar14[4];
   uVar5 = uVar8 >> 3;
   if (uVar7 <= uVar8 >> 3) {

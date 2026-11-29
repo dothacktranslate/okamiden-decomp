@@ -96,10 +96,10 @@ void func_0201ac10(undefined1 *param_1,int param_2,int param_3,undefined4 param_
   byte *pbVar8;
   int iVar4;
   uint uVar5;
-  byte *pbVar9;
+  int iVar11;
   int iVar7;
   int iVar10;
-  int iVar11;
+  byte *pbVar9;
   byte abStack_68 [64];
   undefined4 uStack_28;
 
@@ -139,7 +139,7 @@ void func_0201ac10(undefined1 *param_1,int param_2,int param_3,undefined4 param_
   }
   sVar3 = *(short *)(param_2 + 2) + *(short *)(param_3 + 2);
   *(short *)(param_1 + 2) = sVar3;
-  if (uVar5 != 0) {
+  if (!(uVar5 != 0)) {} else {
     pbVar9 = pbVar9 + -1;
     *pbVar9 = (byte)uVar5;
     sVar3 = *(short *)(param_1 + 2);
@@ -163,8 +163,8 @@ void func_0201ac10(undefined1 *param_1,int param_2,int param_3,undefined4 param_
   if (*pbVar9 == 5) {
     do {
       pbVar2 = pbVar2 + 1;
-      if (pbVar8 <= pbVar2) {
-        if ((pbVar9[-1] & 1) == 0) {
+      if (pbVar2 >= pbVar8) {
+        if (!((pbVar9[-1] & 1) == 0)) {} else {
           return;
         }
         break;

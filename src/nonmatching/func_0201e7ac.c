@@ -159,9 +159,9 @@ ulonglong func_0201e7ac(uint param_1,uint param_2,uint param_3,uint param_4)
 {
   uint uVar1;
   uint uVar2;
-  uint uVar6;
-  int extraout_r1;
   uint uVar4;
+  int extraout_r1;
+  uint uVar6;
   uint uVar5;
   uint uVar3;
   uint uVar7;

@@ -87,18 +87,18 @@ extern int LZCOUNT();
 ulonglong func_0201fbf4(uint param_1,uint param_2,uint param_3,uint param_4)
 
 {
-  longlong lVar1;
   bool bVar13;
-  int iVar12;
   uint uVar11;
-  int iVar10;
   uint uVar9;
-  uint uVar8;
   uint uVar7;
-  uint uVar6;
   uint uVar5;
-  uint uVar4;
   int iVar3;
+  longlong lVar1;
+  int iVar12;
+  int iVar10;
+  uint uVar8;
+  uint uVar6;
+  uint uVar4;
   ulonglong uVar2;
 
   uVar5 = param_2 ^ param_4;

@@ -93,11 +93,11 @@ void func_02002560(undefined4 param_1,undefined4 param_2,undefined4 param_3,int 
                  uint param_6,undefined4 *param_7)
 
 {
-  longlong lVar1;
-  int iVar7;
-  undefined4 uVar6;
   longlong lVar2;
+  int iVar7;
+  longlong lVar1;
   uint uVar5;
+  undefined4 uVar6;
   undefined4 *puVar3;
   bool bVar8;
   ulonglong uVar9;

@@ -99,13 +99,13 @@ undefined4 func_0205e67c(int *param_1,int *param_2)
   undefined4 uVar5;
   uint iVar4;
   ulonglong uVar6;
-  undefined4 local_40;
+  undefined4 local_28;
   undefined4 local_3c;
   int local_2c;
   int local_30;
   int local_34;
   int local_38;
-  undefined4 local_28;
+  undefined4 local_40;
   uint local_24;
   uint local_20;
 

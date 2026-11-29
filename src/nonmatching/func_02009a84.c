@@ -87,15 +87,15 @@ extern int LZCOUNT();
 undefined2 * func_02009a84(uint *param_1,uint param_2,int param_3)
 
 {
+  bool bVar7;
   undefined1 uVar1;
   uint *puVar2;
   uint *puVar3;
   uint uVar4;
   uint iVar5;
   bool bVar6;
-  bool bVar7;
 
-  if (param_3 == 0) {
+  if (!(param_3 == 0)) {} else {
     return param_1;
   }
   uVar1 = (undefined1)param_2;
@@ -134,7 +134,9 @@ undefined2 * func_02009a84(uint *param_1,uint param_2,int param_3)
     puVar2 = param_1;
     if (((uint)param_1 & 1) != 0) {
       param_3 = param_3 + -1;
-      puVar2 = (uint *)((int)param_1 + 1);
+      {
+          puVar2 = (uint *)((int)param_1 + 1);
+      }
       *(undefined1 *)param_1 = uVar1;
     }
     puVar3 = puVar2;
@@ -149,7 +151,7 @@ undefined2 * func_02009a84(uint *param_1,uint param_2,int param_3)
       puVar2 = puVar3 + 1;
       *puVar3 = uVar4;
     }
-    if (0x20 <= param_3) {
+    if (!(!(0x20 <= param_3))) {
       bVar7 = SBORROW4(param_3,0x20);
       param_3 = param_3 + -0x20;
       bVar6 = param_3 < 0;
@@ -170,8 +172,8 @@ undefined2 * func_02009a84(uint *param_1,uint param_2,int param_3)
         }
       } while (bVar6 == bVar7);
       param_3 = param_3 + 0x20;
-    }
-    while (3 < param_3) {
+    } else {}
+    for (; 3 < param_3; ) {
       iVar5 = param_3 + -4;
       bVar6 = 4 <= param_3;
       param_3 = iVar5;
@@ -183,7 +185,7 @@ undefined2 * func_02009a84(uint *param_1,uint param_2,int param_3)
     iVar5 = param_3 + -1;
     puVar3 = puVar2;
     if (1 <= param_3) {
-      puVar3 = (uint *)((int)puVar2 + 1);
+      puVar3 = (uint *)((int)(1 + puVar2));
       *(undefined1 *)puVar2 = uVar1;
       iVar5 = param_3 + -2;
       param_3 = param_3 + -1;

@@ -161,7 +161,6 @@ int func_02030f00(undefined4 *param_1,undefined4 *param_2,undefined4 *param_3,in
                  undefined4 *param_5,undefined4 param_6)
 
 {
-  undefined4 local_38;
   undefined4 local_30;
   undefined4 local_28;
   undefined4 local_20;
@@ -170,23 +169,26 @@ int func_02030f00(undefined4 *param_1,undefined4 *param_2,undefined4 *param_3,in
   undefined4 local_54;
   undefined4 local_4c;
   undefined4 local_44;
-  undefined4 local_3c;
+  undefined1 auStack_58 [4];
   undefined4 local_34;
   undefined4 local_2c;
   undefined4 local_24;
   undefined4 local_1c;
   int iVar1;
-  undefined1 auStack_58 [4];
-  undefined4 local_50;
+  undefined4 local_3c;
   undefined4 local_48;
+  undefined4 local_50;
   undefined4 local_40;
+  undefined4 local_38;
 
   local_1c = param_5[2];
-  local_20 = param_5[1];
+  {
+      local_20 = param_5[1];
+  }
   local_24 = *param_5;
   iStack_18 = param_4;
   iVar1 = func_02030c8c();
-  if (iVar1 == 0) {
+  if (!iVar1) {
     puVar2 = *(undefined4 **)(param_4 + 4);
     func_0x01ff99c8(&local_3c,*puVar2,puVar2[1],puVar2[2],param_5);
     func_0x01ff9a74(&local_3c);

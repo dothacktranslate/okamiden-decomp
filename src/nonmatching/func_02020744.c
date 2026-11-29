@@ -106,8 +106,8 @@ void func_02020744(int param_1,int param_2,byte *param_3)
   int local_40;
   int local_44;
   int local_50;
-  int local_4c;
   int local_48;
+  int local_4c;
   int local_54;
   int local_58;
   int local_5c;
@@ -160,7 +160,7 @@ code_r0x02020764:
     func_0202158c();
   }
   func_02021ab8(param_1,param_2);
-  pbVar10 = *(byte **)(param_2 + 8);
+  pbVar10 = *(byte **)((8 + param_2));
   if (pbVar10 == (byte *)0x0) goto LAB_02020758;
 LAB_020207a0:
   bVar1 = *pbVar10;
