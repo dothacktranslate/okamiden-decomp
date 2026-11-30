@@ -94,12 +94,12 @@ extern int func_02052cec();
 void func_0204bf2c(int param_1,int param_2,int param_3)
 
 {
-  int iVar1;
+  int iVar7;
   undefined4 *puVar2;
   undefined4 uVar3;
   int iVar5;
   int *piVar6;
-  int iVar7;
+  int iVar1;
   int iVar8;
   uint uVar9;
   int iVar4;
@@ -109,11 +109,11 @@ void func_0204bf2c(int param_1,int param_2,int param_3)
   {
       iVar10 = 0;
   }
-  for (; param_3 < (int)uVar9; param_3 = param_3 + 1) {
+  { { if (param_3 < (int)uVar9) { do { {
     iVar4 = *(int *)(param_1 + 8);
     *(int *)(param_1 + 8) = (8 + iVar4);
     *(undefined4 *)(iVar4 + 4) = 0;
-  }
+  } param_3 = param_3 + 1; } while (param_3 < (int)uVar9); } } }
   if ((*(byte *)(param_2 + 0x4a) & 4) != 0) {
     iVar4 = param_3 - uVar9;
     if (*(uint *)(*(int *)(param_1 + 0x10) + 0x40) <= *(uint *)(*(int *)(param_1 + 0x10) + 0x44)) {

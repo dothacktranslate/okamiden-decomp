@@ -100,14 +100,14 @@ func_02030b74(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined
   undefined1 auStack_74 [12];
   undefined1 auStack_20 [12];
   undefined1 auStack_5c [12];
-  undefined1 auStack_50 [12];
-  undefined1 auStack_44 [12];
   undefined1 auStack_38 [12];
+  undefined1 auStack_44 [12];
+  undefined1 auStack_50 [12];
   undefined1 auStack_2c [12];
   undefined1 auStack_68 [12];
-  int extraout_r1;
   int extraout_r1_00;
   int extraout_r1_01;
+  int extraout_r1;
   undefined1 auStack_98 [12];
   undefined1 auStack_8c [12];
   undefined1 auStack_80 [12];
@@ -131,9 +131,9 @@ func_02030b74(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined
   func_0x01ff9bf0(auStack_74,auStack_20,auStack_2c);
   func_0x01ff9c94(auStack_20,auStack_74);
   func_0x01ff9bc4(param_4,auStack_20);
-  if (extraout_r1_00 < 0) {
+  { int okm_condition = !!(extraout_r1_00 < 0); if (okm_condition) { {
     return 2;
-  }
+  } } }
   func_0x01ff9d2c(auStack_80,param_1,param_3);
   func_0x01ff9c94(auStack_20,auStack_80);
   func_0x01ff9d2c(auStack_8c,param_5,param_1);
@@ -141,7 +141,7 @@ func_02030b74(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined
   func_0x01ff9bf0(auStack_98,auStack_20,auStack_2c);
   func_0x01ff9c94(auStack_20,auStack_98);
   func_0x01ff9bc4(param_4,auStack_20);
-  if (0 > extraout_r1_01) {
+  if (!(0 > extraout_r1_01)) {} else {
     return 3;
   }
   return 0;

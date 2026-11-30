@@ -107,10 +107,10 @@ int func_02015ce0(uint param_1,uint param_2)
         uVar2 = iVar1 + uVar3;
       } while (uVar2 < 4); } }
     }
-    while ((uVar3 = *(uint *)(param_1 + iVar1), uVar3 == *(uint *)(param_2 + iVar1) &&
-           (((uVar3 & ((unsigned int)0x7f7f7f7f)) + ((unsigned int)0x7f7f7f7f) | uVar3 | ((unsigned int)0x7f7f7f7f)) == 0xffffffff))) {
+    for (;;) { if (!((uVar3 = *(uint *)(param_1 + iVar1), uVar3 == *(uint *)(param_2 + iVar1) &&
+           (((uVar3 & ((unsigned int)0x7f7f7f7f)) + ((unsigned int)0x7f7f7f7f) | uVar3 | ((unsigned int)0x7f7f7f7f)) == 0xffffffff)))) break; {
       iVar1 = iVar1 + 4;
-    }
+    } }
   }
   while( true ) {
     uVar3 = (uint)*(byte *)(param_1 + iVar1);

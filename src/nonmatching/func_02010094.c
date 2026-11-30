@@ -155,20 +155,20 @@ extern int func_02008b80();
 void func_02010094(int *param_1,int param_2,int param_3,int param_4)
 
 {
-  int iVar1;
   int iVar3;
   int iVar2;
+  int iVar1;
 
   if (param_1 != (int *)0x0) {
     *(int *)(param_2 + 8) = param_3;
     func_02008b6c();
     iVar3 = *param_1;
     iVar2 = 0;
-    while (((iVar1 = iVar3, iVar1 != 0 && ((param_4 != 0 || (*(int *)(iVar1 + 8) <= param_3)))) &&
-           ((param_4 != 1 || (*(int *)(iVar1 + 8) < param_3))))) {
+    for (;;) { if (!(((iVar1 = iVar3, iVar1 != 0 && ((param_4 != 0 || (*(int *)(iVar1 + 8) <= param_3)))) &&
+           ((param_4 != 1 || (*(int *)(iVar1 + 8) < param_3)))))) break; {
       iVar3 = *(int *)(iVar1 + 0xc);
       iVar2 = iVar1;
-    }
+    } }
     if (!(iVar1 == 0)) {
       *(int *)(param_2 + 0xc) = iVar1;
     } else {

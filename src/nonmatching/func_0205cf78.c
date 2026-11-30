@@ -154,16 +154,15 @@ extern int func_0205e008();
 void func_0205cf78(int param_1,undefined4 param_2,int param_3)
 
 {
-  uint uVar1;
-  unsigned char cVar2;
   bool bVar3;
+  unsigned char cVar2;
+  uint uVar1;
 
-  if (*(int *)(param_1 + 0x20) == 0) {
-    cVar2 = '\0';
-  }
-  else {
+  { int okm_condition = !!(!(*(int *)(param_1 + 0x20) == 0)); if (okm_condition) { {
     cVar2 = *(char *)(param_1 + 0x91);
-  }
+  } } else { {
+    cVar2 = '\0';
+  } } }
   if (cVar2 == '\x01') {
     *(unsigned short *)(param_1 + 8) = *(uint *)(param_1 + 8) & 0xffffffbf;
     (**(code **)(param_1 + 0x20))(param_1);

@@ -91,14 +91,16 @@ void func_02018f00(char *param_1,char *param_2,int param_3)
 
   do {
     pcVar1 = param_1;
-    param_1 = pcVar1 + 1;
+    {
+        param_1 = pcVar1 + 1;
+    }
   } while (*pcVar1 != '\0');
-  for (; param_3 != 0; param_3 = param_3 + -1) {
+  { { if (param_3 != 0) { do { {
     *pcVar1 = *param_2;
     { int okm_condition = !!(*pcVar1 == '\0'); if (okm_condition) { break; } }
     pcVar1 = pcVar1 + 1;
     param_2 = param_2 + 1;
-  }
+  } param_3 = param_3 + -1; } while (param_3 != 0); } } }
   *pcVar1 = '\0';
   return;
 }

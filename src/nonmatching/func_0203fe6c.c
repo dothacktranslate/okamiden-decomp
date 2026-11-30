@@ -132,8 +132,8 @@ void func_0203fe6c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
 
   iVar3 = (*(unsigned int *)0x0204016c);
   *(undefined2 *)(param_1 + 0x86) = 0;
-  if ((((*(uint *)(*(unsigned int *)0x02040170) & 1) == 0) || ((*(uint *)(param_1 + 0xc) & 0x20000000) != 0)) &&
-     ((*(uint *)(iVar3 + 0x124) & 0x40000) == 0)) {
+  { int okm_condition = !!(!((((*(uint *)(*(unsigned int *)0x02040170) & 1) == 0) || ((*(uint *)(param_1 + 0xc) & 0x20000000) != 0)) &&
+     ((*(uint *)(iVar3 + 0x124) & 0x40000) == 0))); if (okm_condition) { {} } else { {
     {
         uStack_18 = param_4;
     }
@@ -244,6 +244,6 @@ void func_0203fe6c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
       local_9c = 1;
       func_0205e0c0(0x12,&local_9c);
     }
-  }
+  } } }
   return;
 }

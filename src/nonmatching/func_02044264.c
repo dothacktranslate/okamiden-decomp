@@ -34,14 +34,19 @@ void func_02044264(int param_1,int param_2)
   { int okm16_test_0 = !(
 ((unsigned int)0x00100010) < iVar2
 ); if (okm16_test_0) {
-if (iVar2 < ((unsigned int)0x00100010)) {
+{ int okm16_test_1 = !(
+iVar2 < ((unsigned int)0x00100010)
+); if (okm16_test_1) {
+{
+    unaff_r6 = 1;
+  }
+} else {
+{
     if (iVar2 == 0x10) {
       unaff_r6 = 0;
     }
   }
-  else {
-    unaff_r6 = 1;
-  }
+} }
 } else {
 {
     { if (!(((unsigned int)0x00100010) + 0x100000 < iVar2)) { if (iVar2 == ((unsigned int)0x00100010) + 0x100000) {

@@ -100,7 +100,7 @@ undefined8 func_0201ef10(uint param_1,uint param_2)
   int iVar1;
   bool bVar11;
 
-  if (param_2 < ((unsigned int)0x0201f0a0)) {
+  if (!(param_2 < ((unsigned int)0x0201f0a0))) {} else {
     {
         uVar5 = param_2 >> 0x14;
     }
@@ -185,7 +185,7 @@ undefined8 func_0201ef10(uint param_1,uint param_2)
     if (uVar3 == 0 && uVar6 == 0) {
       uVar2 = uVar2 & 0xfffffffe;
     }
-    bVar12 = (byte)uVar2 & 1;
+    bVar12 = (byte)(1 & uVar2);
     uVar5 = (uint)((byte)uVar4 & 1) << 0x1f | uVar2 >> 1;
     return CONCAT44((uVar4 >> 1) + (uint)CARRY4(uVar5,(uint)bVar12) + 0x1ff00000 + iVar10 * 0x100000
                     ,uVar5 + bVar12);

@@ -65,7 +65,7 @@ void func_02045428(int param_1)
       uVar2 = func_02057df8(iVar7,0x80,*(undefined4 *)(iVar6 + 0x34),puVar11,iVar6 + 0x14,0,
                            (*(uint *)(iVar6 + 0xc) & 0x20000) != 0);
       iVar6 = (int)*(short *)(iVar6 + 0x30);
-      if (uVar2 != 0) {
+      if (0 != uVar2) {
         do {
           uVar4 = *(uint *)(iVar7 + uVar12 * 8);
           uVar3 = uVar4 & ((unsigned int)0x01ff0000);
@@ -78,11 +78,12 @@ void func_02045428(int param_1)
           if (0xbf < uVar4) {
             uVar4 = uVar4 | 0xffffff00;
           }
-          if (!((*(uint *)(iVar7 + uVar12 * 8) & 0x300) == 0)) {
+          { int okm_condition; { int okm17_tmp_38 = (!!(!((*(uint *)(iVar7 + uVar12 * 8) & 0x300) == 0))
+); okm_condition = okm17_tmp_38; } if (okm_condition) { {
             func_02058750(uVar3,uVar4,iVar6,iVar7 + uVar12 * 8);
-          } else {
+          } } else { {
             func_02058508(uVar3,uVar4,iVar6,iVar7 + uVar12 * 8,iVar8 + iVar5 + 0xc,uVar9,uVar10);
-          }
+          } } }
           iVar6 = (iVar6 + -1) * 0x10000 >> 0x10;
           uVar3 = uVar12 + 1;
           uVar12 = uVar3 & 0xffff;

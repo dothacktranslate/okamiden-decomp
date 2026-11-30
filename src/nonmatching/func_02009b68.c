@@ -117,7 +117,17 @@ void func_02009b68(ushort *param_1,ushort *param_2,uint param_3)
   }
   if ((((uint)param_2 ^ (uint)param_1) & 1) == 0) {
     puVar3 = param_2;
-    if ((((uint)param_2 ^ (uint)param_1) & 2) == 0) {
+    { if (!((((uint)param_2 ^ (uint)param_1) & 2) == 0)) { if ((param_3 & 0xfffffffe) != 0) {
+      puVar4 = param_1;
+      puVar6 = param_2;
+      do {
+        param_1 = puVar4 + 1;
+        puVar3 = puVar6 + 1;
+        *puVar6 = *puVar4;
+        puVar4 = param_1;
+        puVar6 = puVar3;
+      } while (puVar3 < (ushort *)((param_3 & 0xfffffffe) + (int)param_2));
+    } } else { {
       if (2 <= param_3) {
         puVar4 = param_1;
         puVar6 = param_2;
@@ -150,18 +160,7 @@ void func_02009b68(ushort *param_1,ushort *param_2,uint param_3)
           *puVar6 = *puVar4;
         }
       }
-    }
-    else if ((param_3 & 0xfffffffe) != 0) {
-      puVar4 = param_1;
-      puVar6 = param_2;
-      do {
-        param_1 = puVar4 + 1;
-        puVar3 = puVar6 + 1;
-        *puVar6 = *puVar4;
-        puVar4 = param_1;
-        puVar6 = puVar3;
-      } while (puVar3 < (ushort *)((param_3 & 0xfffffffe) + (int)param_2));
-    }
+    } } }
     if ((param_3 & 1) != 0) {
       *puVar3 = *puVar3 & 0xff00 | *param_1 & 0xff;
       return;

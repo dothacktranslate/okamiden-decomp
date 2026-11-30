@@ -102,7 +102,9 @@ void func_02040f74(int param_1)
   int iVar5;
   int *piVar6;
 
-  iVar2 = ((unsigned int)0x02041028);
+  {
+      iVar2 = ((unsigned int)0x02041028);
+  }
   if ((*(uint *)(param_1 + 0x18) & 4) == 0) {
     iVar3 = *(int *)(param_1 + 0x30);
     bVar1 = true;
@@ -136,13 +138,12 @@ void func_02040f74(int param_1)
     }
   }
   if ((*(uint *)(param_1 + 0x18) & 1) == 0) {
-    for (piVar6 = *(int **)(param_1 + 0x10); piVar6 != (int *)(param_1 + 0x10);
-        piVar6 = (int *)*piVar6) {
+    { piVar6 = *(int **)(param_1 + 0x10); { if (piVar6 != (int *)(param_1 + 0x10)) { do { {
       if ((piVar6[2] & 1U) != 0) {
         func_0205bccc();
         (**(code **)(piVar6[-1] + 0x10))();
       }
-    }
+    } piVar6 = (int *)*piVar6; } while (piVar6 != (int *)(param_1 + 0x10)); } } }
   }
   return;
 }

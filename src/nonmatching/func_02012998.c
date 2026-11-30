@@ -163,36 +163,36 @@ bool func_02012998(int param_1,int *param_2,int param_3,int param_4,int *param_5
 
 {
   ushort uVar3;
-  int local_30;
-  uint local_5c;
-  int iVar22;
-  int iVar18;
-  short sVar6;
-  int local_34;
-  int iVar10;
-  ushort uVar2;
-  int iVar14;
-  uint local_60;
-  int iVar21;
-  int iVar17;
-  uint uVar13;
-  undefined2 uVar9;
-  short sVar5;
-  uint iVar1;
+  short sVar7;
+  undefined2 *puVar11;
+  int iVar15;
+  uint uVar19;
+  bool bVar23;
+  int local_3c;
+  int local_2c;
+  short sVar4;
+  undefined2 uVar8;
+  int iVar12;
+  bool bVar24;
+  int iVar20;
   int local_38;
   int iVar16;
-  int iVar20;
-  bool bVar24;
-  int iVar12;
-  undefined2 uVar8;
-  short sVar4;
-  int local_2c;
-  int local_3c;
-  bool bVar23;
-  uint uVar19;
-  int iVar15;
-  undefined2 *puVar11;
-  short sVar7;
+  uint iVar1;
+  short sVar5;
+  undefined2 uVar9;
+  uint uVar13;
+  int iVar17;
+  int iVar21;
+  uint local_60;
+  int iVar14;
+  ushort uVar2;
+  int iVar10;
+  int local_34;
+  short sVar6;
+  int iVar18;
+  int iVar22;
+  uint local_5c;
+  int local_30;
 
   local_60 = 0;
   {
@@ -211,7 +211,7 @@ bool func_02012998(int param_1,int *param_2,int param_3,int param_4,int *param_5
         iVar1 = iVar12 - param_3;
     }
     bVar23 = iVar12 == param_3;
-    if (iVar12 <= param_3) {
+    if (!(iVar12 <= param_3)) {} else {
       bVar24 = SBORROW4(local_38,param_4);
       iVar1 = local_38 - param_4;
       bVar23 = local_38 == param_4;

@@ -94,16 +94,16 @@ extern int func_0200c8e0();
 int func_0200bbc8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  int *piVar1;
   int *piVar2;
-  undefined4 uVar3;
   uint uVar4;
-  int iVar5;
   int *piVar6;
-  bool bVar7;
   undefined1 auStack_70 [8];
-  int local_68;
   undefined4 uStack_28;
+  int *piVar1;
+  undefined4 uVar3;
+  int iVar5;
+  bool bVar7;
+  int local_68;
 
   iVar5 = 0;
   uStack_28 = param_4;
@@ -118,7 +118,7 @@ int func_0200bbc8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
     do {
       piVar6 = (int *)*piVar2;
       { int okm_condition = !!((((piVar2[3] & 2U) != 0) && ((piVar2[3] & 0x40U) == 0)) &&
-         (func_0200b74c(piVar2,3), piVar6 == (int *)0x0)); if (okm_condition) { {
+         (func_0200b74c(piVar2,3), piVar6 == (int *)0x0)); if (okm_condition != 0) { {
         piVar6 = *(int **)(param_1 + 8);
       } } }
       piVar2 = piVar6;

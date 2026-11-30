@@ -152,10 +152,10 @@ undefined4 func_0200fe3c(int param_1,int param_2,int param_3,int param_4)
     iVar3 = ((unsigned int)0x02010030);
     (*(unsigned int *)0x02010034) = (*(unsigned int *)0x02010034) | 1;
     iVar4 = func_0200fa00(*(undefined4 *)(iVar3 + 0x14));
-    while (iVar4 != 0) {
+    for (;;) { if (!(iVar4 != 0)) break; {
       func_02008be8(uVar1);
       iVar4 = func_0200fa00(*(undefined4 *)(iVar3 + 0x14));
-    }
+    } }
   }
   return 1;
 }

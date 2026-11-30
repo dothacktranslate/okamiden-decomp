@@ -119,12 +119,11 @@ int func_0204d968(int param_1)
     *(undefined4 *)(param_1 + 0x24) = *(undefined4 *)(iVar2 + 8);
     func_0204d744(param_1,iVar2);
     iVar1 = *(byte *)(iVar2 + 7) - 1;
-    if (*(char *)(iVar2 + 6) == '\0') {
-      iVar2 = iVar1 * 4 + 0x18;
-    }
-    else {
+    { int okm_condition = !!(!(*(char *)((6 + iVar2)) == '\0')); if (okm_condition) { {
       iVar2 = iVar1 * 8 + 0x1c;
-    }
+    } } else { {
+      iVar2 = iVar1 * 4 + 0x18;
+    } } }
     return iVar2;
   case 7:
     break;

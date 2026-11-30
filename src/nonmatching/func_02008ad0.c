@@ -95,12 +95,11 @@ undefined4 func_02008ad0(int param_1,int param_2,int param_3)
     if (param_3 < 0) {
       param_3 = param_3 + 0x107;
     }
-    if (*(short *)(param_1 + 0x12) < param_3) {
-      uVar1 = 2;
-    }
-    else {
+    { int okm_condition = !!(!(*(short *)(param_1 + 0x12) < param_3)); if (okm_condition) { {
       uVar1 = 1;
-    }
+    } } else { {
+      uVar1 = 2;
+    } } }
     return uVar1;
   }
   return 0;

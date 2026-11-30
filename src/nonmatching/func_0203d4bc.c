@@ -99,9 +99,9 @@ undefined4 func_0203d4bc(int param_1)
     }
     iVar1 = func_0203d410(param_1,*(undefined4 *)(param_1 + 0x18),*(int *)(param_1 + 0xc),
                          *(undefined4 *)(param_1 + 0x28));
-    if (iVar1 == 0) {
+    { int okm_condition = !!(!(iVar1 == 0)); if (okm_condition) { {} } else { {
       return 0;
-    }
+    } } }
   }
   *(uint *)(param_1 + 0x30) = *(unsigned short *)(param_1 + 0x30) & 0xfffffffe;
   return 1;

@@ -591,3 +591,4 @@ src/main/func_02009884.c	-O3 -interworking
 src/main/func_02032154.c	-O1,p -interworking
 src/main/func_0205e2b0.c	-O2,p -interworking
 src/main/func_0206907c.c	-O2 -interworking
+src/main/func_020365a8.c	-O2 -interworking

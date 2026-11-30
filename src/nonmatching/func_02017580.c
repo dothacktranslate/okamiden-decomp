@@ -169,22 +169,6 @@ char * func_02017580(uint param_1,undefined4 param_2,int param_3,undefined4 para
                    undefined4 param_5,undefined4 param_6,int param_7)
 
 {
-  char cVar1;
-  int iVar2;
-  char *pcVar3;
-  char *pcVar4;
-  char *pcVar5;
-  char *pcVar6;
-  char *pcVar7;
-  char cVar8;
-  char *pcVar9;
-  char cVar10;
-  uint uVar11;
-  int iVar12;
-  uint uVar13;
-  char *pcVar14;
-  char *pcVar15;
-  uint uVar16;
   undefined1 uVar17;
   undefined8 uVar18;
   undefined1 auStack_70 [2];
@@ -201,6 +185,22 @@ char * func_02017580(uint param_1,undefined4 param_2,int param_3,undefined4 para
   undefined4 local_c;
   int local_8;
   undefined4 uStack_4;
+  char cVar1;
+  int iVar2;
+  char *pcVar3;
+  char *pcVar4;
+  char *pcVar5;
+  char *pcVar6;
+  char *pcVar7;
+  char cVar8;
+  char *pcVar9;
+  char cVar10;
+  uint uVar11;
+  int iVar12;
+  uint uVar13;
+  char *pcVar14;
+  char *pcVar15;
+  uint uVar16;
 
   (*(unsigned char *)((unsigned char *)&uStack_4 + 3)) = (char)((uint)param_4 >> 0x18);
   cVar8 = (*(unsigned char *)((unsigned char *)&uStack_4 + 3));
@@ -338,7 +338,7 @@ char * func_02017580(uint param_1,undefined4 param_2,int param_3,undefined4 para
   }
   *pcVar14 = cVar10;
   uVar11 = param_7 * 4 + 0xb;
-  for (iVar12 = param_7; 0 < iVar12; iVar12 = iVar12 + -1) {
+  { iVar12 = param_7; { if (0 < iVar12) { do { {
     if ((int)uVar11 < 0x40) {
       uVar13 = 7 - (uVar11 & 7);
       uVar16 = (int)(uint)*(byte *)((int)&local_10 + ((int)uVar11 >> 3)) >> (uVar13 & 0xff) & 0xff;
@@ -363,7 +363,7 @@ char * func_02017580(uint param_1,undefined4 param_2,int param_3,undefined4 para
     pcVar14 = pcVar14 + -1;
     *pcVar14 = cVar10;
     uVar11 = uVar11 - 4;
-  }
+  } iVar12 = iVar12 + -1; } while (0 < iVar12); } } }
   uVar17 = param_7 == 0 && cVar8 == '\0';
   if (param_7 != 0 || cVar8 != '\0') {
     pcVar14 = pcVar14 + -1;

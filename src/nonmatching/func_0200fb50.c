@@ -231,10 +231,10 @@ void func_0200fb50(ushort param_1,ushort param_2,ushort param_3)
   iVar11 = func_02010078();
   iVar13 = func_0200fa30(&local_28,&local_2c);
   uVar9 = ((unsigned int)0x00051d23);
-  while (iVar13) {
+  { if (iVar13) { do {
     func_02008be8(uVar9);
     iVar13 = func_0200fa30(&local_28,&local_2c);
-  }
+  } while (iVar13); } }
   iVar13 = func_0200f924(2,0);
   uVar9 = ((unsigned int)0x00051d23);
   { if (iVar13) { do {

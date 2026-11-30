@@ -169,13 +169,13 @@ void func_0205a68c(int param_1,int param_2,int param_3,int param_4,undefined4 pa
 {
   int iVar1;
   int iVar2;
-  int iVar3;
-  int iVar4;
   int iVar5;
+  int iVar4;
+  int iVar3;
 
   iVar3 = *(signed char *)(param_1 + 0xc) + (int)*(char *)(**(int **)(param_1 + 4) + 1);
   iVar2 = 0;
-  if (param_7 == 0) {
+  if (!(param_7 == 0)) {} else {
     return;
   }
   do {

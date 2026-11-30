@@ -100,11 +100,11 @@ undefined4 func_02051788(undefined4 param_1)
 
 {
   char cVar1;
-  undefined1 *puVar2;
   char *pcVar3;
   int iVar4;
   int iVar5;
   undefined4 local_12c;
+  undefined1 *puVar2;
   undefined1 *puVar7;
   int local_1144;
   undefined1 **local_1140 [1027];

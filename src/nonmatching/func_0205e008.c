@@ -92,17 +92,19 @@ extern int func_0205e0c0();
 void func_0205e008(undefined2 *param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  sbyte *puVar1;
-  int iVar2;
   uint uVar3;
+  int iVar2;
+  sbyte *puVar1;
 
   puVar1 = ((unsigned int)0x0205e0b0);
   if (0x100 <= param_2) {
-    if ((*(unsigned int *)0x0205e0b0) != 0xffffffff) {
+    { int okm_condition = !!(!((*(unsigned int *)0x0205e0b0) != 0xffffffff)); if (okm_condition) { {} } else { {
       func_0205df8c();
       iVar2 = ((unsigned int)0x01fffb80);
       *(undefined4 *)(((unsigned int)0x01fffb80) + 4) = 1;
-      uVar3 = *puVar1;
+      {
+          uVar3 = *puVar1;
+      }
       if (*(int *)(iVar2 + 8) != 0) {
         if (3 < uVar3) {
           uVar3 = 0xffffffff;
@@ -115,7 +117,7 @@ void func_0205e008(undefined2 *param_1,uint param_2,undefined4 param_3,undefined
       }
       func_02009584(uVar3,param_1,param_2,((unsigned int)0x0205e0bc),((unsigned int)0x01fffb84));
       return;
-    }
+    } } }
   }
   func_0205e0c0(*param_1,param_1 + 1,(param_2 >> 2) - 1,param_4,param_4);
   return;

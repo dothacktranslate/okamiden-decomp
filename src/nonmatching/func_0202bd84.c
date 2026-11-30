@@ -112,13 +112,13 @@ void func_0202bd84(int param_1)
   int iVar6;
   uint uVar7;
   int iVar8;
-  int extraout_r1;
+  uint local_34;
   int iVar9;
   ushort *puVar10;
   undefined4 uVar11;
   short *psVar12;
   int iVar13;
-  uint local_34;
+  int extraout_r1;
   int local_38;
   int iVar14;
   int local_30;

@@ -101,7 +101,7 @@ void func_02018db8(uint *param_1,uint *param_2)
       if ((char)uVar5 == '\0') {
         return;
       }
-      { iVar4 = 3 - uVar3; { if (iVar4 != 0) { do { {
+      { iVar4 = 3 - uVar3; { if (!(iVar4 == 0)) { do { {
         param_2 = (uint *)((int)param_2 + 1);
         cVar1 = *(char *)param_2;
         param_1 = (uint *)((int)param_1 + 1);
@@ -124,7 +124,7 @@ void func_02018db8(uint *param_1,uint *param_2)
         *puVar2 = uVar5;
         param_2 = param_2 + 1;
         uVar5 = *param_2;
-      } while ((uVar5 + iVar4 & ~uVar5 & uVar3) == 0);
+      } while ((uVar5 + iVar4 & ~(uVar3 & uVar5)) == 0);
       param_1 = param_1 + 2;
     }
   }

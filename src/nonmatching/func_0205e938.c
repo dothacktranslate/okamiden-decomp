@@ -120,14 +120,16 @@ undefined4 func_0205e938(int param_1,int param_2,int *param_3,int *param_4)
       iVar3 = func_020028c0((param_1 - local_28) * 0x1000,(local_30 - local_28) * 0x1000);
   }
   iVar7 = local_34 - local_2c;
-  iVar7 = func_020028c0(((local_2c + param_2) + -0xbf) * 0x1000,iVar7 * -0x1000);
+  iVar7 = func_020028c0((((param_2 + local_2c)) + -0xbf) * 0x1000,iVar7 * -0x1000);
   if (-2 <= iVar3 && -2 <= iVar7) {
     iVar5 = iVar3;
     if (iVar3 <= 0x1000) {
       iVar5 = iVar7;
     }
     if (iVar5 <= 0x1000) {
-      uVar6 = 0;
+      {
+          uVar6 = 0;
+      }
       goto LAB_0205e9d0;
     }
   }
@@ -145,7 +147,7 @@ LAB_0205e9d0:
   iVar10 = piVar4[0xd] + ((uint)lVar1 >> 0xc | (int)((ulonglong)lVar1 >> 0x20) << 0x14);
   lVar1 = (longlong)piVar4[2] * (longlong)iVar3 + (longlong)iVar7 * (longlong)piVar4[6];
   iVar3 = piVar4[0xe] + ((uint)lVar1 >> 0xc | (int)((ulonglong)lVar1 >> 0x20) << 0x14);
-  if (param_4 != (int *)0x0) {
+  if (!(param_4 != (int *)0x0)) {} else {
     local_48 = iVar10 + piVar4[9];
     local_44 = ((iVar8 + piVar4))[8];
     unaff_r9 = iVar3 + piVar4[10];
@@ -178,8 +180,7 @@ LAB_0205e9d0:
     *param_4 = iVar7 * local_44 + iVar3 * ((int)local_44 >> 0x1f) + (int)((ulonglong)lVar1 >> 0x20)
                + (uint)(0x7fffffff < (uint)lVar1);
     lVar1 = (ulonglong)unaff_r9 * (uVar13 & 0xffffffff);
-    param_4[1] = iVar7 * local_48 +
-                 iVar3 * ((int)local_48 >> 0x1f) + (int)((ulonglong)lVar2 >> 0x20) +
+    param_4[1] = iVar7 * (iVar3 + local_48) * ((int)local_48 >> 0x1f) + (int)((ulonglong)lVar2 >> 0x20) +
                  (uint)(0x7fffffff < (uint)lVar2);
     param_4[2] = iVar7 * unaff_r9 +
                  iVar3 * ((int)unaff_r9 >> 0x1f) + (int)((ulonglong)lVar1 >> 0x20) +

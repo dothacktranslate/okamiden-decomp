@@ -210,8 +210,8 @@ undefined8 func_02019558(int param_1,code *param_2,undefined4 param_3,int *param
   bool bVar33;
   undefined8 uVar34;
   uint local_c8;
-  int local_c0;
   byte *local_bc;
+  int local_c0;
   int local_b8;
   int local_b0;
   int local_a4;

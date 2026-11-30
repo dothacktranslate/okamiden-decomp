@@ -103,23 +103,23 @@ func_020342f4(undefined4 *param_1,int param_2,int param_3,undefined4 *param_4,un
             int param_6,char param_7)
 
 {
-  int iVar1;
-  int iVar2;
-  int iVar3;
-  int iVar4;
-  int iVar5;
-  int iVar6;
-  int iVar7;
-  uint uVar8;
-  int local_178;
-  undefined1 auStack_140 [12];
-  undefined1 auStack_134 [12];
-  undefined1 auStack_128 [12];
-  undefined1 auStack_11c [12];
-  undefined4 local_110;
-  undefined4 local_10c;
-  undefined4 local_108;
   int aiStack_104 [60];
+  undefined4 local_108;
+  undefined4 local_10c;
+  undefined4 local_110;
+  undefined1 auStack_11c [12];
+  undefined1 auStack_128 [12];
+  undefined1 auStack_134 [12];
+  undefined1 auStack_140 [12];
+  int local_178;
+  uint uVar8;
+  int iVar7;
+  int iVar6;
+  int iVar5;
+  int iVar4;
+  int iVar3;
+  int iVar2;
+  int iVar1;
 
   iVar6 = 0;
   do {
@@ -205,13 +205,13 @@ func_020342f4(undefined4 *param_1,int param_2,int param_3,undefined4 *param_4,un
     iVar6 = ((unsigned int)0x020345bc);
     do {
       iVar2 = func_02033e40(auStack_128,auStack_11c,aiStack_104 + iVar1 * 0xf,&local_110);
-      if ((iVar2 != 0) && (iVar2 = func_02002ea8(auStack_128,&local_110), iVar2 < iVar6)) {
+      { if (!((iVar2 != 0) && (iVar2 = func_02002ea8(auStack_128,&local_110), iVar2 < iVar6))) {} else { {
         *param_4 = local_110;
         param_4[1] = local_10c;
         param_4[2] = local_108;
         iVar6 = iVar2;
         local_178 = iVar1;
-      }
+      } } }
       iVar1 = iVar1 + 1;
     } while (iVar1 < 4);
   }
@@ -221,13 +221,13 @@ func_020342f4(undefined4 *param_1,int param_2,int param_3,undefined4 *param_4,un
   param_4[6] = param_1[2];
   func_02002ac4(param_4,*param_1,param_5);
   iVar6 = func_02002af4(aiStack_104 + local_178 * 0xf + 0xc,param_5);
-  if (iVar6 < 0) {
+  { int okm_condition = !!(iVar6 < 0); if (okm_condition) { {
     iVar6 = func_02002bb0(param_5);
     param_4[6] = param_4[6] - iVar6;
     *param_5 = 0;
     param_5[1] = 0;
     param_5[2] = 0;
-  }
+  } } }
   func_02002e50(param_4[6],aiStack_104 + local_178 * 0xf + 0xc,param_5,param_5);
   param_4[3] = aiStack_104[local_178 * 0xf + 0xc];
   param_4[4] = aiStack_104[local_178 * 0xf + 0xd];

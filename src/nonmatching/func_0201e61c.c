@@ -94,20 +94,19 @@ longlong func_0201e61c(uint param_1)
 
   uVar2 = param_1 * 0x200;
   uVar3 = param_1 >> 0x17 & 0xff;
-  if (uVar3 == 0) {
-    if (uVar2 == 0) {
+  { int okm_condition_x = !!(uVar3 == 0); if (okm_condition_x) { {
+    { { int okm_condition = !!(!(uVar2 == 0)); if (okm_condition) { {} } else { { {
       return ((ulonglong)param_1 & 0x80000000) << 0x20;
-    }
+    } } } } }
     iVar1 = (param_1 & 0x7fffff) << 8;
     iVar4 = LZCOUNT(iVar1);
     uVar3 = 1 - iVar4;
     uVar2 = (iVar1 << iVar4) * 2;
-  }
-  else if (uVar3 == 0xff) {
+  } } else { if (uVar3 == 0xff) {
     if (uVar2 == 0) {
       return (ulonglong)(((unsigned int)0x0201e69c) | param_1 & 0x80000000) << 0x20;
     }
     return 0x7fffffffffffffff;
-  }
+  } } }
   return CONCAT44(param_1 & 0x80000000 | uVar2 >> 0xc | (uVar3 + 0x380) * 0x100000,uVar2 << 0x14);
 }

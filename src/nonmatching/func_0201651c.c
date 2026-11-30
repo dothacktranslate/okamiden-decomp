@@ -116,11 +116,11 @@ uint func_0201651c(uint param_1,int param_2)
     *puVar3 = (char)param_1;
     uVar1 = (*(uint *)(param_2 + 4) & 0x7f) >> 5;
     if (uVar1 != 2) {
-      if (((uVar1 == 0) || (param_1 == 10)) && (iVar2 = func_020161a8(param_2,0), iVar2 != 0)) {
+      { int okm_condition_x = !!(((uVar1 == 0) || (param_1 == 10)) && (iVar2 = func_020161a8(param_2,0), iVar2 != 0)); if (okm_condition_x) { {
         *(undefined1 *)(param_2 + 0xd) = 1;
         *(undefined4 *)(param_2 + 0x28) = 0;
         return 0xffffffff;
-      }
+      } } }
       *(undefined4 *)(param_2 + 0x28) = 0;
     }
     return param_1 & 0xff;

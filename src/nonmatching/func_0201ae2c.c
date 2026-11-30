@@ -82,10 +82,11 @@ void func_0201ae2c(undefined2 *param_1,uint param_2,undefined4 param_3,undefined
       func_0201ad90(param_1,DAT_0201b15c,0xfffffff0);
       return;
     }
-    if (param_2 == 0xffffffc0) {
+    { int okm_condition; { int okm17_tmp_13 = (!!(param_2 == 0xffffffc0)
+); okm_condition = okm17_tmp_13; } if (okm_condition) { {
       func_0201ad90(param_1,DAT_0201b158,0xffffffec);
       return;
-    }
+    } } }
   }
   else {
     switch(param_2) {
@@ -199,7 +200,9 @@ void func_0201ae2c(undefined2 *param_1,uint param_2,undefined4 param_3,undefined
   }
   iVar3 = 9;
   puVar5 = auStack_60;
-  puVar7 = param_1;
+  {
+      puVar7 = param_1;
+  }
   do {
     uVar1 = *puVar7;
     puVar6 = puVar7 + 1;

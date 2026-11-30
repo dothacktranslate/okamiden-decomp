@@ -101,13 +101,13 @@ void func_020307f8(undefined4 *param_1,int param_2,int param_3,undefined4 param_
   undefined4 uStack_50;
   undefined4 uStack_4c;
   undefined4 local_48;
-  undefined4 uStack_44;
+  undefined4 uStack_2c;
   undefined4 uStack_40;
   undefined4 uStack_3c;
   undefined4 local_38;
   undefined4 uStack_34;
   undefined4 uStack_30;
-  undefined4 uStack_2c;
+  undefined4 uStack_44;
   undefined4 uStack_28;
 
   uVar5 = 0;

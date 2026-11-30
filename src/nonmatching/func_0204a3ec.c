@@ -175,9 +175,9 @@ extern int func_0204ac2c();
 undefined4 func_0204a3ec(int param_1)
 
 {
-  undefined1 auStack_58 [64];
-  int local_68;
   int iVar5;
+  int local_68;
+  undefined1 auStack_58 [64];
   char *local_74;
   undefined1 auStack_7c [8];
   int local_80;
