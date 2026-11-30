@@ -105,11 +105,11 @@ void func_0201b78c(int param_1,undefined4 param_2,undefined4 param_3,int param_4
   }
   func_0201ab0c(param_4,iVar4);
   bVar1 = *(byte *)(param_4 + 4);
-  while (uVar2 = (uint)bVar1, (int)uVar2 < iVar4) {
+  { if (uVar2 = (uint)bVar1, (int)uVar2 < iVar4) { do {
     *(char *)(param_4 + 4) = *(char *)(param_4 + 4) + '\x01';
     *(undefined1 *)(param_4 + uVar2 + 5) = 0;
     bVar1 = *(byte *)(param_4 + 4);
-  }
+  } while (uVar2 = (uint)bVar1, (int)uVar2 < iVar4); } }
   *(short *)(param_4 + 2) = *(short *)(param_4 + 2) - (short)((uVar2 - 1) * 0x10000 >> 0x10);
   iVar4 = 0;
   if (*(char *)(param_4 + 4) == '\0') {

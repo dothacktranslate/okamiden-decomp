@@ -98,10 +98,10 @@ void func_0200f9c4(void)
 
   iVar2 = func_0200f978();
   uVar1 = ((unsigned int)0x00051d23);
-  while (iVar2 != 0) {
+  { if (iVar2 != 0) { do {
     func_02008be8(uVar1);
     iVar2 = func_0200f978();
-  }
+  } while (iVar2 != 0); } }
   func_02008b6c();
   func_0200947c();
   do {

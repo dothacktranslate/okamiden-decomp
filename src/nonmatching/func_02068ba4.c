@@ -122,7 +122,7 @@ bool func_02068ba4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
       }
       else {
         iVar2 = *(int *)(*(int *)(*(int *)(*(unsigned int *)0x02068cdc) + 0x5c) + 0x4c);
-        if ((iVar2 != 0) && (iVar4 = 0, 0 < *(short *)(param_1 + 0xf7c))) {
+        { int okm_condition = !!((iVar2 != 0) && (iVar4 = 0, 0 < *(short *)(param_1 + 0xf7c))); if (okm_condition) { {
           do {
             iVar3 = func_0x020ba964(iVar2,*(undefined4 *)((iVar4 + param_1) * 0x20 + 0xe3c));
             if (iVar3 == 0) {
@@ -130,7 +130,7 @@ bool func_02068ba4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
             }
             iVar4 = iVar4 + 1;
           } while (iVar4 < *(short *)(param_1 + 0xf7c));
-        }
+        } } }
       }
     }
   }

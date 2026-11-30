@@ -102,10 +102,10 @@ int func_02015c38(uint param_1)
         iVar3 = iVar3 + 4;
       }
       cVar1 = *(char *)(param_1 + iVar3);
-      while (cVar1 != '\0') {
+      { if (cVar1 != '\0') { do {
         iVar3 = iVar3 + 1;
         cVar1 = *(char *)(param_1 + iVar3);
-      }
+      } while (cVar1 != '\0'); } }
       return iVar3;
     }
     if (*(char *)(param_1 + iVar3) == '\0') break;

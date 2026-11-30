@@ -169,12 +169,11 @@ void func_02005ba0(int param_1)
   (*(unsigned short *)0x02005c04) = ~(ushort)param_1 & ((*(unsigned short *)0x02005c04) | ((unsigned int *)0x02005c04)[10]);
   puVar1[10] = (ushort)param_1;
   if (param_1 != 0) {
-    if (param_1 == 8) {
-      (*(unsigned int *)0x02005c0c) = 0x84;
-    }
-    else if (param_1 == 0x100) {
+    { if (!(param_1 == 8)) { if (param_1 == 0x100) {
       (*(unsigned char *)0x04000249) = 0x82;
-    }
+    } } else { {
+      (*(unsigned int *)0x02005c0c) = 0x84;
+    } } }
   }
   func_0200522c((*(unsigned short *)0x02005c04));
   return;

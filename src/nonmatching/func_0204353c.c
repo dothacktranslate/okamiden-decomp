@@ -49,7 +49,7 @@ void func_0204353c(
 
     child = node->child_2c;
 
-    while (child != 0) {
+    { if (child != 0) { do {
         child_first = 0;
         child_second = 0;
 
@@ -68,7 +68,7 @@ void func_0204353c(
         }
 
         child = child->next_34;
-    }
+    } while (child != 0); } }
 
     if (low < 0) {
         low = 0;

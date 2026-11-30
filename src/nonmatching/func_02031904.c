@@ -151,9 +151,9 @@ func_02031904(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param
       (SBORROW4(iVar2,iVar3) != SBORROW4(iVar2 - iVar3,(uint)bVar5))) {
     uVar1 = func_0203011c(auStack_28);
     func_0x01ff9bc4(param_4,uVar1);
-    if (-1 < extraout_r1) {
+    { int okm_condition = !!(-1 < extraout_r1); if (okm_condition) { {
       return 0;
-    }
+    } } }
   }
   return 1;
 }

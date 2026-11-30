@@ -99,7 +99,7 @@ void func_020353e8(void)
 
   piVar1 = ((unsigned int)0x02035444);
   *(uint *)(((unsigned int)0x0203543c) + ((unsigned int)0x02035440)) = *(uint *)(((unsigned int)0x0203543c) + ((unsigned int)0x02035440)) | 1;
-  if (*piVar1 != 0) {
+  { int okm_condition = !!(*piVar1 != 0); if (okm_condition) { {
     func_020636e0();
     iVar2 = func_02042204((*(unsigned int *)0x02035448));
     if (iVar2 != 0) {
@@ -111,6 +111,6 @@ void func_020353e8(void)
       func_020458d0((*(unsigned int *)0x0203544c));
       *(uint *)*piVar1 = *(uint *)*piVar1 & 0xffffffef;
     }
-  }
+  } } }
   return;
 }

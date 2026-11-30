@@ -107,12 +107,7 @@ void func_020579a4(undefined4 *param_1,undefined4 param_2,int param_3,undefined4
   uVar1 = param_1[3];
   uVar2 = param_1[2];
   func_02007820(uVar1,uVar2,param_3,param_4,param_4);
-  if (param_3 == 0) {
-    func_02004fa4();
-    func_02004fd8(uVar1,param_2,uVar2);
-    func_02005048();
-  }
-  else if (param_3 == 1) {
+  { if (!(param_3 == 0)) { if (param_3 == 1) {
     if (!(param_1[1] == 0)) {
       func_02004b54();
       func_02004b9c(uVar1,param_2,uVar2);
@@ -129,7 +124,11 @@ void func_020579a4(undefined4 *param_1,undefined4 param_2,int param_3,undefined4
     } else {
       func_02004130(uVar1,param_2,uVar2);
     }
-  }
+  } } else { {
+    func_02004fa4();
+    func_02004fd8(uVar1,param_2,uVar2);
+    func_02005048();
+  } } }
   uVar1 = param_1[1];
   *param_4 = *param_1;
   param_4[1] = uVar1;

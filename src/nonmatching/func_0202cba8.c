@@ -100,8 +100,7 @@ void func_0202cba8(int param_1,int param_2)
   int iVar3;
 
   if ((*(uint *)(*(unsigned int *)0x0202cc48) & 1) == 0) {
-    for (piVar1 = *(int **)(param_1 + 0x20); piVar1 != (int *)(param_1 + 0x20);
-        piVar1 = (int *)*piVar1) {
+    { piVar1 = *(int **)(param_1 + 0x20); { if (piVar1 != (int *)(param_1 + 0x20)) { do { {
       iVar3 = (int)(piVar1 + -0x46);
       func_0202facc(iVar3,param_2 + piVar1[-2]);
       if (piVar1[-4] == 0) {
@@ -117,7 +116,7 @@ void func_0202cba8(int param_1,int param_2)
           iVar2 = iVar2 + 0x1000;
         } while (iVar2 < param_2);
       }
-    }
+    } piVar1 = (int *)*piVar1; } while (piVar1 != (int *)(param_1 + 0x20)); } } }
   }
   return;
 }

@@ -174,7 +174,7 @@ void func_020009fc(void)
   puVar1 = (undefined4 *)(*(unsigned int *)0x02000a70);
   puVar3 = (undefined4 *)((unsigned int *)0x02000a70)[1];
   puVar4 = (undefined4 *)((unsigned int *)0x02000a70)[2];
-  while (puVar1 != puVar3) {
+  for (;;) { if (!(puVar1 != puVar3)) break; {
     puVar7 = (undefined4 *)*puVar1;
     piVar2 = puVar1 + 2;
     iVar9 = puVar1[1];
@@ -194,6 +194,6 @@ void func_020009fc(void)
       coproc_moveto_Invalidate_Data_Cache_by_MVA(uVar6);
       uVar6 = uVar6 + 0x20;
     } while ((int)uVar6 < (int)puVar8);
-  }
+  } }
   return;
 }

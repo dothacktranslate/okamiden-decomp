@@ -98,9 +98,9 @@ void func_020132fc(void)
   iVar1 = ((unsigned int)0x02013344);
   do {
     uVar2 = func_02008b6c();
-    while ((*(uint *)(iVar1 + 4) & 8) == 0) {
+    for (;;) { if (!((*(uint *)(iVar1 + 4) & 8) == 0)) break; {
       func_02007000(0);
-    }
+    } }
     func_02008b80(uVar2);
     func_02013288(*(undefined4 *)(iVar1 + 0x4e8),0);
   } while( true );

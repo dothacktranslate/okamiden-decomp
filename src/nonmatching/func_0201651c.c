@@ -103,13 +103,13 @@ uint func_0201651c(uint param_1,int param_2)
     func_020160f4(param_2);
   }
   if ((*(uint *)(param_2 + 8) & 7) == 1) {
-    if ((((*(uint *)(param_2 + 4) & 0x7f) >> 5 == 2) ||
+    { int okm_condition = !!((((*(uint *)(param_2 + 4) & 0x7f) >> 5 == 2) ||
         (*(int *)(param_2 + 0x20) == *(int *)(param_2 + 0x24) - *(int *)(param_2 + 0x1c))) &&
-       (iVar2 = func_020161a8(param_2,0), iVar2 != 0)) {
+       (iVar2 = func_020161a8(param_2,0), iVar2 != 0)); if (okm_condition) { {
       *(undefined1 *)(param_2 + 0xd) = 1;
       *(undefined4 *)(param_2 + 0x28) = 0;
       return 0xffffffff;
-    }
+    } } }
     puVar3 = *(undefined1 **)(param_2 + 0x24);
     *(int *)(param_2 + 0x28) = *(int *)(param_2 + 0x28) + -1;
     *(undefined1 **)(param_2 + 0x24) = puVar3 + 1;

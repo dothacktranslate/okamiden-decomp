@@ -102,9 +102,9 @@ void func_020524e4(undefined4 param_1,int param_2,int param_3,undefined4 param_4
   }
   iVar2 = *(int *)(param_2 + 0x1c);
   *(undefined4 *)(param_2 + 0xc) = uVar1;
-  for (; iVar2 < param_3; iVar2 = iVar2 + 1) {
+  { { if (iVar2 < param_3) { do { {
     *(undefined4 *)(*(int *)(param_2 + 0xc) + iVar2 * 8 + 4) = 0;
-  }
+  } iVar2 = iVar2 + 1; } while (iVar2 < param_3); } } }
   *(int *)(param_2 + 0x1c) = param_3;
   return;
 }

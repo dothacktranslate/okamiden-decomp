@@ -126,12 +126,12 @@ undefined4 func_020215c4(char *param_1,char *param_2,int *param_3)
         if (bVar1 == 0x21) {
           iVar7 = 0;
           bVar1 = *pbVar3;
-          while (bVar1 != 0x21) {
+          for (;;) { if (!(bVar1 != 0x21)) break; {
             bVar1 = *pbVar3;
             pbVar3 = pbVar3 + 1;
             iVar7 = iVar7 * 10 + (uint)bVar1 + -0x30;
             bVar1 = *pbVar3;
-          }
+          } }
           *param_3 = iVar7;
           return 1;
         }

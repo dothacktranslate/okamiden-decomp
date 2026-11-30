@@ -87,7 +87,6 @@ extern int LZCOUNT();
 void func_0201b36c(undefined2 *param_1,undefined2 *param_2,int param_3)
 
 {
-  byte bVar1;
   undefined2 *puVar3;
   byte *pbVar5;
   byte *pbVar7;
@@ -107,6 +106,7 @@ void func_0201b36c(undefined2 *param_1,undefined2 *param_2,int param_3)
   byte *pbVar16;
   byte *pbVar18;
   int iVar14;
+  byte bVar1;
 
   iVar10 = 9;
   puVar12 = param_1;

@@ -163,9 +163,9 @@ extern int LZCOUNT();
 int func_02003ee4(void)
 
 {
-  if ((4 < (_REG_A_DISPCNT & 7)) && (((*(volatile unsigned short *)0x0400000c) & 0x80) != 0)) {
+  { { int okm_condition = !!(!((4 < (_REG_A_DISPCNT & 7)) && (((*(volatile unsigned short *)0x0400000c) & 0x80) != 0))); if (okm_condition) { {} } else { { {
     return 0;
-  }
+  } } } } }
   return ((_REG_A_DISPCNT & 0x7000000) >> 0x18) * 0x10000 + 0x6000000 +
          (((*(volatile unsigned short *)0x0400000c) & 0x3c) >> 2) * 0x4000;
 }

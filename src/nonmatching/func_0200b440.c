@@ -45,7 +45,7 @@ void func_0200b440(void)
   ushort uVar8;
 
   uVar3 = func_02008b6c();
-  if (*DAT_0200b524 == 0) {
+  { int okm_condition = !!(*DAT_0200b524 == 0); if (okm_condition) { {
     *DAT_0200b524 = 1;
     iVar4 = 0;
     iVar6 = 0;
@@ -68,17 +68,17 @@ void func_0200b440(void)
       if (((uVar1 & 0xf) == 0) && (4 < iVar6)) break;
       iVar7 = 1000;
       uVar1 = *puVar5;
-      while ((uVar1 & 0xf) == uVar8) {
+      { if ((uVar1 & 0xf) == uVar8) { do {
         if (iVar7 < 1) {
           iVar6 = 0;
           break;
         }
         iVar7 = iVar7 + -1;
         uVar1 = *puVar5;
-      }
+      } while ((uVar1 & 0xf) == uVar8); } }
       iVar6 = iVar6 + 1;
     }
-  }
+  } } }
   func_02008b80(uVar3);
   return;
 }

@@ -114,7 +114,7 @@ void func_02009fa0(uint *param_1,byte *param_2)
     bVar13 = (byte)*puVar6;
     puVar5 = (uint *)((int)puVar6 + 1);
     iVar10 = 8;
-    while (puVar6 = puVar5, 0 < iVar10) {
+    { if (puVar6 = puVar5, 0 < iVar10) { do {
       if ((bVar13 & 0x80) == 0) {
         puVar6 = (uint *)((int)puVar5 + 1);
         *param_2 = (byte)*puVar5;
@@ -160,6 +160,6 @@ void func_02009fa0(uint *param_1,byte *param_2)
       bVar13 = bVar13 << 1;
       puVar5 = puVar6;
       iVar10 = iVar10 + -1;
-    }
+    } while (puVar6 = puVar5, 0 < iVar10); } }
   } while( true );
 }

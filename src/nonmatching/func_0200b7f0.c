@@ -97,10 +97,10 @@ int func_0200b7f0(int param_1,int param_2)
   if (param_2 == 0x100) {
     uVar1 = func_02008b6c();
     uVar2 = *(unsigned short *)(param_1 + 0xc);
-    while ((uVar2 & 8) == 0) {
+    { if ((uVar2 & 8) == 0) { do {
       func_02007000(param_1 + 0x18);
       uVar2 = *(uint *)(param_1 + 0xc);
-    }
+    } while ((uVar2 & 8) == 0); } }
     func_02008b80(uVar1);
     param_2 = *(int *)(param_1 + 0x14);
     *(uint *)(param_1 + 0xc) = *(uint *)(param_1 + 0xc) & 0xfffffff7;

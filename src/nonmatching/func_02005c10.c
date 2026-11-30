@@ -170,13 +170,12 @@ void func_02005c10(int param_1)
   (*(unsigned short *)0x02005c84) = ~(ushort)param_1 & ((*(unsigned short *)0x02005c84) | ((unsigned int *)0x02005c84)[0xb]);
   puVar1[0xb] = (ushort)param_1;
   puVar2 = ((unsigned int)0x04000248);
-  if (param_1 == 0) {
-    (*(unsigned short *)0x04001000) = (*(unsigned int *)0x04001000) & 0xbfffffff;
-  }
-  else if (param_1 == 0x80) {
+  { if (!(param_1 == 0)) { if (param_1 == 0x80) {
     (*(unsigned int *)0x04001000) = (*(unsigned int *)0x04001000) | 0x40000000;
     *puVar2 = 0x82;
-  }
+  } } else { {
+    (*(unsigned short *)0x04001000) = (*(unsigned int *)0x04001000) & 0xbfffffff;
+  } } }
   func_0200522c((*(unsigned short *)0x02005c84));
   return;
 }

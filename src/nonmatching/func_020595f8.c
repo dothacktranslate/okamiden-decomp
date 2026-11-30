@@ -131,7 +131,7 @@ void func_020595f8(short *param_1,undefined4 param_2,uint param_3,uint param_4,i
     else {
       iVar14 = 0;
     }
-    for (; (int)uVar4 < (int)(param_3 + (param_5 + 7) & 0xfffffff8); uVar4 = uVar4 + 8) {
+    { { if ((int)uVar4 < (int)(param_3 + (param_5 + 7) & 0xfffffff8)) { do { {
       iVar3 = func_02058b8c(iVar6,iVar13,iVar10,iVar11);
       iVar7 = param_3 - uVar4;
       iVar12 = (param_3 + param_5) - uVar4;
@@ -143,7 +143,7 @@ void func_020595f8(short *param_1,undefined4 param_2,uint param_3,uint param_4,i
       }
       func_02058c90(((int)((uint)bVar2 * 0x40) >> 3) * iVar3 + iVar5,iVar7,iVar14,iVar12 - iVar7);
       iVar6 = iVar6 + 1;
-    }
+    } uVar4 = uVar4 + 8; } while ((int)uVar4 < (int)(param_3 + (param_5 + 7) & 0xfffffff8)); } } }
     iVar13 = iVar13 + 1;
     local_30 = local_30 + 8;
   } while ((int)local_30 < (int)uVar9);

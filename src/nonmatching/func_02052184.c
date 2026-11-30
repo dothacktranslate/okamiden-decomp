@@ -104,7 +104,7 @@ int func_02052184(undefined4 param_1,int param_2,int *param_3)
     return iVar1 + -1;
   }
   iVar1 = func_02052064(param_2,param_3);
-  while (iVar2 = func_0204f4f0(iVar1 + 8,param_3), iVar2 == 0) {
+  for (;;) { if (!(iVar2 = func_0204f4f0(iVar1 + 8,param_3), iVar2 == 0)) break; {
     if (*(int *)(iVar1 + 0xc) == 0xb) {
       bVar3 = param_3[1] == 4;
       if (3 < param_3[1]) {
@@ -117,7 +117,7 @@ int func_02052184(undefined4 param_1,int param_2,int *param_3)
       func_0204b9e0(param_1,((unsigned int)0x02052254));
       return 0;
     }
-  }
+  } }
   iVar1 = iVar1 - *(int *)(param_2 + 0x10);
   return ((int)((longlong)((unsigned int)0x02052250) * (longlong)iVar1 >> 0x23) - (iVar1 >> 0x1f)) +
          *(int *)(param_2 + 0x1c);

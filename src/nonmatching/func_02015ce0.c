@@ -96,7 +96,7 @@ int func_02015ce0(uint param_1,uint param_2)
   if (uVar3 == (param_2 & 3)) {
     uVar2 = uVar3;
     if (uVar3 != 0) {
-      while (uVar2 < 4) {
+      { if (uVar2 < 4) { do {
         uVar2 = (uint)*(byte *)(param_1 + iVar1);
         if ((uVar2 != *(byte *)(param_2 + iVar1))) {
           return uVar2 - *(byte *)(param_2 + iVar1);
@@ -105,7 +105,7 @@ int func_02015ce0(uint param_1,uint param_2)
         }
         iVar1 = iVar1 + 1;
         uVar2 = iVar1 + uVar3;
-      }
+      } while (uVar2 < 4); } }
     }
     while ((uVar3 = *(uint *)(param_1 + iVar1), uVar3 == *(uint *)(param_2 + iVar1) &&
            (((uVar3 & ((unsigned int)0x7f7f7f7f)) + ((unsigned int)0x7f7f7f7f) | uVar3 | ((unsigned int)0x7f7f7f7f)) == 0xffffffff))) {

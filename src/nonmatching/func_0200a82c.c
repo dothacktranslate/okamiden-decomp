@@ -125,10 +125,10 @@ int * func_0200a82c(uint param_1)
   }
   iVar3 = *piVar5;
   piVar4 = piVar5;
-  while (iVar3 != 0) {
+  { if (iVar3 != 0) { do {
     piVar4 = (int *)*piVar4;
     iVar3 = *piVar4;
-  }
+  } while (iVar3 != 0); } }
   if (!((undefined4 *)puVar1[4] == (undefined4 *)0x0)) {
     *(undefined4 *)puVar1[4] = piVar5;
   } else {

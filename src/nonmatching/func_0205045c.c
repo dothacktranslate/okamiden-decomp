@@ -103,9 +103,9 @@ undefined4 func_0205045c(undefined4 param_1,undefined4 param_2,undefined4 param_
   uStack_18 = func_02047988(param_1,1,&local_1028);
   iVar2 = func_02047a64(param_1,2);
   func_0204815c(param_1,auStack_1024,iVar2);
-  for (; 0 < iVar2; iVar2 = iVar2 + -1) {
+  { { if (0 < iVar2) { do { {
     func_02048014(auStack_1024,uStack_18,local_1028);
-  }
+  } iVar2 = iVar2 + -1; } while (0 < iVar2); } } }
   func_02048094(auStack_1024);
   return 1;
 }

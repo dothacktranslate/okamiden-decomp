@@ -91,11 +91,11 @@ int func_02052b04(int param_1,int param_2)
 
   iVar1 = (*(uint *)(param_2 + 8) & (1 << *(sbyte *)(param_1 + 7)) - 1U) * 0x14 +
           *(int *)(param_1 + 0x10);
-  while ((*(int *)(iVar1 + 0xc) != 4 || (*(int *)(iVar1 + 8) != param_2))) {
+  for (;;) { if (!((*(int *)(iVar1 + 0xc) != 4 || (*(int *)(iVar1 + 8) != param_2)))) break; {
     iVar1 = *(int *)(iVar1 + 0x10);
     if (iVar1 == 0) {
       return ((unsigned int)0x02052b54);
     }
-  }
+  } }
   return iVar1;
 }

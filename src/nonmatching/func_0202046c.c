@@ -89,11 +89,10 @@ byte func_0202046c(int param_1)
 {
   byte bVar1;
 
-  if (*(byte **)(param_1 + 8) == (byte *)0x0) {
-    bVar1 = 0;
-  }
-  else {
+  { { int okm_condition = !!(!(*(byte **)(param_1 + 8) == (byte *)0x0)); if (okm_condition) { { {
     bVar1 = **(byte **)(param_1 + 8) & 0x1f;
-  }
+  } } } else { { {
+    bVar1 = 0;
+  } } } } }
   return bVar1;
 }

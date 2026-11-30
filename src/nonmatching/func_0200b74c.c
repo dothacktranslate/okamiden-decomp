@@ -105,14 +105,14 @@ void func_0200b74c(undefined4 *param_1,undefined4 param_2)
   if (iVar6 != 0) {
     puVar3 = *(undefined4 **)(iVar6 + 8);
     puVar2 = (undefined4 *)(iVar6 + 8);
-    while (puVar1 = puVar3, puVar1 != (undefined4 *)0x0) {
+    { if (puVar1 = puVar3, puVar1 != (undefined4 *)0x0) { do {
       if (puVar1 == param_1) {
         *puVar2 = *param_1;
         break;
       }
       puVar2 = puVar1;
       puVar3 = (undefined4 *)*puVar1;
-    }
+    } while (puVar1 = puVar3, puVar1 != (undefined4 *)0x0); } }
     *param_1 = 0;
   }
   uVar7 = (uint)param_1[3] >> 8 & 0xff;

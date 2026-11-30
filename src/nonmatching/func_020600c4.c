@@ -131,7 +131,7 @@ void func_020600c4(int *param_1,int param_2,uint *param_3,int param_4)
       }
       else {
         if (uVar3 <= uVar1 >> 0x10) {
-          if ((uVar3 & 1) != 0) {
+          if (!((uVar3 & 1) != 0)) {} else {
             if (!((uVar3 & 2) == 0)) {
               uVar3 = uVar3 >> 2;
               uVar7 = uVar3 + 1;
@@ -157,7 +157,7 @@ void func_020600c4(int *param_1,int param_2,uint *param_3,int param_4)
               param_1[8] = *param_1 * param_1[4] - param_1[1] * param_1[3] >> 0xc;
               return;
             }
-            param_1[6] = local_2c + param_1[6] * 3;
+            param_1[6] = (param_1 + local_2c)[6] * 3;
             param_1[7] = local_28 + param_1[7] * 3;
             param_1[8] = local_24 + param_1[8] * 3;
             func_02002c10(param_1 + 6,param_1 + 6);

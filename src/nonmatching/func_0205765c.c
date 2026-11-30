@@ -119,10 +119,10 @@ void func_0205765c(int *param_1)
       } while ((uVar3 & 0xffff) < uVar4);
     }
     bVar2 = false;
-    if (((uint)*(ushort *)((int)param_1 + 0xe) <= *(ushort *)(param_1 + 3) + 1) &&
-       ((uint)*(ushort *)((int)param_1 + 10) <= (uint)*(ushort *)(param_1 + 3))) {
+    { int okm_condition = !!(((uint)*(ushort *)((int)param_1 + 0xe) <= *(ushort *)(param_1 + 3) + 1) &&
+       ((uint)*(ushort *)((int)param_1 + 10) <= (uint)*(ushort *)(param_1 + 3))); if (okm_condition) { {
       bVar2 = true;
-    }
+    } } }
     if (bVar2) {
       uVar6 = (uint)*(ushort *)((int)param_1 + 10);
       iVar8 = *param_1 * 0x540 + ((unsigned int)0x02057850) + 0x100 + uVar6 * 0x20;

@@ -16,10 +16,10 @@ u32 func_02050258(void *ctx) {
     u8 *input=func_02047988(ctx,1,&state.count);
     func_0204815c(ctx,&state.write);
     u8 *end=state.scratch+sizeof(state.scratch);
-    while (state.count--) {
+    { if (state.count--) { do {
         if (state.write >= end) func_02047ff0(&state.write);
         *state.write++ = (u8)((signed char *)input)[state.count];
-    }
+    } while (state.count--); } }
     func_02048094(&state.write);
     return 1;
 }

@@ -121,12 +121,7 @@ void func_02057a9c(int *param_1,ushort *param_2,int param_3,int param_4,int *par
       iVar3 = iVar7 * uVar6;
       iVar5 = iVar7 * (uint)*(ushort *)(*(int *)(param_2 + 2) + uVar6 * 2);
       func_02007820(iVar4,param_1[2]);
-      if (param_4 == 0) {
-        func_02004fa4();
-        func_02004fd8(iVar4 + iVar3,param_3 + iVar5,iVar7);
-        func_02005048();
-      }
-      else if (param_4 == 1) {
+      { if (!(param_4 == 0)) { if (param_4 == 1) {
         if (!(param_1[1] == 0)) {
           func_02004b54();
           func_02004b9c(iVar4 + iVar3,param_3 + iVar5,iVar7);
@@ -143,7 +138,11 @@ void func_02057a9c(int *param_1,ushort *param_2,int param_3,int param_4,int *par
         } else {
           func_02004130(iVar4 + iVar3,param_3 + iVar5,iVar7);
         }
-      }
+      } } else { {
+        func_02004fa4();
+        func_02004fd8(iVar4 + iVar3,param_3 + iVar5,iVar7);
+        func_02005048();
+      } } }
       uVar2 = uVar6 + 1;
       uVar6 = uVar2 & 0xffff;
     } while ((uVar2 & 0xffff) < (uint)uVar1);

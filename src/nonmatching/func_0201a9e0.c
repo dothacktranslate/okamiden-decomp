@@ -159,7 +159,12 @@ int func_0201a9e0(int param_1,int param_2)
 
   if ((param_1 != 0) && (uVar2 = *(uint *)(param_1 + 4), (uVar2 & 0x3ff) >> 7 != 0)) {
     uVar1 = (uVar2 & 0xfff) >> 10;
-    if (uVar1 == 0) {
+    { if (!(uVar1 == 0)) { if (uVar1 == 1) {
+      param_2 = -1;
+    }
+    else if (uVar1 == 2) {
+      param_2 = 1;
+    } } else { {
       if (!(param_2 <= 0)) {
         *(short *)(param_1 + 4) = uVar2 & 0xfffff3ff | 0x800;
       } else {
@@ -167,13 +172,7 @@ int func_0201a9e0(int param_1,int param_2)
           *(uint *)(param_1 + 4) = uVar2 & 0xfffff3ff | 0x400;
         }
       }
-    }
-    else if (uVar1 == 1) {
-      param_2 = -1;
-    }
-    else if (uVar1 == 2) {
-      param_2 = 1;
-    }
+    } } }
     return param_2;
   }
   return 0;

@@ -186,9 +186,9 @@ undefined4 func_0204a3ec(int param_1)
   char *local_70;
   int iVar6;
   int iVar3;
-  int iVar4;
-  bool bVar2;
   char cVar1;
+  bool bVar2;
+  int iVar4;
 
   bVar2 = true;
   {
@@ -220,7 +220,7 @@ undefined4 func_0204a3ec(int param_1)
   func_02046898(param_1,puVar7,uVar8);
   func_02046898(param_1,((unsigned int)0x0204a660),0x10);
   iVar6 = func_0204a77c(iVar3,iVar4,auStack_7c);
-  while ((iVar6 != 0)) {
+  { if ((iVar6 != 0)) { do {
     iVar5 = iVar4 + 1;
     if (!((iVar5 <= 0xc) || (!bVar2))) {
       iVar6 = func_0204a77c(iVar3,iVar4 + 0xb,auStack_7c);
@@ -256,7 +256,7 @@ undefined4 func_0204a3ec(int param_1)
     }
     iVar6 = func_0204a77c(iVar3,iVar5,auStack_7c);
     iVar4 = iVar5;
-  }
+  } while ((iVar6 != 0)); } }
   iVar3 = func_020461e8(param_1);
   func_020472dc(param_1,iVar3 - local_80);
   return 1;

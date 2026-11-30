@@ -96,13 +96,13 @@ void func_0200b1a8(int param_1)
 
   func_0200a734();
   puVar1 = *(undefined4 **)(0x18 + param_1);
-  while (puVar1 != (undefined4 *)0x0) {
+  { if (puVar1 != (undefined4 *)0x0) { do {
     puVar2 = (undefined4 *)puVar1[1];
     *puVar1 = 0;
     puVar1[1] = 0;
     func_02007804(puVar1,8);
     puVar1 = puVar2;
-  }
+  } while (puVar1 != (undefined4 *)0x0); } }
   func_0200a748(param_1);
   return;
 }

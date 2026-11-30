@@ -95,8 +95,8 @@ void func_0203d298(int param_1)
 
   piVar1 = *(int **)(0x10 + param_1);
   *(uint *)(param_1 + 0x1c) = *(signed char *)(param_1 + 0x1c) | 2;
-  for (; piVar1 != (int *)(param_1 + 0x10); piVar1 = (int *)*piVar1) {
+  { { if (piVar1 != (int *)(param_1 + 0x10)) { do { {
     func_0203cd4c(piVar1 + -1);
-  }
+  } piVar1 = (int *)*piVar1; } while (piVar1 != (int *)(param_1 + 0x10)); } } }
   return;
 }

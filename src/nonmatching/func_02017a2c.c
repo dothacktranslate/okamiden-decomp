@@ -119,10 +119,10 @@ void func_02017a2c(int param_1,int param_2)
       pcVar1 = pcVar1 + -1;
       bVar4 = *pcVar1 + -0x30 + bVar3;
       bVar3 = 9 < bVar4;
-      if ((!bVar3) && (bVar4 != 0)) {
+      { int okm_condition = !!((!bVar3)); if (okm_condition) okm_condition = !!((bVar4 != 0)); if (okm_condition) { {
         *pcVar1 = bVar4 + 0x30;
         break;
-      }
+      } } }
     }
     if (bVar3 != false) {
       *(undefined1 *)(param_1 + 4) = 1;

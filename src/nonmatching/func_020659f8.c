@@ -89,11 +89,10 @@ undefined4 func_020659f8(uint param_1)
 {
   undefined4 uVar1;
 
-  if (param_1 < *(uint *)(*(int *)((*(unsigned int *)0x02065a1c) + 0x90) + 8)) {
-    uVar1 = *(undefined4 *)(*(int *)((*(unsigned int *)0x02065a1c) + 0x90) + param_1 * 0x10 + 0xc);
-  }
-  else {
+  { { int okm_condition = !!(!(param_1 < *(uint *)(*(int *)((*(unsigned int *)0x02065a1c) + 0x90) + 8))); if (okm_condition) { { {
     uVar1 = 0;
-  }
+  } } } else { { {
+    uVar1 = *(undefined4 *)(*(int *)((*(unsigned int *)0x02065a1c) + 0x90) + param_1 * 0x10 + 0xc);
+  } } } } }
   return uVar1;
 }

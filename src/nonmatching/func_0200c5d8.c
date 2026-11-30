@@ -104,10 +104,10 @@ bool func_0200c5d8(int param_1)
       *(uint *)(param_1 + 0x14) = uVar2 | 0x40;
       uVar3 = func_02008b6c();
       uVar2 = *(uint *)(param_1 + 0x14);
-      while ((uVar2 & 0x40) != 0) {
+      { if ((uVar2 & 0x40) != 0) { do {
         func_02007000(param_1 + 0xc);
         uVar2 = *(uint *)(param_1 + 0x14);
-      }
+      } while ((uVar2 & 0x40) != 0); } }
       func_02008b80(uVar3);
     } else {
       *(uint *)(param_1 + 0x14) = uVar2 | 8;

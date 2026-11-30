@@ -92,14 +92,14 @@ extern int func_02041050();
 void func_0204109c(int param_1)
 
 {
-  int *piVar1;
-  int iVar2;
-  undefined4 uVar3;
   int iVar4;
+  undefined4 uVar3;
+  int iVar2;
+  int *piVar1;
 
   *(undefined4 *)(param_1 + 0x30) = 0;
   piVar1 = ((unsigned int)0x020410f4);
-  if ((*(unsigned int *)0x020410f4) != 0) {
+  if (!((*(unsigned int *)0x020410f4) != 0)) {} else {
     do {
       iVar2 = *(int *)(param_1 + 0x30) + 1;
       *(int *)(param_1 + 0x30) = iVar2;
@@ -108,13 +108,13 @@ void func_0204109c(int param_1)
   piVar1 = ((unsigned int)0x020410f4);
   iVar2 = 0;
   iVar4 = *(int *)(((unsigned int)0x020410f8) + 0x40);
-  while (iVar4 != 0) {
+  { if (iVar4 != 0) { do {
     iVar4 = iVar2 * 4;
     uVar3 = func_02036db8((*(unsigned int *)0x020410fc),piVar1[iVar2],0);
     iVar2 = iVar2 + 1;
     *(undefined4 *)(param_1 + iVar4 + 0x28) = uVar3;
     iVar4 = piVar1[iVar2];
-  }
+  } while (iVar4); } }
   func_02041050(param_1,0);
   return;
 }

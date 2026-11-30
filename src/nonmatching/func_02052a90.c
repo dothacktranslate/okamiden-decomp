@@ -100,12 +100,12 @@ int func_02052a90(int param_1,int param_2)
   }
   uVar1 = func_0201e6a0(param_2);
   iVar2 = func_02051ffc(param_1,uVar1);
-  while ((bVar3 = *(int *)(iVar2 + 0xc) == 3, !bVar3 ||
-         (func_0201e54c(*(undefined4 *)(iVar2 + 8),uVar1), !bVar3))) {
+  for (;;) { if (!((bVar3 = *(int *)(iVar2 + 0xc) == 3, !bVar3 ||
+         (func_0201e54c(*(undefined4 *)(iVar2 + 8),uVar1), !bVar3)))) break; {
     iVar2 = *(int *)(iVar2 + 0x10);
     if (iVar2 == 0) {
       return ((unsigned int)0x02052b00);
     }
-  }
+  } }
   return iVar2;
 }

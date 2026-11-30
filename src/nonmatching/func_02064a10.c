@@ -95,9 +95,9 @@ void func_02064a10(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
 
   uVar1 = ((unsigned int)0x02064a60);
   iVar2 = func_02056370(((unsigned int)0x02064a60),0,param_3,param_4,param_4);
-  while ((iVar2 != 0 && (*(byte *)(iVar2 + 0x3d) <= *(byte *)(param_1 + 0x3d)))) {
+  { if ((iVar2 != 0 && (*(byte *)(iVar2 + 0x3d) <= *(byte *)(param_1 + 0x3d)))) { do {
     iVar2 = func_02056370(uVar1);
-  }
+  } while ((iVar2 != 0 && (*(byte *)(iVar2 + 0x3d) <= *(byte *)(param_1 + 0x3d)))); } }
   func_020562ac(((unsigned int)0x02064a60),iVar2,param_1);
   return;
 }

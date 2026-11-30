@@ -93,10 +93,10 @@ void func_020358c8(int *param_1,undefined4 param_2,int *param_3,int param_4)
   int local_2c;
 
   local_2c = param_4;
-  while (param_3 != (int *)param_4) {
+  { if (param_3 != (int *)param_4) { do {
     param_3 = (int *)*param_3;
     func_02035870(auStack_30,param_2);
-  }
+  } while (param_3 != (int *)param_4); } }
   *param_1 = param_4;
   return;
 }

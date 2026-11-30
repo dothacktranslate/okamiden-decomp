@@ -97,12 +97,11 @@ undefined4 func_02016974(uint param_1,uint param_2)
     if (bVar3) {
       uVar1 = param_1;
     }
-    if (bVar3 && uVar1 == 0) {
+    { int okm_condition = !!(bVar3); if (okm_condition) okm_condition = !!(uVar1 == 0); if (okm_condition) { {
       uVar2 = 3;
-    }
-    else {
+    } } else { {
       uVar2 = 5;
-    }
+    } } }
     return uVar2;
   }
   if ((param_2 & ((unsigned int)0x7ff00000)) != ((unsigned int)0x7ff00000)) {

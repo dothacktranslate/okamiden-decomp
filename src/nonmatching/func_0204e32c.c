@@ -103,16 +103,16 @@ void func_0204e32c(int param_1)
     *(undefined1 *)(iVar2 + 0x15) = 2;
   }
   cVar1 = *(char *)(iVar2 + 0x15);
-  while (cVar1 != '\x04') {
+  { if (cVar1 != '\x04') { do {
     func_0204e148(param_1);
     cVar1 = *(char *)(iVar2 + 0x15);
-  }
+  } while (cVar1 != '\x04'); } }
   func_0204df84(param_1);
   cVar1 = *(char *)(iVar2 + 0x15);
-  while (cVar1 != '\0') {
+  { if (cVar1 != '\0') { do {
     func_0204e148(param_1);
     cVar1 = *(char *)(iVar2 + 0x15);
-  }
+  } while (cVar1 != '\0'); } }
   *(uint *)(iVar2 + 0x40) =
        (uint)((ulonglong)((unsigned int)0x51eb851f) * (ulonglong)*(uint *)(iVar2 + 0x48) >> 0x25) *
        *(int *)(iVar2 + 0x50);

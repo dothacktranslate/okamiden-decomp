@@ -208,10 +208,10 @@ void func_02022a48(void)
   *(undefined1 *)(iVar7 + 0xf) = uVar5;
   piVar2 = ((unsigned int)0x02022b24);
   if (*(char *)(iVar7 + 0xf) != '\0') {
-    if ((*(unsigned int *)0x02022b24) == 1 && ((unsigned int *)0x02022b24)[1] == 0) {
+    { int okm_condition = !!((*(unsigned int *)0x02022b24) == 1 && ((unsigned int *)0x02022b24)[1] == 0); if (okm_condition) { {
       *(undefined2 *)(((unsigned int)0x02022b24) + 9) = 5;
       *(undefined2 *)((int)piVar2 + 0x26) = 1;
-    }
+    } } }
   }
   piVar2 = ((unsigned int)0x02022b24);
   piVar3 = ((unsigned int)0x02022b28);

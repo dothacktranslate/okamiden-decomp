@@ -95,7 +95,7 @@ undefined4 func_020637a8(int *param_1,int *param_2,int *param_3)
 
   uVar5 = 0;
   piVar4 = (int *)*param_1;
-  while (piVar1 = piVar4, piVar1 != (int *)0x0) {
+  { if (piVar1 = piVar4, piVar1 != (int *)0x0) { do {
     piVar4 = (int *)piVar1[3];
     if (*piVar1 == param_3[1]) {
       uVar5 = 1;
@@ -137,6 +137,6 @@ undefined4 func_020637a8(int *param_1,int *param_2,int *param_3)
       piVar1[2] = 0;
       *param_2 = (int)piVar1;
     }
-  }
+  } while (piVar1 = piVar4, piVar1 != (int *)0x0); } }
   return uVar5;
 }

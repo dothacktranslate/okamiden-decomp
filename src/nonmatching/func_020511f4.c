@@ -98,12 +98,12 @@ extern int func_0205117c();
 int func_020511f4(undefined4 param_1,int param_2)
 
 {
-  int unaff_r8;
+  uint iVar1;
   uint uVar5;
   int iVar4;
   undefined4 uVar3;
   unsigned char *pcVar2;
-  uint iVar1;
+  int unaff_r8;
   undefined4 local_128;
   undefined4 local_12c;
   uint local_130;

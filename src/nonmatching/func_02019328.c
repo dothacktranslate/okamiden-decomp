@@ -93,13 +93,13 @@ char * func_02019328(char *param_1,char param_2)
 
   pcVar2 = (char *)0x0;
   cVar1 = *param_1;
-  while (cVar1 != '\0') {
+  { if (cVar1 != '\0') { do {
     if (cVar1 == param_2) {
       pcVar2 = param_1;
     }
     cVar1 = param_1[1];
     param_1 = param_1 + 1;
-  }
+  } while (cVar1 != '\0'); } }
   bVar3 = pcVar2 == (char *)0x0;
   if (bVar3) {
     pcVar2 = (char *)0x0;

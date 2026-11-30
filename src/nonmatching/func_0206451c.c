@@ -87,9 +87,9 @@ extern int LZCOUNT();
 void func_0206451c(int *param_1,undefined2 param_2,undefined2 param_3)
 
 {
-  if (*param_1 == 0) {
+  { int okm_condition = !!(*param_1 == 0); if (okm_condition) { {
     return;
-  }
+  } } }
   *(unsigned char *)(*param_1 + 0x34) = 2;
   *(signed char *)(*param_1 + 0x38) = param_2;
   *(unsigned char *)(*param_1 + 0x3a) = param_3;

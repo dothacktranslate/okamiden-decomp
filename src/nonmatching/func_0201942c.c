@@ -104,11 +104,11 @@ byte * func_0201942c(byte *param_1,byte *param_2)
     iVar3 = iVar3 + -1;
   } while (iVar3 != 0);
   bVar1 = *param_2;
-  while (uVar2 = (uint)bVar1, uVar2 != 0) {
+  { if (uVar2 = (uint)bVar1, uVar2 != 0) { do {
     param_2 = param_2 + 1;
     bVar1 = *param_2;
     local_30[(int)uVar2 >> 3] = local_30[(int)uVar2 >> 3] | (byte)(1 << (uVar2 & 7));
-  }
+  } while (uVar2 = (uint)bVar1, uVar2 != 0); } }
   bVar1 = *param_1;
   pbVar4 = param_1;
   while( true ) {

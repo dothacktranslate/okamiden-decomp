@@ -101,10 +101,10 @@ void func_0204ef70(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
 
   uStack_14 = param_4;
   iVar1 = func_0204a77c(param_1,1,auStack_78);
-  if (((iVar1 == 0) || (iVar1 = func_0204ac2c(param_1,((unsigned int)0x0204f000),auStack_78), iVar1 == 0)) ||
-     (iVar1 = func_02046480(param_1,0xffffffff), iVar1 != 0)) {
+  { int okm_condition = !!(((iVar1 == 0) || (iVar1 = func_0204ac2c(param_1,((unsigned int)0x0204f000),auStack_78), iVar1 == 0)) ||
+     (iVar1 = func_02046480(param_1,0xffffffff), iVar1 != 0)); if (okm_condition) { {
     func_02047714(param_1,((unsigned int)0x0204f004));
-  }
+  } } }
   func_02046414(param_1,0xfffffffe);
   func_02046f78(param_1,0xfffffffe);
   func_02046204(param_1,0xfffffffe);

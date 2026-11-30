@@ -195,12 +195,12 @@ void func_02015eec(void)
   puVar4 = ((unsigned int)0x02016000);
   iVar7 = ((unsigned int)0x02016004);
   iVar5 = ((unsigned int *)0x02016000)[2];
-  while (0 < iVar5) {
+  { if (0 < iVar5) { do {
     pcVar6 = *(code **)(iVar7 + (puVar4[2] + -1) * 4);
     puVar4[2] = puVar4[2] + -1;
     (*pcVar6)();
     iVar5 = puVar4[2];
-  }
+  } while (0 < iVar5); } }
   iVar7 = (*(unsigned int *)0x02015ffc);
   (*(unsigned int *)0x02015ffc) = iVar7 + -1;
   if (iVar7 + -1 == 0) {

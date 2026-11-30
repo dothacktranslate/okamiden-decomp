@@ -98,17 +98,17 @@ void func_0204db54(int param_1)
     do {
       iVar2 = *(int *)(param_1 + 0x1c);
       if ((*(byte *)(param_1 + 5) & 0x10) != 0) {
-        while (iVar2 != 0) {
+        { if (iVar2 != 0) { do {
           iVar2 = iVar2 + -1;
           iVar3 = *(unsigned short *)(param_1 + 0xc) + iVar2 * 8;
           iVar1 = func_0204dafc(iVar3,0);
           if (iVar1 != 0) {
             *(undefined4 *)(iVar3 + 4) = 0;
           }
-        }
+        } while (iVar2 != 0); } }
       }
       iVar2 = 1 << *(sbyte *)(param_1 + 7);
-      while (iVar2 != 0) {
+      { if (iVar2 != 0) { do {
         iVar2 = iVar2 + -1;
         iVar1 = iVar2 * 0x14 + *(int *)(param_1 + 0x10);
         if ((*(int *)(iVar1 + 4) != 0) &&
@@ -117,7 +117,7 @@ void func_0204db54(int param_1)
           *(undefined4 *)(iVar1 + 4) = 0;
           func_0204d1c4(iVar1);
         }
-      }
+      } while (iVar2 != 0); } }
       param_1 = *(int *)(param_1 + 0x18);
     } while (param_1 != 0);
     return;

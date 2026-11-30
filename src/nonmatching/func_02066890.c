@@ -121,8 +121,8 @@ func_02066890(undefined4 param_1,int param_2,uint param_3,undefined4 param_4,und
     if (bVar3) {
       uVar2 = (uint)uStack_2c;
     }
-    if ((bVar3 && param_3 == uVar2) &&
-       (iVar1 = func_020667c8(param_1,uStack_2e,param_4,param_5), iVar1 == 0)) break;
+    { int okm_condition = !!((bVar3 && param_3 == uVar2) &&
+       (iVar1 = func_020667c8(param_1,uStack_2e,param_4,param_5), iVar1 == 0)); if (okm_condition) { break; } }
     iVar1 = func_0200b210(param_2,abStack_30,&local_38);
   }
   return 0;

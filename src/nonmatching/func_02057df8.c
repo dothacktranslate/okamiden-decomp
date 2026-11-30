@@ -88,10 +88,10 @@ uint func_02057df8(int param_1,uint param_2,ushort *param_3,int *param_4,int *pa
                  int param_7)
 
 {
-  int iVar1;
+  uint uVar7;
   longlong lVar3;
   uint *puVar5;
-  uint uVar7;
+  int iVar1;
   uint local_48;
   int local_30;
   longlong lVar2;
@@ -109,7 +109,9 @@ uint func_02057df8(int param_1,uint param_2,ushort *param_3,int *param_4,int *pa
   if (param_2 != 0) {
     do {
       puVar5 = (uint *)(local_48 + param_1 * 8);
-      iVar8 = *(int *)(param_3 + 2) + local_48 * 6;
+      {
+          iVar8 = *(int *)(param_3 + 2) + local_48 * 6;
+      }
       *(undefined2 *)(param_1 + local_48 * 8) =
            *(undefined2 *)(*(int *)(param_3 + 2) + local_48 * 6);
       *(undefined2 *)((int)puVar5 + 2) = *(undefined2 *)(iVar8 + 2);
@@ -145,11 +147,11 @@ uint func_02057df8(int param_1,uint param_2,ushort *param_3,int *param_4,int *pa
                   (longlong)param_4[2] * (longlong)local_2c + 0x1000;
           lVar3 = (longlong)local_30 * (longlong)param_4[1] +
                   (longlong)param_4[3] * (longlong)local_2c + 0x1000;
-          if (!(uVar4 == 0x100 || uVar4 == 0x300)) {
+          { int okm_condition = !!(!(uVar4 == 0x100 || uVar4 == 0x300)); if (okm_condition) { {
             uVar7 = *puVar5 & ((unsigned int)0xc1fffcff) | uVar4;
-          } else {
+          } } else { {
             uVar7 = *puVar5 & ((unsigned int)0xc1fffcff) | uVar4 | (uint)param_6 << 0x19;
-          }
+          } } }
           *puVar5 = uVar7;
           iVar1 = (int)(*puVar5 & ((unsigned int)0xc000c000) & 0xc000) >> 0xe;
           iVar8 = ((*puVar5 & ((unsigned int)0xc000c000)) >> 0x1e) * 2;

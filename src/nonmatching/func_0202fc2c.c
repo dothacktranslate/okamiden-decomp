@@ -104,9 +104,9 @@ void func_0202fc2c(int param_1)
     }
     uVar2 = *(int *)(param_1 + 0x80) + 1;
     *(uint *)(param_1 + 0x80) = uVar2;
-    if (*(uint *)(param_1 + 0x7c) < uVar2) {
+    { int okm_condition = !!(*(uint *)(param_1 + 0x7c) < uVar2); if (okm_condition) { {
       *(undefined4 *)(param_1 + 0x7c) = 0;
-    }
+    } } }
   }
   return;
 }

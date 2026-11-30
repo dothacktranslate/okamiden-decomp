@@ -95,19 +95,18 @@ void func_02046c8c(int param_1)
 
   piVar1 = (int *)func_02045fac();
   iVar2 = piVar1[1];
-  if ((iVar2 == 6) || (iVar2 == 7)) {
+  { int okm_condition = !!((iVar2 == 6) || (iVar2 == 7)); if (okm_condition) { {
     puVar3 = *(undefined4 **)(param_1 + 8);
     *puVar3 = *(undefined4 *)(*piVar1 + 0xc);
     puVar3[1] = 5;
-  }
-  else if (!(iVar2 == 8)) {
+  } } else { if (!(iVar2 == 8)) {
     *(undefined4 *)(*(int *)(param_1 + 8) + 4) = 0;
   } else {
     iVar2 = *piVar1;
     puVar3 = *(undefined4 **)((8 + param_1));
     *puVar3 = *(undefined4 *)(iVar2 + 0x48);
     puVar3[1] = *(undefined4 *)(iVar2 + 0x4c);
-  }
+  } } }
   *(int *)(param_1 + 8) = *(int *)((8 + param_1)) + 8;
   return;
 }

@@ -115,9 +115,9 @@ bool func_020509f4(uint param_1,byte *param_2,byte *param_3)
       }
       if ((param_2[2] == 0x2d) && (param_2 = param_2 + 3, param_2 < param_3)) break;
       param_2 = pbVar1;
-      if (*pbVar1 == param_1) {
+      { int okm_condition = !!(*pbVar1 == param_1); if (okm_condition) { {
         return bVar4;
-      }
+      } } }
     }
     uVar3 = (uint)*pbVar1;
     bVar5 = SBORROW4(uVar3,param_1);

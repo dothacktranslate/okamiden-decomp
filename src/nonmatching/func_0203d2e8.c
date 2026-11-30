@@ -93,11 +93,10 @@ void func_0203d2e8(int param_1,undefined4 param_2)
 {
   int *piVar1;
 
-  for (piVar1 = *(int **)(param_1 + 0x10); piVar1 != (int *)(param_1 + 0x10);
-      piVar1 = (int *)*piVar1) {
+  { piVar1 = *(int **)(param_1 + 0x10); { if (piVar1 != (int *)(param_1 + 0x10)) { do { {
     if ((piVar1[2] & 0x40000000U) != 0) {
       func_0203cd8c(piVar1 + -1,param_2);
     }
-  }
+  } piVar1 = (int *)*piVar1; } while (piVar1 != (int *)(param_1 + 0x10)); } } }
   return;
 }

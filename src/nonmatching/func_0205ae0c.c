@@ -118,10 +118,10 @@ void func_0205ae0c(int *param_1,int param_2)
     if (*(byte *)(param_2 + 0x18) <= *(byte *)(iVar2 + 0x18)) {
       iVar1 = *(int *)(param_2 + 0x10);
       iVar3 = param_2;
-      while (iVar1 != 0) {
+      { if (iVar1 != 0) { do {
         iVar3 = *(int *)(iVar3 + 0x10);
         iVar1 = *(int *)(iVar3 + 0x10);
-      }
+      } while (iVar1 != 0); } }
       *(int *)(iVar4 + 0x10) = param_2;
       *(int *)(iVar3 + 0x10) = iVar2;
       return;

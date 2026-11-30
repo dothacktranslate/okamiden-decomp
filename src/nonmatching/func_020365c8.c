@@ -93,8 +93,7 @@ int * func_020365c8(int param_1,undefined4 param_2)
   int *piVar2;
 
   iVar1 = func_02036390(param_2);
-  for (piVar2 = *(int **)(param_1 + 0xc); (piVar2 != (int *)0x0 && (iVar1 != *piVar2));
-      piVar2 = (int *)piVar2[3]) {
-  }
+  { piVar2 = *(int **)(param_1 + 0xc); { if ((piVar2 != (int *)0x0 && (iVar1 != *piVar2))) { do { {
+  } piVar2 = (int *)piVar2[3]; } while ((piVar2 != (int *)0x0 && (iVar1 != *piVar2))); } } }
   return piVar2 + 4;
 }

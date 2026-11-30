@@ -98,10 +98,10 @@ bool func_0200c730(int param_1)
 
   bVar1 = false;
   func_02008b6c();
-  if (((*(uint *)(param_1 + 0xc) & 1) != 0) &&
-     (uVar3 = *(uint *)(param_1 + 0xc) & 0x44, bVar1 = uVar3 == 0, uVar3 == 0)) {
+  { int okm_condition = !!(((*(uint *)(param_1 + 0xc) & 1) != 0) &&
+     (uVar3 = *(uint *)(param_1 + 0xc) & 0x44, bVar1 = uVar3 == 0, uVar3 == 0)); if (okm_condition) { {
     *(uint *)(param_1 + 0xc) = *(uint *)(param_1 + 0xc) | 4;
-  }
+  } } }
   func_02008b80();
   if (bVar1) {
     func_0200bdf8(param_1);
@@ -109,10 +109,10 @@ bool func_0200c730(int param_1)
   else {
     uVar2 = func_02008b6c();
     uVar3 = *(uint *)(param_1 + 0xc);
-    while ((uVar3 & 1) != 0) {
+    { if ((uVar3 & 1) != 0) { do {
       func_02007000(param_1 + 0x18);
       uVar3 = *(uint *)(param_1 + 0xc);
-    }
+    } while ((uVar3 & 1) != 0); } }
     func_02008b80(uVar2);
   }
   return *(int *)(param_1 + 0x14) == 0;

@@ -122,7 +122,7 @@ void func_02062088(uint *param_1)
   local_34 = 0;
   local_38 = 0;
   local_3c = 0;
-  if ((local_40 & 4) == 0) {
+  { int okm_condition = !!((local_40 & 4) == 0); if (okm_condition) { {
     if ((local_40 & 1) == 0) {
       local_40 = param_1[6];
       local_30 = param_1[7];
@@ -141,8 +141,7 @@ void func_02062088(uint *param_1)
       local_40 = 0x1000;
       local_30 = 0x1000;
     }
-  }
-  else {
+  } } else { {
     bVar2 = (local_40 & 1) != 0;
     if (bVar2) {
       local_40 = 0x1000;
@@ -154,7 +153,7 @@ void func_02062088(uint *param_1)
       local_40 = param_1[6];
       local_30 = param_1[7];
     }
-  }
+  } } }
   uVar1 = param_1[0xc];
   if (uVar1 != 0x1000) {
     local_40 = (uint)((longlong)(int)uVar1 * (longlong)(int)local_40) >> 0xc |

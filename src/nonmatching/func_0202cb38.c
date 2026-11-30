@@ -94,12 +94,11 @@ void func_0202cb38(int param_1,int param_2)
   int *piVar1;
 
   if ((*(uint *)(*(unsigned int *)0x0202cb7c) & 1) == 0) {
-    for (piVar1 = *(int **)(param_1 + 0x20); piVar1 != (int *)(param_1 + 0x20);
-        piVar1 = (int *)*piVar1) {
+    { piVar1 = *(int **)(param_1 + 0x20); { if (piVar1 != (int *)(param_1 + 0x20)) { do { {
       if ((piVar1[-7] & 4U) != 0) {
         func_0202facc(piVar1 + -0x46,param_2 + piVar1[-2]);
       }
-    }
+    } piVar1 = (int *)*piVar1; } while (piVar1 != (int *)(param_1 + 0x20)); } } }
   }
   return;
 }

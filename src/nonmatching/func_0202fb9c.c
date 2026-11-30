@@ -97,7 +97,7 @@ void func_0202fb9c(int param_1)
   int iVar4;
 
   uVar2 = *(uint *)(param_1 + 0x88);
-  if ((uVar2 != 0) && (uVar3 = *(uint *)(param_1 + 0x8c), uVar2 >= uVar3)) {
+  { int okm_condition = !!((uVar2 != 0) && (uVar3 = *(uint *)(param_1 + 0x8c), uVar2 >= uVar3)); if (okm_condition) { {
     iVar4 = *(int *)(*(int *)(param_1 + 0x48) + 0xa8) + (uint)*(ushort *)(param_1 + 0x98) * 0x48;
     uVar1 = func_0201ebe0(*(int *)(param_1 + 0x94) * (uVar2 - uVar3) +
                          *(int *)(param_1 + 0x90) * uVar3);
@@ -109,6 +109,6 @@ void func_0202fb9c(int param_1)
     if (*(uint *)(param_1 + 0x88) < uVar2) {
       *(undefined4 *)(param_1 + 0x88) = 0;
     }
-  }
+  } } }
   return;
 }

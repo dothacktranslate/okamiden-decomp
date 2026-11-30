@@ -114,7 +114,7 @@ void func_0200d12c(int param_1)
     puVar6 = (undefined4 *)0x0;
     puVar4 = (undefined4 *)0x0;
     puVar9 = puVar11;
-    while (puVar2 = puVar9, puVar1 = puVar4, puVar2 != (undefined4 *)0x0) {
+    { if (puVar2 = puVar9, puVar1 = puVar4, puVar2 != (undefined4 *)0x0) { do {
       uVar10 = puVar2[2];
       puVar9 = (undefined4 *)*puVar2;
       if ((((uVar10 <= 0) && (uVar7 <= (uint)puVar2[1])) && ((uint)puVar2[1] < uVar8)) ||
@@ -136,7 +136,7 @@ void func_0200d12c(int param_1)
           *puVar1 = puVar9;
         }
       }
-    }
+    } while (puVar2 = puVar9, puVar1 = puVar4, puVar2 != (undefined4 *)0x0); } }
     func_02008b80();
     if (puVar5 == (undefined4 *)0x0) break;
     do {

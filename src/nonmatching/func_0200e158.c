@@ -158,15 +158,14 @@ undefined4 func_0200e158(undefined4 param_1,int param_2,int *param_3,int param_4
   int iVar2;
 
   iVar2 = *(int *)(param_2 + 4);
-  if (param_4 == 0) {
-    iVar1 = *(int *)(iVar2 + 4);
-  }
-  else if ((param_4 == 1) || (param_4 != 2)) {
+  { if (!(param_4 == 0)) { if ((param_4 == 1) || (param_4 != 2)) {
     iVar1 = *(int *)(iVar2 + 0xc);
   }
   else {
     iVar1 = *(int *)(iVar2 + 8);
-  }
+  } } else { {
+    iVar1 = *(int *)(iVar2 + 4);
+  } } }
   iVar1 = *param_3 + iVar1;
   if ((*(int *)(iVar2 + 4) <= iVar1) && (iVar1 <= *(int *)(iVar2 + 8))) {
     *(int *)(iVar2 + 0xc) = iVar1;

@@ -118,13 +118,13 @@ undefined4 func_0204ecf8(undefined4 param_1,undefined4 param_2,undefined4 param_
   func_02046ae8(param_1,((unsigned int)0xffffd8f0),((unsigned int)0x0204ef54));
   func_02046ae8(param_1,2,uVar2);
   iVar3 = func_0204661c(param_1,0xffffffff);
-  if (iVar3 != 0) {
+  { int okm_condition = !!(iVar3 != 0); if (okm_condition) { {
     iVar4 = func_02046770(param_1,0xffffffff);
     if (iVar4 == ((unsigned int)0x0204ef58)) {
       func_02047714(param_1,((unsigned int)0x0204ef5c),uVar2);
     }
     return 1;
-  }
+  } } }
   func_02046ae8(param_1,iVar4 + -1,((unsigned int)0x0204ef60));
   iVar4 = func_02046444(param_1,0xffffffff);
   if (iVar4 != 5) {
@@ -137,7 +137,9 @@ undefined4 func_0204ecf8(undefined4 param_1,undefined4 param_2,undefined4 param_
     func_02046b84(param_1,0xfffffffe,iVar4);
     iVar3 = func_02046444(param_1,0xffffffff);
     if (iVar3 == 0) {
-      uVar5 = func_02046654(param_1,0xfffffffe,0);
+      {
+          uVar5 = func_02046654(param_1,0xfffffffe,0);
+      }
       func_02047714(param_1,uVar1,uVar2,uVar5);
     }
     func_020468f0(param_1,uVar2);

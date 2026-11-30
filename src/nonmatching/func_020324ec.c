@@ -93,7 +93,7 @@ int func_020324ec(byte *param_1,byte *param_2,int param_3)
   byte bVar2;
 
   if ((param_1 != (byte *)0x0) && (param_2 != (byte *)0x0)) {
-    while (param_3 != 0) {
+    for (;;) { if (!(param_3 != 0)) break; {
       param_3 = param_3 + -1;
       bVar1 = *param_1;
       bVar2 = *param_2;
@@ -102,7 +102,7 @@ int func_020324ec(byte *param_1,byte *param_2,int param_3)
       if ((uint)bVar1 - (uint)0U < bVar2) {
         return (uint)bVar1 - (uint)bVar2;
       }
-    }
+    } }
   }
   return 0;
 }

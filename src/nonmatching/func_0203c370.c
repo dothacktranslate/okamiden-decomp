@@ -96,10 +96,10 @@ void func_0203c370(int param_1,undefined4 param_2,int param_3)
     return;
   }
   do {
-    if (piVar1[5] == param_3) {
+    { int okm_condition = !!(piVar1[5] == param_3); if (okm_condition) { {
       func_0203bd10();
       return;
-    }
+    } } }
     piVar1 = (int *)*piVar1;
   } while (piVar1 != (int *)(param_1 + 0x10));
   return;

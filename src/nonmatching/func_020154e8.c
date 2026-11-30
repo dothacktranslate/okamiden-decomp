@@ -190,7 +190,7 @@ void func_020154e8(int param_1,int param_2,uint param_3,code *param_4,int *param
     param_5[1] = (param_2 + -1) * param_3 + param_1;
     *(int *)((int)piVar13 + -4) = 0x20 - LZCOUNT(param_3);
     piVar9 = param_5 + 2;
-    while (piVar9 != param_5) {
+    for (;;) { if (!(piVar9 != param_5)) break; {
       puVar12 = (undefined4 *)piVar9[-1];
       piVar10 = piVar9 + -2;
       puVar11 = (undefined4 *)*piVar10;
@@ -329,7 +329,7 @@ void func_020154e8(int param_1,int param_2,uint param_3,code *param_4,int *param
           }
         }
       }
-    }
+    } }
   }
   return;
 }

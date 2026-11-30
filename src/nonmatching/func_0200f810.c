@@ -91,18 +91,12 @@ void func_0200f810(int param_1,undefined4 param_2,undefined4 param_3)
 {
   int iVar1;
 
-  if (param_1 == 1) {
-    iVar1 = 1;
-  }
-  else if (param_1 == 2) {
+  { if (!(param_1 == 1)) { if (param_1 == 2) {
     iVar1 = 3;
   }
-  else if (param_1 == 3) {
-    iVar1 = 2;
-  }
-  else {
-    iVar1 = 0;
-  }
+  else if (!(param_1 == 3)) { iVar1 = 0; } else { iVar1 = 2; } } else { {
+    iVar1 = 1;
+  } } }
   if (iVar1 != 0) {
     func_0200f790(iVar1,0,0,param_2,param_3);
     return;

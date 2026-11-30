@@ -98,9 +98,9 @@ int func_020217d4(int param_1,int param_2,uint param_3,code *param_4)
   if (iVar2 != 0) {
     if (param_3 != 0) {
       *(int *)(iVar2 + param_3 + -4) = param_1;
-      if (7 < param_3) {
+      { int okm_condition = !!(7 < param_3); if (okm_condition) { {
         *(int *)(iVar2 + param_3 + -8) = param_2;
-      }
+      } } }
     }
     if (param_4 != (code *)0x0) {
       iVar1 = iVar2 + param_3;

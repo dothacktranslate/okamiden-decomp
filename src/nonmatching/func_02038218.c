@@ -104,7 +104,7 @@ void func_02038218(int param_1)
       if ((*(uint *)(8 + param_1) & uVar5) == 0) {
         iVar4 = uVar3 * 0xc + *(int *)(param_1 + 0xc);
         piVar1 = (int *)*(int *)(iVar4 + 4);
-        while (piVar1 != (int *)(iVar4 + 4)) {
+        { if (piVar1 != (int *)(iVar4 + 4)) { do {
           iVar2 = func_02038134(param_1,piVar1 + -1);
           if (iVar2 == 1) {
             piVar1 = (int *)*piVar1;
@@ -113,7 +113,7 @@ void func_02038218(int param_1)
             func_020380d4(apiStack_2c,param_1,iVar4,piVar1 + -1);
             piVar1 = apiStack_2c[0];
           }
-        }
+        } while (piVar1 != (int *)(iVar4 + 4)); } }
       }
       uVar3 = uVar3 + 1;
       uVar5 = uVar5 << 1;

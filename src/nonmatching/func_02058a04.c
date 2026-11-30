@@ -104,7 +104,7 @@ int func_02058a04(int *param_1,int param_2,undefined4 param_3,undefined4 *param_
   puStack_24 = param_4;
   iVar2 = (*pcVar5)(&local_28);
   uVar1 = ((unsigned int)0x0000ffff);
-  while ((iVar2 != 0 && (iVar2 != 10))) {
+  for (;;) { if (!((iVar2 != 0 && (iVar2 != 10)))) break; {
     uVar3 = func_02058974(param_1);
     if (uVar3 == uVar1) {
       uVar3 = (uint)*(ushort *)(*param_1 + 2);
@@ -112,7 +112,7 @@ int func_02058a04(int *param_1,int param_2,undefined4 param_3,undefined4 *param_
     iVar2 = func_020589bc(param_1,uVar3);
     iVar4 = iVar4 + param_2 + *(char *)(iVar2 + 2);
     iVar2 = (*pcVar5)(&local_28);
-  }
+  } }
   if (param_4 != (undefined4 *)0x0) {
     if (iVar2 != 10) {
       local_28 = 0;

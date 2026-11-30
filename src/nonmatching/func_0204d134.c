@@ -90,12 +90,13 @@ void func_0204d134(undefined4 param_1,int param_2)
   int iVar1;
 
   iVar1 = *(byte *)(param_2 + 7) - 1;
-  if (*(char *)(param_2 + 6) == '\0') {
+  { int okm_condition = !!(!(*(char *)(param_2 + 6) == '\0')); if (okm_condition) { {
+    {
+        iVar1 = iVar1 * 8 + 0x1c;
+    }
+  } } else { {
     iVar1 = iVar1 * 4 + 0x18;
-  }
-  else {
-    iVar1 = iVar1 * 8 + 0x1c;
-  }
+  } } }
                     /* WARNING: Could not recover jumptable at 0x0204d15c. Too many branches */
                     /* WARNING: Treating indirect jump as call */
   ((code *)(*(unsigned int *)0x0204d160))(param_1,param_2,iVar1,0);

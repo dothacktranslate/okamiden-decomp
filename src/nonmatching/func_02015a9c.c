@@ -92,12 +92,12 @@ char * func_02015a9c(char *param_1,char *param_2)
 
   cVar1 = *param_2;
   pcVar2 = param_1;
-  while (cVar1 != '\0') {
+  { if (cVar1 != '\0') { do {
     *pcVar2 = *param_2;
     param_2 = param_2 + 1;
     pcVar2 = pcVar2 + 1;
     cVar1 = *param_2;
-  }
+  } while (cVar1 != '\0'); } }
   *pcVar2 = '\0';
   return param_1;
 }

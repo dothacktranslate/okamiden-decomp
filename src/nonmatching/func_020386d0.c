@@ -96,7 +96,7 @@ uint func_020386d0(int param_1,undefined4 param_2)
 
   piVar3 = *(int **)(0x10 + param_1);
   uVar2 = 0;
-  while (piVar3 != (int *)(param_1 + 0x10)) {
+  { if (piVar3 != (int *)(param_1 + 0x10)) { do {
     uVar4 = 0;
     iVar1 = func_020383dc(piVar3 + -1,param_2);
     if (iVar1 != 0) {
@@ -106,6 +106,6 @@ uint func_020386d0(int param_1,undefined4 param_2)
     if (iVar1 != 0) {
       uVar2 = 1 | uVar2 << (uVar4 & 0xff);
     }
-  }
+  } while (piVar3 != (int *)(param_1 + 0x10)); } }
   return uVar2;
 }

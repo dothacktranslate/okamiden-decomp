@@ -132,7 +132,7 @@ void func_0203bd10(int param_1,int param_2,undefined4 param_3,undefined4 param_4
           pcVar3 = *(char **)(iVar9 + 0x54);
           iVar4 = 0;
           cVar2 = *pcVar3;
-          while (cVar2 != '\0') {
+          { if (cVar2 != '\0') { do {
             if (pcVar3[iVar4] == '\\') {
               iVar8 = iVar4 + 1;
             }
@@ -141,7 +141,7 @@ void func_0203bd10(int param_1,int param_2,undefined4 param_3,undefined4 param_4
             }
             iVar4 = iVar4 + 1;
             cVar2 = pcVar3[iVar4];
-          }
+          } while (cVar2 != '\0'); } }
           func_02018ba4(local_60,((unsigned int)0x0203be7c),((unsigned int)0x0203be80),pcVar3 + iVar8);
           func_02018db8(*(undefined4 *)(iVar9 + 0x54),local_60);
         } else {

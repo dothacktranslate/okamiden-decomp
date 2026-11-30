@@ -91,9 +91,9 @@ uint func_0201e6e8(uint param_1)
   uint uVar2;
   int iVar3;
 
-  if (param_1 == 0) {
+  { int okm_condition = !!(param_1 == 0); if (okm_condition) { {
     return 0;
-  }
+  } } }
   iVar3 = 0x9e;
   if (-1 < (int)param_1) {
     iVar3 = LZCOUNT(param_1);

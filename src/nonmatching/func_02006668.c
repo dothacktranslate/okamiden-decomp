@@ -37,19 +37,19 @@ void func_02006668(void)
 
   puVar4 = (*(volatile unsigned int *)0x0200672cU);
   piVar3 = (*(volatile unsigned int *)0x02006728U);
-  if ((*(volatile unsigned int *)0x02006728U) != 0) {
+  { int okm_condition = !!((*(volatile unsigned int *)0x02006728U) != 0); if (okm_condition) { {
     return;
-  }
+  } } }
   (*(volatile unsigned int *)0x0200672cU) = 0;
   *piVar3 = 1;
   func_02006784(0x7e,puVar4,0,piVar3,in_r3);
   sVar1 = *(short *)((int)puVar4 + 6);
   puVar2 = (*(volatile unsigned int *)0x02006730U);
-  while ((*(volatile unsigned int *)0x02006730U) = puVar2, sVar1 != 0) {
+  for (;;) { if (!((*(volatile unsigned int *)0x02006730U) = puVar2, sVar1 != 0)) break; {
     func_02000148(0x400);
     puVar2 = (*(volatile unsigned int *)0x02006730U);
     sVar1 = *(short *)((int)puVar4 + 6);
-  }
+  } }
   *puVar2 = 0xffffffff;
   puVar2[1] = 0xffff0000;
   func_020098a0(0,puVar2 + 4,0x28);

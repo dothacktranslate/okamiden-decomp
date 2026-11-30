@@ -98,11 +98,11 @@ void func_02007558(undefined4 param_1)
 
   uVar1 = func_02008b6c();
   iVar3 = *(int *)(((unsigned int)0x020075a4) + 4);
-  while (iVar2 = func_02007000(param_1), iVar2 == 0) {
+  for (;;) { if (!(iVar2 = func_02007000(param_1), iVar2 == 0)) break; {
     *(undefined4 *)(iVar3 + 0x84) = param_1;
     func_02007000(param_1);
     *(signed char *)(iVar3 + 0x84) = 0;
-  }
+  } }
   func_02008b80(uVar1);
   return;
 }

@@ -92,8 +92,8 @@ uint func_0203633c(uint param_1)
   int uVar1;
 
   uVar1 = func_020362c4();
-  if (param_1 != 0) {
+  { int okm_condition = !!(param_1 != 0); { int okm_condition_x = !!(okm_condition); if (okm_condition_x) { { {
     uVar1 = (uint)((ulonglong)param_1 * (ulonglong)uVar1 >> 0x20);
-  }
+  } } } } }
   return uVar1;
 }

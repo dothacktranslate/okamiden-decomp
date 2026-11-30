@@ -117,13 +117,13 @@ void func_0204fe70(int param_1,int param_2)
     if (0 < iVar3) {
       do {
         piVar1 = (int *)*(int *)(*piVar5 + iVar6 * 4);
-        while (piVar1 != (int *)0x0) {
+        { if (piVar1 != (int *)0x0) { do {
           iVar3 = *piVar1;
           uVar4 = piVar1[2] & param_2 - 1U;
           *piVar1 = *(undefined4 *)(iVar2 + uVar4 * 4);
           *(int **)(iVar2 + uVar4 * 4) = piVar1;
           piVar1 = (int *)iVar3;
-        }
+        } while (piVar1 != (int *)0x0); } }
         iVar3 = piVar5[2];
         iVar6 = iVar6 + 1;
       } while (iVar6 < iVar3);

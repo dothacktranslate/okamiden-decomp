@@ -97,17 +97,16 @@ int func_02046f78(int param_1)
   iVar3 = 1;
   piVar1 = (int *)func_02045fac();
   iVar2 = piVar1[1];
-  if ((iVar2 == 6) || (iVar2 == 7)) {
+  { int okm_condition = !!((iVar2 == 6) || (iVar2 == 7)); if (okm_condition) { {
     *(undefined4 *)(*piVar1 + 0xc) = *(undefined4 *)(*(int *)(param_1 + 8) + -8);
-  }
-  else if (iVar2 == 8) {
+  } } else { if (iVar2 == 8) {
     iVar2 = *piVar1;
     *(undefined4 *)(iVar2 + 0x48) = *(undefined4 *)(*(int *)(param_1 + 8) + -8);
     *(undefined4 *)(iVar2 + 0x4c) = 5;
   }
   else {
     iVar3 = 0;
-  }
+  } } }
   if (((iVar3 != 0) && ((*(byte *)(*(int *)(*(int *)(param_1 + 8) + -8) + 5) & 3) != 0)) &&
      ((*(byte *)(*piVar1 + 5) & 4) != 0)) {
     func_0204e3d4(param_1);

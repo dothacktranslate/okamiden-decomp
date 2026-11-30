@@ -128,8 +128,8 @@ uint func_0201e0e0(uint param_1,uint param_2,uint param_3,uint param_4)
   if (bVar3 && (!bVar1 || bVar2)) {
     param_1 = 1;
   }
-  if (!bVar3 || bVar1) { if (!bVar2) {
+  { int okm_condition = !!(!bVar3); if (!okm_condition) okm_condition = !!(bVar1); if (okm_condition) { { if (!bVar2) {
     param_1 = 0;
-  } }
+  } } } }
   return param_1;
 }

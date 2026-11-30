@@ -111,9 +111,9 @@ int func_0203c114(int param_1,undefined4 param_2)
   iVar1 = func_02035038((*(unsigned int *)0x0203c210),auStack_58);
   if (iVar1 != 0) {
     uStack_5c = func_020346b8(*(undefined4 *)(param_1 + 4),4);
-    if ((0x28 < uStack_5c) &&
+    { int okm_condition = !!((0x28 < uStack_5c) &&
        (iVar1 = (**(code **)(**(int **)(param_1 + 4) + 8))(*(int **)(param_1 + 4),0x28,4,auStack_58)
-       , iVar1 != 0)) {
+       , iVar1 != 0)); if (okm_condition) { {
       iVar2 = 0;
       if (iVar1 != 0) {
         iVar2 = func_0203bb78();
@@ -122,7 +122,7 @@ int func_0203c114(int param_1,undefined4 param_2)
       func_02035834(auStack_70,param_1 + 0xc,param_1 + 0x10,iVar2 + 4);
       *(uint *)(param_1 + 0x18) = *(uint *)(param_1 + 0x18) | 1;
       return iVar2;
-    }
+    } } }
     return 0;
   }
   return 0;

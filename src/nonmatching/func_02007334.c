@@ -97,12 +97,11 @@ void func_02007334(undefined4 *param_1,int param_2,int param_3)
     uVar2 = param_3 - 0x44;
   }
   param_1[0xe] = uVar2;
-  if ((param_2 + 4U & 1) == 0) {
-    uVar1 = 0x1f;
-  }
-  else {
+  { { int okm_condition = !!(!((param_2 + 4U & 1) == 0)); if (okm_condition) { { {
     uVar1 = 0x3f;
-  }
+  } } } else { { {
+    uVar1 = 0x1f;
+  } } } } }
   *param_1 = uVar1;
   param_1[1] = 0;
   param_1[2] = 0;

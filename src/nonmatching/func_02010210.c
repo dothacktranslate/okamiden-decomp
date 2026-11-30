@@ -103,15 +103,15 @@ void func_02010210(void)
   if (iVar2 != 1) {
     iVar2 = func_0200f924(2,0);
     uVar1 = ((unsigned int)0x00051d23);
-    while (iVar2 != 0) {
+    { if (iVar2 != 0) { do {
       func_02008be8(uVar1);
       iVar2 = func_0200f924(2,0);
-    }
+    } while (iVar2 != 0); } }
     iVar2 = func_0201003c(1);
-    while (iVar2 == 0) {
+    { if (iVar2 == 0) { do {
       func_02008be8(5);
       iVar2 = func_0201003c(1);
-    }
+    } while (iVar2 == 0); } }
   }
   (*(unsigned int *)0x020102b0) = uVar3;
   return;

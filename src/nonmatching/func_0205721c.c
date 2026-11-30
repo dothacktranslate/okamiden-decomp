@@ -87,18 +87,19 @@ extern int LZCOUNT();
 void func_0205721c(int *param_1)
 
 {
-  code *UNRECOVERED_JUMPTABLE;
   int iVar1;
   ushort *puVar2;
+  code *UNRECOVERED_JUMPTABLE;
 
   UNRECOVERED_JUMPTABLE = ((unsigned int)0x02057270);
   puVar2 = (ushort *)param_1[7];
-  if ((uint)(0 < param_1[5]) == param_1[2]) {
+  { int okm_condition = !!(!((uint)(0 < param_1[5]) == param_1[2])); if (okm_condition) { {
+    {
+        iVar1 = *(int *)(puVar2 + 6) + (uint)puVar2[1] * 8;
+    }
+  } } else { {
     iVar1 = *(int *)(puVar2 + 6) + (uint)*puVar2 * 8 + -8;
-  }
-  else {
-    iVar1 = *(int *)(puVar2 + 6) + (uint)puVar2[1] * 8;
-  }
+  } } }
   *param_1 = iVar1;
   param_1[1] = iVar1;
   param_1[4] = 0;

@@ -105,9 +105,9 @@ void func_020071d0(uint param_1)
   *(undefined1 **)(local_3c + 0xb0) = auStack_38;
   uVar1 = uVar1 * param_1 >> 6;
   func_020085f4(auStack_38,(int)uVar1,(int)(uVar1 >> 0x20),((unsigned int)0x0200726c),&local_3c);
-  while (local_3c != 0) {
+  { if (local_3c != 0) { do {
     func_02007000(0);
-  }
+  } while (local_3c != 0); } }
   func_02008b80(uVar2);
   return;
 }

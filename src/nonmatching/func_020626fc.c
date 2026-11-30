@@ -149,14 +149,14 @@ void func_020626fc(uint *param_1)
                (int)((ulonglong)((longlong)(int)uVar2 * (longlong)(int)local_20) >> 0x20) << 0x14;
   }
   uVar2 = param_1[0xd];
-  if (uVar2 != 0x1000) {
+  { int okm_condition = !!(uVar2 != 0x1000); if (okm_condition) { {
     local_40 = (uint)((longlong)(int)uVar2 * (longlong)(int)local_40) >> 0xc |
                (int)((ulonglong)((longlong)(int)uVar2 * (longlong)(int)local_40) >> 0x20) << 0x14;
     local_3c = (uint)((longlong)(int)uVar2 * (longlong)(int)local_3c) >> 0xc |
                (int)((ulonglong)((longlong)(int)uVar2 * (longlong)(int)local_3c) >> 0x20) << 0x14;
     local_1c = (uint)((longlong)(int)uVar2 * (longlong)(int)local_1c) >> 0xc |
                (int)((ulonglong)((longlong)(int)uVar2 * (longlong)(int)local_1c) >> 0x20) << 0x14;
-  }
+  } } }
   func_0205e0c0(local_58,&local_54,0x12);
   return;
 }

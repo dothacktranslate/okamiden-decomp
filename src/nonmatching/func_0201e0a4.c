@@ -89,9 +89,9 @@ undefined8 func_0201e0a4(uint param_1)
 {
   int iVar1;
 
-  if (param_1 == 0) {
+  { int okm_condition = !!(param_1 == 0); if (okm_condition) { {
     return 0;
-  }
+  } } }
   iVar1 = 0x41e;
   if (-1 < (int)param_1) {
     iVar1 = LZCOUNT(param_1);

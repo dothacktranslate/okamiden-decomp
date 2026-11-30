@@ -120,10 +120,10 @@ undefined4 func_02032e4c(uint *param_1,int param_2,undefined4 param_3,int param_
         return 1;
       }
       cVar1 = func_02013c70();
-      if (((cVar1 == '\x01') || (cVar1 = func_02013c70(), cVar1 == '\x02')) ||
-         (cVar1 = func_02013c70(), cVar1 == '\x03')) {
+      { int okm_condition = !!(((cVar1 == '\x01') || (cVar1 = func_02013c70(), cVar1 == '\x02')) ||
+         (cVar1 = func_02013c70(), cVar1 == '\x03')); if (okm_condition) { {
         unaff_r11 = func_02013bc4(uVar4,param_3,param_4,0,0,0,6,1,0);
-      }
+      } } }
       uVar3 = func_02012f68();
       param_1[2] = uVar3;
       func_02013030((short)param_1[3]);

@@ -143,14 +143,13 @@ func_02067244(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefine
     func_020685ac(iVar4 + 0xf0);
     func_020685c4(iVar4 + 0xf0,0x7f00,1);
     cVar2 = *(char *)(iVar4 + 200);
-    if (cVar2 == '\0') {
-      unaff_r6 = 0;
-    }
-    else if (cVar2 == '\x01') {
+    { if (!(cVar2 == '\0')) { if (cVar2 == '\x01') {
       unaff_r6 = 1;
     } else if (cVar2 == '\x02') {
       unaff_r6 = 1;
-    }
+    } } else { {
+      unaff_r6 = 0;
+    } } }
     uVar7 = (uint)*(byte *)(iVar4 + 0xca);
     if ((*(byte *)((int)param_2 + 7) & 1) != 0) {
       uVar7 = 2;

@@ -99,12 +99,12 @@ void func_0206518c(int param_1)
     return;
   }
   iVar1 = *(int *)(param_1 + 0x40);
-  while (iVar1 != 0) {
+  { if (iVar1 != 0) { do {
     uVar2 = func_02008b6c(param_1);
     func_02065090(param_1,1);
     func_02008b80(uVar2);
     iVar1 = *(int *)(param_1 + 0x40);
-  }
+  } while (iVar1 != 0); } }
   func_0200a400(*(unsigned char *)(param_1 + 0x4c),0,1 << (*(unsigned char *)(param_1 + 0x48) & 0xff),0);
   return;
 }

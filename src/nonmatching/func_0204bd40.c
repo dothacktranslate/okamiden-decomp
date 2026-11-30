@@ -90,17 +90,18 @@ extern int func_0204e55c();
 void func_0204bd40(int param_1,int param_2)
 
 {
-  longlong lVar1;
-  uint iVar2;
   uint iVar3;
+  uint iVar2;
+  longlong lVar1;
 
   iVar3 = *(int *)(param_1 + 0x28);
-  if (((unsigned int)0x0aaaaaaa) < param_2 + 1U) {
-    iVar2 = func_0204e544();
-  }
-  else {
+  { int okm_condition = !!(!(((unsigned int)0x0aaaaaaa) < param_2 + 1U)); if (okm_condition) { {
     iVar2 = func_0204e55c(param_1,iVar3,*(int *)(param_1 + 0x30) * 0x18,param_2 * 0x18);
-  }
+  } } else { {
+    {
+        iVar2 = func_0204e544();
+    }
+  } } }
   iVar3 = *(int *)(param_1 + 0x14) - iVar3;
   lVar1 = (longlong)((unsigned int)0x2aaaaaab);
   *(int *)(0x28 + param_1) = iVar2;

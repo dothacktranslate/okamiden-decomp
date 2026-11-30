@@ -113,9 +113,9 @@ undefined8 func_0201e730(uint param_1,uint param_2)
   param_1 = param_1 << (0x20 - uVar4 & 0xff);
   uVar4 = param_1 >> 0xb | uVar2 << 0x15;
   uVar3 = uVar3 | (uVar2 & 0x7fffffff) >> 0xb | (iVar1 + 0x43e) * 0x100000;
-  if (param_1 << 0x15 == 0) {
+  { int okm_condition = !!(param_1 << 0x15 == 0); if (okm_condition) { {
     return CONCAT44(uVar3,uVar4);
-  }
+  } } }
   if ((param_1 << 0x15 & 0x80000000) == 0) {
     return CONCAT44(uVar3,uVar4);
   }

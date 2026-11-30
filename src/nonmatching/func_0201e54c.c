@@ -88,9 +88,9 @@ bool func_0201e54c(uint param_1,uint param_2)
 
 {
   if ((param_1 << 1 < 0xff000001) && (param_2 << 1 < 0xff000001)) {
-    if (((param_1 | param_2) & 0x7fffffff) != 0) {
+    { { int okm_condition = !!(!(((param_1 | param_2) & 0x7fffffff) != 0)); if (okm_condition) { {} } else { { {
       return param_1 == param_2;
-    }
+    } } } } }
     return true;
   }
   return false;

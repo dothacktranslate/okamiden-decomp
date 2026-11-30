@@ -95,7 +95,7 @@ void func_02018f00(char *param_1,char *param_2,int param_3)
   } while (*pcVar1 != '\0');
   for (; param_3 != 0; param_3 = param_3 + -1) {
     *pcVar1 = *param_2;
-    if (*pcVar1 == '\0') break;
+    { int okm_condition = !!(*pcVar1 == '\0'); if (okm_condition) { break; } }
     pcVar1 = pcVar1 + 1;
     param_2 = param_2 + 1;
   }

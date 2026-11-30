@@ -94,9 +94,8 @@ void func_0202ca4c(int param_1,int param_2)
 {
   int *piVar1;
 
-  for (piVar1 = *(int **)(param_1 + 0x20); piVar1 != (int *)(param_1 + 0x20);
-      piVar1 = (int *)*piVar1) {
-  }
+  { piVar1 = *(int **)(param_1 + 0x20); { if (piVar1 != (int *)(param_1 + 0x20)) { do { {
+  } piVar1 = (int *)*piVar1; } while (piVar1 != (int *)(param_1 + 0x20)); } } }
   if (!(param_2 == 0)) {
     func_0203ac7c(0);
   } else {

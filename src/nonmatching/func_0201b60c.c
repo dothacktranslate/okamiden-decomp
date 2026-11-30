@@ -122,13 +122,13 @@ void func_0201b60c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   bVar7 = iVar3 == 0;
   bVar1 = !bVar7;
   func_0201e2b8(0,0,param_2,param_3);
-  if (bVar7) {
+  { int okm_condition = !!(bVar7); if (okm_condition) { {
     *(bool *)param_1 = bVar1;
     *(undefined2 *)(param_1 + 2) = 0;
     *(undefined1 *)(param_1 + 4) = 1;
     *(undefined1 *)(param_1 + 5) = 0;
     return;
-  }
+  } } }
   iVar3 = func_02016974(param_2,param_3);
   if (2 < iVar3) {
     if (bVar1) {

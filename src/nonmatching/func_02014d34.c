@@ -110,10 +110,10 @@ void func_02014d34(int param_1)
     func_020099f0(&local_48,0,0x24);
     uVar1 = func_02008b6c();
     iVar2 = *(int *)(param_1 + 0xc0);
-    while (iVar2 == 0) {
+    { if (iVar2 == 0) { do {
       func_02007000(0);
       iVar2 = *(int *)(param_1 + 0xc0);
-    }
+    } while (iVar2 == 0); } }
     puVar3 = *(undefined4 **)(param_1 + 0xc0);
     local_48 = (code *)*puVar3;
     local_44 = (code *)puVar3[1];

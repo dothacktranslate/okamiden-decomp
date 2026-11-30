@@ -122,10 +122,10 @@ void func_020690f8(uint *param_1,int param_2,undefined4 param_3,undefined4 param
   }
   iVar4 = func_0202404c(*piVar3,0,piVar3,bVar5,param_4);
   uVar1 = 0;
-  if (((iVar4 == 0) || (uVar1 = func_02024020(*(undefined4 *)(*(unsigned int *)0x020692d8),0), (int)uVar1 < -0xf)) ||
-     (uVar1 = func_02024020(*(undefined4 *)(*(unsigned int *)0x020692d8),0), 0xf < (int)uVar1)) {
+  { int okm_condition = !!(((iVar4 == 0) || (uVar1 = func_02024020(*(undefined4 *)(*(unsigned int *)0x020692d8),0), (int)uVar1 < -0xf)) ||
+     (uVar1 = func_02024020(*(undefined4 *)(*(unsigned int *)0x020692d8),0), 0xf < (int)uVar1)); if (okm_condition) { {
     param_2 = 0;
-  }
+  } } }
   uVar2 = *param_1;
   if ((uVar2 & 1) != 0) {
     return;

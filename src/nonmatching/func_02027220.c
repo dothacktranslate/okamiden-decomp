@@ -244,7 +244,7 @@ void func_02027220(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
     return;
   }
 
-  if (uVar2 == 2) {
+  if (!(uVar2 == 2)) {} else {
     unsigned int object_id = (unsigned short)func_020465d8(param_1, 3);
     int engine = *(int *)(*(int *)(*(int *)0x02078d0cU) + 0x5c);
     int object = func_020be4fc(*(int *)(engine + 0x3c), object_id);
@@ -276,12 +276,12 @@ void func_02027220(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
         *counter += count;
       }
       func_020be114(manager, &result, id, value);
-      if (result == -1 && *counter > 0) {
+      { int okm_condition = !!(result == -1); if (okm_condition) okm_condition = !!(*counter > 0); if (okm_condition) { {
         int j;
         int total = *counter;
         for (j = 0; j < total; ++j) func_020a0d5c(engine + 0x88, 32);
         *counter = 0;
-      }
+      } } }
     } else {
       result = -1;
     }

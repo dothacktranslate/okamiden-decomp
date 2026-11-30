@@ -98,11 +98,10 @@ undefined4 func_0204a804(int param_1)
   if (bVar4) {
     uVar1 = (uint)*(byte *)(*piVar3 + 6);
   }
-  if (bVar4 && uVar1 == 0) {
+  { int okm_condition = !!(bVar4); if (okm_condition) okm_condition = !!(uVar1 == 0); if (okm_condition) { {
     uVar2 = *(undefined4 *)(*piVar3 + 0x10);
-  }
-  else {
+  } } else { {
     uVar2 = 0;
-  }
+  } } }
   return uVar2;
 }

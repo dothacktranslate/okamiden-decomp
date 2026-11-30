@@ -155,12 +155,11 @@ uint func_0203dc34(uint param_1,undefined4 param_2,undefined4 param_3,int param_
                         (((int)uVar8 >> 0x1f) * (((unsigned int)0x00000b61) + 0xb10) +
                          (int)((ulonglong)lVar1 >> 0x20) + (uint)(0xfffff7ff < uVar6)) * 0x100000))
           >> 0xc;
-  if ((int)uVar6 < 0) {
-    uVar6 = 0;
-  }
-  else if (0x1f < (int)uVar6) {
+  { if (!((int)uVar6 < 0)) { if (0x1f < (int)uVar6) {
     uVar6 = 0x1f;
-  }
+  } } else { {
+    uVar6 = 0;
+  } } }
   iVar4 = (int)((iVar7 - (uVar9 + 0x800 >> 0xc |
                          (((int)uVar5 >> 0x1f) * ((unsigned int)0x00000582) +
                           (int)((ulonglong)((unsigned int)0x00000582) * (ulonglong)uVar5 >> 0x20) +

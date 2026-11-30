@@ -103,7 +103,7 @@ void func_02065dd4(undefined4 *param_1,int param_2)
   bVar2 = false;
   if (param_2 != 0) {
     uVar1 = *(ushort *)(param_1 + 3);
-    while (param_2 < (int)(uint)uVar1) {
+    { if (param_2 < (int)(uint)uVar1) { do {
       uVar3 = func_02056388(param_1 + 1,0);
       for (iVar4 = func_02056388(uVar3,0); iVar4 != 0; iVar4 = func_02056388(uVar3,iVar4)) {
         if (*(code **)(iVar4 + 0xc) != (code *)0x0) {
@@ -115,7 +115,7 @@ void func_02065dd4(undefined4 *param_1,int param_2)
       }
       func_02056310(param_1 + 1,uVar3);
       uVar1 = *(ushort *)(param_1 + 3);
-    }
+    } while (param_2 < (int)(uint)uVar1); } }
     func_020566f0(*param_1,param_2);
     if (bVar2) {
       func_02065f28();

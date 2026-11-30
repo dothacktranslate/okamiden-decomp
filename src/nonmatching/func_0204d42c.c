@@ -137,7 +137,7 @@ bool func_0204d42c(int param_1,int param_2)
       }
     }
     iVar3 = 1 << *(sbyte *)(param_2 + 7);
-    while (iVar3 != 0) {
+    { if (iVar3 != 0) { do {
       iVar3 = iVar3 + -1;
       piVar2 = (int *)(iVar3 * 0x14 + *(int *)(param_2 + 0x10));
       if (piVar2[1] == 0) {
@@ -151,7 +151,7 @@ bool func_0204d42c(int param_1,int param_2)
           func_0204d1d8(param_1);
         }
       }
-    }
+    } while (iVar3 != 0); } }
     return bVar4 || bVar5;
   }
   return true;

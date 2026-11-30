@@ -107,10 +107,10 @@ void func_0200f4a0(void)
   psVar1[0x19] = 0;
   func_0200b434();
   iVar2 = func_0200b588(8,1);
-  while (iVar2 == 0) {
+  { if (iVar2 == 0) { do {
     func_02000148(100);
     iVar2 = func_0200b588(8,1);
-  }
+  } while (iVar2 == 0); } }
   func_0200b53c(8,((unsigned int)0x0200f52c));
   psVar1 = ((unsigned int)0x0200f528);
   uVar3 = (*(unsigned int *)0x0200f530);

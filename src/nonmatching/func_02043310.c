@@ -27,9 +27,9 @@ void func_02043310(
         node->bytes_14[i][3] = 0;
     }
 
-    for (i = 0; i < 4; i++) {
+    { i = 0; { if (i < 4) { do { {
         (&node->parent_28)[i] = 0;
-    }
+    } i++; } while (i < 4); } } }
 
     node->field_44 = 0;
 }

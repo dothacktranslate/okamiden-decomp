@@ -99,7 +99,7 @@ void func_02065c60(undefined4 *param_1)
 
   bVar1 = false;
   iVar2 = func_02056388(param_1 + 1,0);
-  while (iVar2 != 0) {
+  { if (iVar2 != 0) { do {
     for (iVar3 = func_02056388(iVar2,0); iVar3 != 0; iVar3 = func_02056388(iVar2,iVar3)) {
       if (*(code **)(iVar3 + 0xc) != (code *)0x0) {
         (**(code **)(iVar3 + 0xc))
@@ -110,7 +110,7 @@ void func_02065c60(undefined4 *param_1)
     }
     func_02056310(param_1 + 1,iVar2);
     iVar2 = func_02056388(param_1 + 1,0);
-  }
+  } while (iVar2 != 0); } }
   func_02056674(*param_1,3);
   if (bVar1) {
     func_02065f28();

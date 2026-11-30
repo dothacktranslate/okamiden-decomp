@@ -100,13 +100,13 @@ void func_0204d8a0(undefined4 param_1,int param_2)
   }
   uVar3 = *(uint *)(param_2 + 0x28);
   piVar2 = *(int **)(param_2 + 8);
-  while (uVar3 <= *(uint *)(param_2 + 0x14)) {
+  { if (uVar3 <= *(uint *)(param_2 + 0x14)) { do {
     puVar1 = (uint *)(uVar3 + 8);
     uVar3 = uVar3 + 0x18;
     if (piVar2 < (int *)*puVar1) {
       piVar2 = (int *)*puVar1;
     }
-  }
+  } while (uVar3 <= *(uint *)(param_2 + 0x14)); } }
   piVar4 = *(int **)(param_2 + 0x20);
   if (piVar4 < *(int **)(param_2 + 8)) {
     do {

@@ -140,7 +140,7 @@ undefined4 func_0200d734(int param_1,undefined4 param_2,undefined4 param_3,undef
       }
       local_d0 = 1;
       iVar4 = func_0200dbc4(auStack_104,3,1);
-      while (iVar4 == 0) {
+      { if (iVar4 == 0) { do {
         uVar1 = local_b0;
         if (local_b0 == 0) {
           uVar1 = local_b8;
@@ -150,7 +150,7 @@ undefined4 func_0200d734(int param_1,undefined4 param_2,undefined4 param_3,undef
           break;
         }
         iVar4 = func_0200dbc4(auStack_104,3,1);
-      }
+      } while (iVar4 == 0); } }
     } while ((uVar8 == 0x10000) && (uVar9 = uVar9 + 1, uVar9 < uVar11));
   }
   if (uVar8 == 0x10000) {

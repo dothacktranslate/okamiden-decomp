@@ -47,10 +47,10 @@ void func_0205e19c(int param_1,int param_2)
     func_02001c7c(auStack_50,param_1);
     puVar1 = (*(volatile unsigned int *)0x0205e224U);
   }
-  while ((*(volatile unsigned int *)0x0205e224U) = puVar1, iVar3 != 0) {
+  for (;;) { if (!((*(volatile unsigned int *)0x0205e224U) = puVar1, iVar3 != 0)) break; {
     iVar3 = func_02003918(param_2);
     puVar1 = (*(volatile unsigned int *)0x0205e224U);
-  }
+  } }
   *puVar1 = 1;
   puVar1[-2] = 2;
   return;

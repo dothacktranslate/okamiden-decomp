@@ -579,3 +579,11 @@ src/main/func_02006884.c	-O2 -interworking
 src/main/func_02042358.c	-O2,p -interworking
 src/main/func_020240e8.c	-O2 -interworking
 src/main/func_0202b0dc.c	-O2,p -interworking
+src/main/func_0200986c.c	-O3 -interworking
+src/main/func_0202b26c.c	-O1,p -interworking
+src/main/func_02034964.c	-O1 -interworking
+src/main/func_02043380.c	-O1,p -interworking
+src/main/func_02047bd4.c	-O2 -interworking
+src/main/func_0204dac4.c	-O2 -interworking
+src/main/func_020565d0.c	-O3 -interworking
+src/main/func_020676cc.c	-O2 -interworking

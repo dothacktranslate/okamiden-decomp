@@ -101,7 +101,9 @@ undefined8 func_0201ef10(uint param_1,uint param_2)
   bool bVar11;
 
   if (param_2 < ((unsigned int)0x0201f0a0)) {
-    uVar5 = param_2 >> 0x14;
+    {
+        uVar5 = param_2 >> 0x14;
+    }
     if (!(uVar5 == 0)) {
       uVar2 = param_2 & ~((unsigned int)0x0201f0a0) | 0x100000;
     } else {
@@ -188,12 +190,11 @@ undefined8 func_0201ef10(uint param_1,uint param_2)
     return CONCAT44((uVar4 >> 1) + (uint)CARRY4(uVar5,(uint)bVar12) + 0x1ff00000 + iVar10 * 0x100000
                     ,uVar5 + bVar12);
   }
-  if (((param_2 & 0x80000000) == 0) && (param_1 == 0 && (param_2 & 0xfffff) == 0)) {
-      return CONCAT44(param_2,param_1);
-    }
-  else if ((param_2 & 0x7fffffff) == 0 && param_1 == 0) {
+  { if (!(((param_2 & 0x80000000) == 0) && (param_1 == 0 && (param_2 & 0xfffff) == 0))) { if ((param_2 & 0x7fffffff) == 0 && param_1 == 0) {
     return CONCAT44(param_2,param_1);
-  }
+  } } else { {
+      return CONCAT44(param_2,param_1);
+    } } }
   param_2 = param_2 | ((unsigned int)0x0201f0a4);
   (*(unsigned int *)0x0201f0a8) = 0x21;
   return CONCAT44(param_2,param_1);

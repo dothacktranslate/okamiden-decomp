@@ -100,13 +100,13 @@ void func_02058ab0(int *param_1,int *param_2,undefined4 param_3,int param_4,int 
   iVar4 = 0;
   iVar3 = 1;
   iVar6 = param_4;
-  while (param_5 != 0) {
+  { if (param_5 != 0) { do {
     iVar2 = func_02058a04(param_2,param_3,param_5,&param_5,iVar4,uVar5,iVar6);
     if (iVar4 < iVar2) {
       iVar4 = iVar2;
     }
     iVar3 = iVar3 + 1;
-  }
+  } while (param_5 != 0); } }
   cVar1 = *(char *)(*param_2 + 1);
   *param_1 = iVar4;
   param_1[1] = (iVar3 + -1) * (param_4 + cVar1) - param_4;

@@ -95,11 +95,11 @@ void func_02038898(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   int iVar1;
 
   iVar1 = func_02010078();
-  if (iVar1 == 1) {
+  { int okm_condition = !!(iVar1 == 1); if (okm_condition) { {
     func_0200efbc();
     *(uint *)(param_1 + 8) = *(uint *)(param_1 + 8) | 1;
     return;
-  }
+  } } }
   func_02038468(*(undefined4 *)(param_1 + 0x20));
   func_020384b0(*(undefined4 *)(param_1 + 0x20),0,param_1 + 0x1a,(int)*(short *)(param_1 + 0x1c),
                (int)*(short *)(param_1 + 0x1e),param_4);

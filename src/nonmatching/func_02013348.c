@@ -96,10 +96,10 @@ bool func_02013348(undefined4 *param_1,int param_2,undefined4 param_3,undefined4
 
   uVar1 = func_02008b6c();
   uVar2 = param_1[1];
-  while ((uVar2 & 4) != 0) {
+  { if ((uVar2 & 4) != 0) { do {
     func_02007000(param_1 + 0x13d);
     uVar2 = param_1[1];
-  }
+  } while ((uVar2 & 4) != 0); } }
   if (param_2 != 0) {
     param_1[0x13b] = param_3;
     param_1[1] = param_1[1] | 4;

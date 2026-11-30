@@ -93,9 +93,9 @@ void func_020649c0(undefined4 param_1,int param_2,undefined4 param_3,undefined4 
   int iVar1;
 
   iVar1 = func_02056370(param_1,0,param_3,param_4,param_4);
-  while ((iVar1 != 0 && (*(byte *)(iVar1 + 0x3d) <= *(byte *)(param_2 + 0x3d)))) {
+  for (;;) { if (!((iVar1 != 0 && (*(byte *)(iVar1 + 0x3d) <= *(byte *)(param_2 + 0x3d))))) break; {
     iVar1 = func_02056370(param_1);
-  }
+  } }
   func_020562ac(param_1,iVar1,param_2);
   *(undefined4 *)(param_2 + 4) = param_1;
   return;

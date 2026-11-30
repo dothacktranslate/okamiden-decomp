@@ -60,10 +60,10 @@ bool func_020134f4(undefined4 *param_1,int param_2,int param_3,undefined4 param_
     uVar2 = param_1[1];
     param_1[1] = uVar2 | 2;
     iVar1 = func_0200b588(0xb,1,uVar2 | 2,param_4,param_4);
-    while (iVar1 == 0) {
+    { if (iVar1 == 0) { do {
       func_02008be8(0x32);
       iVar1 = func_0200b588(0xb,1);
-    }
+    } while (iVar1 == 0); } }
     ((unsigned int (*)())(unsigned int)&func_020134f4)(param_1,0,1);
   }
   func_02007820(*param_1,0x60);
@@ -82,10 +82,10 @@ bool func_020134f4(undefined4 *param_1,int param_2,int param_3,undefined4 param_
     }
     uVar3 = func_02008b6c();
     uVar2 = param_1[1];
-    while ((uVar2 & 0x20) != 0) {
+    { if ((uVar2 & 0x20) != 0) { do {
       func_02007000(0);
       uVar2 = param_1[1];
-    }
+    } while ((uVar2 & 0x20) != 0); } }
     func_02008b80(uVar3);
     func_020077e8(*param_1,0x60);
   } while ((*(int *)*param_1 == 4) && (param_3 = param_3 + -1, 0 < param_3));

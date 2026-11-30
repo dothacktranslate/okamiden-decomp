@@ -150,7 +150,7 @@ void func_020390f8(int param_1)
   }
   else {
     iVar1 = *(int *)(param_1 + 0x10);
-    while (iVar1 != param_1 + 0x10) {
+    { if (iVar1 != param_1 + 0x10) { do {
       func_0200656c(1);
       iVar2 = func_02063740(*(undefined4 *)(iVar1 + 8),*(undefined4 *)(iVar1 + 0xc),
                            *(undefined4 *)(iVar1 + 0x10),*(undefined4 *)(iVar1 + 0x14));
@@ -160,7 +160,7 @@ void func_020390f8(int param_1)
       }
       func_02039068(local_34,param_1,iVar1 + -4);
       iVar1 = local_34[0];
-    }
+    } while (iVar1 != param_1 + 0x10); } }
   }
   return;
 }

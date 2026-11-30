@@ -51,10 +51,10 @@ undefined4 * func_02052968(undefined4 param_1,int param_2,int *param_3)
     puVar5 = (undefined4 *)func_02052064(param_2,puVar3 + 2);
     if (!(puVar5 == puVar3)) {
       puVar2 = (undefined4 *)puVar5[4];
-      while (puVar1 = puVar2, puVar1 != puVar3) {
+      { if (puVar1 = puVar2, puVar1 != puVar3) { do {
         puVar5 = puVar1;
         puVar2 = (undefined4 *)puVar1[4];
-      }
+      } while (puVar1 = puVar2, puVar1 != puVar3); } }
       puVar5[4] = puVar4;
       uVar7 = puVar3[1];
       *puVar4 = *puVar3;

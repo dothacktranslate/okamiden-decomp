@@ -105,12 +105,7 @@ void func_0205aac4(int param_1)
   do {
     uVar6 = *puVar4;
     if (uVar3 < uVar6) {
-      if (uVar6 < uVar2 || uVar6 == uVar2) {
-        if ((uVar6 == uVar2) && (puVar4[3] != 0)) {
-          puVar4[3] = puVar4[3] + param_1;
-        }
-      }
-      else if (uVar6 == uVar1) {
+      { if (!(uVar6 < uVar2 || uVar6 == uVar2)) { if (uVar6 == uVar1) {
         puVar4[4] = puVar4[4] + param_1;
         if (puVar4[5] != 0) {
           puVar4[5] = puVar4[5] + param_1;
@@ -118,11 +113,15 @@ void func_0205aac4(int param_1)
         if (puVar4[6] != 0) {
           puVar4[6] = puVar4[6] + param_1;
         }
-      }
+      } } else { {
+        if ((uVar6 == uVar2) && (puVar4[3] != 0)) {
+          puVar4[3] = puVar4[3] + param_1;
+        }
+      } } }
     }
-    else if ((uVar3 <= uVar6) && (puVar4[4] != 0)) {
+    else { if (!((uVar3 <= uVar6) && (puVar4[4] != 0))) {} else { {
       puVar4[4] = puVar4[4] + param_1;
-    }
+    } } }
     iVar5 = iVar5 + 1;
     puVar4 = (uint *)((int)puVar4 + puVar4[1]);
   } while (iVar5 < (int)(uint)*(ushort *)(param_1 + 0xe));
