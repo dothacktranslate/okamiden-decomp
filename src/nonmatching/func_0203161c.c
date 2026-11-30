@@ -99,8 +99,10 @@ func_0203161c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param
   int iVar2;
 
   func_02031524();
-  iVar2 = 0;
-  if (0 < *(int *)(param_1 + 0x114)) {
+  {
+      iVar2 = 0;
+  }
+  { int okm_condition = !!(0 < *(int *)(param_1 + 0x114)); if (!(okm_condition)) {} else { {
     do {
       if (((param_7 == 0) ||
           (iVar1 = *(int *)(param_1 + 0x118) + iVar2 * 0x14, param_7 == *(short *)(iVar1 + 4))) ||
@@ -112,8 +114,10 @@ func_0203161c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param
           return 1;
         }
       }
-      iVar2 = iVar2 + 1;
+      {
+          iVar2 = iVar2 + 1;
+      }
     } while (iVar2 < *(int *)(param_1 + 0x114));
-  }
+  } } }
   return 0;
 }

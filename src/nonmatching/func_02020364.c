@@ -112,12 +112,11 @@ void func_02020364(int param_1,int *param_2)
                                (int)((longlong)((unsigned int)0x02020468) * (longlong)iVar1 >> 0x21) -
                                (iVar1 >> 0x1f),param_1);
   if (piVar2 != (int *)0x0) {
-    if ((piVar2[1] & 1U) == 0) {
-      piVar4 = (int *)piVar2[2];
-    }
-    else {
+    { int okm_condition = !!(!((piVar2[1] & 1U) == 0)); if (okm_condition) { {
       piVar4 = piVar2 + 2;
-    }
+    } } else { {
+      piVar4 = (int *)piVar2[2];
+    } } }
     param_2[1] = (int)piVar4;
     *param_2 = *piVar2;
     iVar1 = *piVar2;

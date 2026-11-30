@@ -242,10 +242,10 @@ func_0200f0a4(undefined2 *param_1,undefined2 *param_2,uint param_3,uint param_4,
   ((unsigned int *)0x040002a0)[-4] = (param_3 - param_7) * 0x100;
   piVar3[-2] = (uint)param_5 - (uint)param_9;
   piVar3[-1] = 0;
-  if ((0x7fff < iVar7) || (iVar7 < -0x8000)) {
+  { int okm_condition = !!((0x7fff < iVar7)); if (!okm_condition) okm_condition = !!((iVar7 < -0x8000)); if (okm_condition) { {
     func_02008b80();
     return (undefined2 *)0x1;
-  }
+  } } }
   param_1[2] = (short)iVar7;
   piVar3 = ((unsigned int)0x040002a0);
   iVar7 = (((int)param_2 + (uint)param_6) * 0x100 - (int)(short)param_1[2] * (param_4 + param_8)) *

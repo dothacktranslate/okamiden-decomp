@@ -8,7 +8,7 @@ s32 func_02043210(
 {
     s32 slot;
 
-    if (index < 0) {
+    if (0 > index) {
         return -1;
     }
 
@@ -19,9 +19,9 @@ s32 func_02043210(
         ) >> 32
     );
 
-    if (index != context->records[slot].id) {
+    { { int okm_condition = !!(!(index != context->records[slot].id)); if (okm_condition) { {} } else { { {
         return -1;
-    }
+    } } } } }
 
     return context->records[slot].field_78;
 }

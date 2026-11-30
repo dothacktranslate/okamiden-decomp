@@ -107,18 +107,18 @@ undefined4 func_02053018(undefined4 param_1)
   func_02047928(param_1,1,5);
   func_02046830(param_1);
   iVar1 = func_020472a4(param_1,1);
-  while (iVar1 != 0) {
+  while (iVar1) {
     func_02046204(param_1,0xfffffffe);
     uVar2 = func_02046444(param_1,0xffffffff);
     uVar6 = 2 < uVar2;
     uVar5 = uVar2 == 3;
-    if ((bool)uVar5) {
+    { int okm_condition = !!((bool)uVar5); if (okm_condition) { {
       uVar3 = func_02046598(param_1,0xffffffff);
       func_0201e42c(uVar3,uVar4);
-      if ((bool)uVar6 && !(bool)uVar5) {
+      { int okm_condition_x = !!((bool)uVar6 && !(bool)uVar5); if (okm_condition_x) { {
         uVar4 = uVar3;
-      }
-    }
+      } } }
+    } } }
     iVar1 = func_020472a4(param_1,1);
   }
   func_0204684c(param_1,uVar4);

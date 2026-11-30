@@ -89,14 +89,13 @@ uint func_02064548(int *param_1)
 {
   uint uVar1;
 
-  if (*param_1 != 0) {
-    if (*(short *)(*param_1 + 0x34) == 1) {
-      uVar1 = (uint)*(ushort *)(*param_1 + 0x38);
-    }
-    else {
+  { if (!(*param_1 != 0)) {} else { {
+    { int okm_condition = !!(!(*(short *)(*param_1 + 0x34) == 1)); if (okm_condition) { {
       uVar1 = 0xffffffff;
-    }
+    } } else { {
+      uVar1 = (uint)*(ushort *)(*param_1 + 0x38);
+    } } }
     return uVar1;
-  }
+  } } }
   return 0xffffffff;
 }

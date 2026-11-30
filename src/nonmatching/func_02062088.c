@@ -155,19 +155,19 @@ void func_02062088(uint *param_1)
     }
   } } }
   uVar1 = param_1[0xc];
-  if (uVar1 != 0x1000) {
+  { int okm_condition_x = !!(uVar1 != 0x1000); if (okm_condition_x) { {
     local_40 = (uint)((longlong)(int)uVar1 * (longlong)(int)local_40) >> 0xc |
                (int)((ulonglong)((longlong)(int)uVar1 * (longlong)(int)local_40) >> 0x20) << 0x14;
     local_1c = (uint)((longlong)(int)uVar1 * (longlong)(int)local_1c) >> 0xc |
                (int)((ulonglong)((longlong)(int)uVar1 * (longlong)(int)local_1c) >> 0x20) << 0x14;
-  }
+  } } }
   uVar1 = param_1[0xd];
-  if (uVar1 != 0x1000) {
+  { int okm_condition_x_x = !!(uVar1 != 0x1000); if (okm_condition_x_x) { {
     local_30 = (uint)((longlong)(int)uVar1 * (longlong)(int)local_30) >> 0xc |
                (int)((ulonglong)((longlong)(int)uVar1 * (longlong)(int)local_30) >> 0x20) << 0x14;
     local_18 = (uint)((longlong)(int)uVar1 * (longlong)(int)local_18) >> 0xc |
                (int)((ulonglong)((longlong)(int)uVar1 * (longlong)(int)local_18) >> 0x20) << 0x14;
-  }
+  } } }
   func_0205e0c0(local_48,&local_44,0xe);
   return;
 }

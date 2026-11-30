@@ -88,18 +88,18 @@ undefined4 func_02000950(int param_1)
 
 {
   ushort uVar3;
-  int iVar10;
+  uint uVar4;
   byte *pbVar8;
   undefined1 *puVar2;
   byte bVar9;
   undefined1 *puVar5;
   bool bVar1;
-  uint uVar4;
+  int iVar10;
   undefined1 *puVar6;
   int iVar11;
   ushort *puVar7;
 
-  if (param_1 != 0) {
+  if (param_1) {
     puVar5 = (undefined1 *)(param_1 + *(int *)(param_1 + -4));
     puVar7 = (ushort *)(param_1 - (*(uint *)(param_1 + -8) >> 0x18));
     uVar4 = param_1 - (*(uint *)(param_1 + -8) & 0xffffff);

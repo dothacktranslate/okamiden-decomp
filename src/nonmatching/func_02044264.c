@@ -31,7 +31,19 @@ void func_02044264(int param_1,int param_2)
                       (uint)*(ushort *)(param_2 + 6) * 4))();
   iVar3 = *(int *)(((unsigned int)0x02044364) + (uint)*(ushort *)(param_2 + 4) * 4);
   iVar2 = (**(code **)(((unsigned int)0x02044360) + (uint)*(ushort *)(param_2 + 4) * 4))();
-  if (((unsigned int)0x00100010) < iVar2) {
+  { int okm16_test_0 = !(
+((unsigned int)0x00100010) < iVar2
+); if (okm16_test_0) {
+if (iVar2 < ((unsigned int)0x00100010)) {
+    if (iVar2 == 0x10) {
+      unaff_r6 = 0;
+    }
+  }
+  else {
+    unaff_r6 = 1;
+  }
+} else {
+{
     { if (!(((unsigned int)0x00100010) + 0x100000 < iVar2)) { if (iVar2 == ((unsigned int)0x00100010) + 0x100000) {
       unaff_r6 = 2;
     } } else { {
@@ -40,14 +52,7 @@ void func_02044264(int param_1,int param_2)
       }
     } } }
   }
-  else if (iVar2 < ((unsigned int)0x00100010)) {
-    if (iVar2 == 0x10) {
-      unaff_r6 = 0;
-    }
-  }
-  else {
-    unaff_r6 = 1;
-  }
+} }
   func_02059dbc(*(undefined4 *)(param_2 + 0xc),*(undefined4 *)(param_2 + 0x10));
   func_02059bf0(param_1 + 0x14,iVar1 + (*(int *)(param_2 + 8) << (unaff_r6 & 0xff)) * 0x20,
                *(undefined4 *)(param_2 + 0xc),*(undefined4 *)(param_2 + 0x10),4);

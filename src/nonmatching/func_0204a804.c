@@ -88,16 +88,16 @@ undefined4 func_0204a804(int param_1)
 
 {
   uint uVar1;
-  undefined4 uVar2;
   int *piVar3;
   bool bVar4;
+  undefined4 uVar2;
 
   piVar3 = *(int **)(param_1 + 4);
   uVar1 = piVar3[1];
   bVar4 = uVar1 == 6;
-  if (bVar4) {
+  { { int okm_condition_x = !!(!(bVar4)); if (okm_condition_x) { {} } else { { {
     uVar1 = (uint)*(byte *)(*piVar3 + 6);
-  }
+  } } } } }
   { int okm_condition = !!(bVar4); if (okm_condition) okm_condition = !!(uVar1 == 0); if (okm_condition) { {
     uVar2 = *(undefined4 *)(*piVar3 + 0x10);
   } } else { {

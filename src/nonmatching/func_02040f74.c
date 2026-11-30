@@ -124,12 +124,11 @@ void func_02040f74(int param_1)
         do {
           uVar4 = func_02036edc((*(unsigned int *)0x0204102c),*(undefined4 *)(iVar2 + iVar5 * 4));
           iVar3 = *(int *)(((unsigned int)0x02041030) + iVar5 * 4);
-          if (iVar3 == 0) {
-            func_0203ba20(uVar4,0);
-          }
-          else if (iVar3 == 1) {
+          { if (!(iVar3 == 0)) { if (iVar3 == 1) {
             func_0203ba90(uVar4,0);
-          }
+          } } else { {
+            func_0203ba20(uVar4,0);
+          } } }
           iVar5 = iVar5 + 1;
         } while (iVar5 < *(int *)(param_1 + 0x30));
       }

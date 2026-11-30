@@ -86,7 +86,7 @@ extern int LZCOUNT();
 
 extern int func_02045fac();
 
-undefined4 func_02046c1c(int param_1)
+undefined4 func_02046c1c(register int param_1)
 
 {
   int *piVar1;
@@ -94,11 +94,10 @@ undefined4 func_02046c1c(int param_1)
 
   piVar1 = (int *)func_02045fac();
   iVar2 = piVar1[1];
-  if ((iVar2 == 5) || (iVar2 == 7)) {
-    iVar2 = *(int *)(*piVar1 + 8);
-  }
-  else {
+  if (!((iVar2 == 5) || (iVar2 == 7))) {
     iVar2 = *(int *)(*(int *)(param_1 + 0x10) + iVar2 * 4 + 0x7c);
+  } else {
+    iVar2 = *(int *)(*piVar1 + 8);
   }
   if (iVar2 == 0) {
     return 0;

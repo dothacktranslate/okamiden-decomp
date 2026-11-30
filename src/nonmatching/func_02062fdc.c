@@ -129,7 +129,7 @@ uint func_02062fdc(int param_1,int param_2,uint param_3)
           iVar3 = piVar6[5];
 LAB_020630a4:
           bVar1 = true;
-          param_3 = iVar4 + iVar3;
+          param_3 = (iVar3 + iVar4);
           goto LAB_0206310c;
         }
       }

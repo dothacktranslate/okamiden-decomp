@@ -93,10 +93,10 @@ extern int func_0x020be4fc();
 undefined4 func_02025b28(undefined4 param_1)
 
 {
+  int iVar4;
+  undefined4 uVar3;
   undefined2 uVar1;
   int iVar2;
-  undefined4 uVar3;
-  int iVar4;
 
   iVar2 = func_020465d8(param_1,1);
   switch(iVar2 - ((unsigned int)0x02025be0)) {
@@ -126,7 +126,7 @@ undefined4 func_02025b28(undefined4 param_1)
     }
     if ((iVar2 != 0) && (iVar2 = *(int *)(iVar2 + 0x88), iVar2 != 0)) {
       iVar4 = func_020465d8(param_1,5);
-      if (iVar4 == 0) {
+      if (!(iVar4 != 0)) {
         *(uint *)(iVar2 + 0xc) = *(uint *)(iVar2 + 0xc) & 0xfffffffe;
       }
       else {

@@ -98,17 +98,17 @@ extern int func_0x0209eb78();
 undefined4 func_02028b88(undefined4 param_1)
 
 {
-  bool bVar1;
-  undefined4 uVar2;
+  uint local_20;
+  int *piVar10;
+  int iVar9;
+  int *piVar8;
+  int iVar7;
+  int iVar6;
   int iVar3;
   undefined4 uVar4;
   undefined4 uVar5;
-  int iVar6;
-  int iVar7;
-  int *piVar8;
-  int iVar9;
-  int *piVar10;
-  uint local_20;
+  undefined4 uVar2;
+  bool bVar1;
 
   piVar8 = (int *)(*(unsigned int *)0x02028ddc);
   iVar9 = *(int *)(*piVar8 + 0x5c);

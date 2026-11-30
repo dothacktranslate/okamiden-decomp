@@ -50,7 +50,10 @@ void func_0204374c(int param_1,undefined4 param_2)
             unaff_r8 = *(int *)(*(int *)(iVar2 + 0xc) + 0x2c);
           }
           if (iVar2 != 0 && unaff_r8 != 0) {
-            do {
+            { int okm16_first_8 = 1; while (okm16_first_8 || (
+unaff_r8 != 0
+)) { okm16_first_8 = 0; {
+{
               iVar2 = *(int *)(unaff_r8 + 0x44);
               if (iVar2 != 0) {
                 *(undefined1 *)(iVar2 + 0xa8) = uVar1;
@@ -65,7 +68,8 @@ void func_0204374c(int param_1,undefined4 param_2)
                 } while (unaff_r7 != 0);
               }
               unaff_r8 = *(int *)(unaff_r8 + 0x34);
-            } while (unaff_r8 != 0);
+            }
+} } }
           }
           unaff_r4 = *(int *)(unaff_r4 + 0x34);
         } while (unaff_r4 != 0);

@@ -100,12 +100,11 @@ undefined4 func_0201aa50(int param_1,int param_2)
     do {
       pcVar3 = pcVar3 + 1;
       if ((char *)(iVar2 + (uint)*(byte *)(param_1 + 4)) <= pcVar3) {
-        if ((*(byte *)(param_1 + param_2 + 4) & 1) == 0) {
-          uVar1 = 0xffffffff;
-        }
-        else {
+        { int okm_condition = !!(!((*(byte *)(param_1 + param_2 + 4) & 1) == 0)); if (okm_condition) { {
           uVar1 = 1;
-        }
+        } } else { {
+          uVar1 = 0xffffffff;
+        } } }
         return uVar1;
       }
     } while (*pcVar3 == '\0');

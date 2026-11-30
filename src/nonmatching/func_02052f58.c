@@ -110,7 +110,7 @@ undefined4 func_02052f58(undefined4 param_1,undefined4 param_2,undefined4 param_
     func_02046414(param_1,0xfffffffd);
     func_02047028(param_1,2,1);
     iVar1 = func_02046444(param_1,0xffffffff);
-    if (iVar1 != 0) break;
+    { int okm_condition = !!(0 != iVar1); if (okm_condition) { break; } }
     func_02046204(param_1,0xfffffffd);
     iVar1 = func_020472a4(param_1,1);
   }

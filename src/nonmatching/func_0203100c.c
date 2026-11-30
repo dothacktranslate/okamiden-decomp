@@ -184,8 +184,8 @@ func_0203100c(undefined4 *param_1,undefined4 *param_2,undefined4 *param_3,undefi
   undefined4 local_c8;
   undefined4 local_d0;
   undefined4 local_d8;
-  undefined4 local_e0;
   undefined4 local_e8;
+  undefined4 local_e0;
   undefined4 local_f0;
   undefined4 *local_f8;
   int local_100;
@@ -259,7 +259,7 @@ func_0203100c(undefined4 *param_1,undefined4 *param_2,undefined4 *param_3,undefi
     goto LAB_0203128e;
   }
   iVar2 = func_02030af8(param_1,param_2,param_3,&local_84);
-  if (iVar2 == 0) {
+  if (!(iVar2 == 0)) {} else {
     return 0;
   }
   iVar2 = func_02030cbc(&local_84,param_4,param_6,auStack_60);

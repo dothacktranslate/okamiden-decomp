@@ -144,9 +144,9 @@ uint func_0201df60(uint param_1,uint param_2)
       return uVar2;
     }
   } else {
-    if (param_1 == 0 && (param_2 & 0xfffff) == 0) {
+    { int okm_condition = !!(param_1 == 0 && (param_2 & 0xfffff) == 0); if (okm_condition) { {
       return uVar2;
-    }
+    } } }
   }
   return uVar2;
 }

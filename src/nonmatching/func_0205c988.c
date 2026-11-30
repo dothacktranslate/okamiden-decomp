@@ -89,17 +89,16 @@ extern int func_0205e0c0();
 void func_0205c988(int *param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
 {
-  uint uVar1;
-  unsigned char cVar2;
   uint local_10;
+  unsigned char cVar2;
+  uint uVar1;
 
   if (((param_1[2] & 0x200U) == 0) && ((param_1[2] & 1U) != 0)) {
-    if (param_1[6] == 0) {
-      cVar2 = '\0';
-    }
-    else {
+    { int okm_condition = !!(!(param_1[6] == 0)); if (okm_condition) { {
       cVar2 = *(char *)((int)param_1 + 0x8f);
-    }
+    } } else { {
+      cVar2 = '\0';
+    } } }
     local_10 = param_4;
     if (cVar2 == '\x01') {
       param_1[2] = param_1[2] & 0xffffffbf;

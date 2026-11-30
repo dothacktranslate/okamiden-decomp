@@ -148,10 +148,10 @@ void func_02054f40(int param_1,int param_2,undefined4 param_3,undefined4 param_4
   int iVar16;
   int iVar18;
   uint *puVar21;
-  uint uVar23;
+  uint uVar29;
   int iVar25;
   uint uVar27;
-  uint uVar29;
+  uint uVar23;
   bool bVar31;
   int local_7c;
   undefined4 uStack_34;

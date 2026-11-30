@@ -188,14 +188,13 @@ func_02011034(short *param_1,int *param_2,undefined4 param_3,undefined4 param_4,
       iVar9 = func_02012518(iVar12,&local_28,param_3,param_4,param_2,iVar7,
                            *(undefined4 *)(param_1 + 2));
     }
-    else if (iVar11 == 2) {
-      iVar9 = func_020126b4(iVar12,&local_28,param_3,param_4,param_2,iVar7,
-                           *(undefined4 *)(param_1 + 2));
-    }
-    else if (iVar11 == 3) {
+    else { if (!(iVar11 == 2)) { if (iVar11 == 3) {
       iVar9 = func_02012998(iVar12,&local_28,param_3,param_4,param_2,iVar7,
                            *(undefined4 *)(param_1 + 2));
-    }
+    } } else { {
+      iVar9 = func_020126b4(iVar12,&local_28,param_3,param_4,param_2,iVar7,
+                           *(undefined4 *)(param_1 + 2));
+    } } }
     if (iVar9 == 0) {
       local_28 = 0;
     }

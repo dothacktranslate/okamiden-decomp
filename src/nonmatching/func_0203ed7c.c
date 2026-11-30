@@ -99,9 +99,9 @@ void func_0203ed7c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   int iVar3;
   undefined4 local_74;
   undefined4 local_64;
-  undefined4 local_70;
-  undefined4 local_6c;
   undefined4 local_68;
+  undefined4 local_6c;
+  undefined4 local_70;
   undefined4 local_20;
   undefined4 local_60;
   undefined4 local_5c;
@@ -154,7 +154,7 @@ void func_0203ed7c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
     func_0205e0c0(0x15,0,0);
     do {
       if (!(*(char *)(param_1 + 0x9c) == '\0')) {
-        iVar2 = (iVar3 + param_1) * 0xc;
+        iVar2 = ((param_1 + iVar3)) * 0xc;
         local_64 = *(undefined4 *)(iVar2 + 0x6c);
         local_60 = *(undefined4 *)(iVar2 + 0x70);
         local_5c = *(undefined4 *)(iVar2 + 0x74);

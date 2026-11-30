@@ -89,12 +89,12 @@ extern int func_0201ebe0();
 void func_02065090(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  int iVar1;
-  int iVar2;
-  int iVar3;
-  int iVar4;
-  int iVar5;
   int iVar6;
+  int iVar5;
+  int iVar4;
+  int iVar3;
+  int iVar2;
+  int iVar1;
 
   iVar2 = func_0201ebe0(*(undefined4 *)(param_1 + 0x30),*(undefined4 *)(param_1 + 0x34));
   iVar1 = ((unsigned int)0x0206513c);
@@ -102,14 +102,14 @@ void func_02065090(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   iVar3 = *(int *)(param_1 + 0x50);
   iVar5 = *(int *)(param_1 + 0x40);
   iVar6 = 0;
-  if (0 < iVar3) {
+  { int okm_condition = !!(0 < iVar3); if (okm_condition) { {
     do {
       *(int *)(iVar1 + iVar6 * 4) =
            *(int *)(iVar4 + (uint)*(byte *)(param_1 + iVar6 + 0x54) * 8) + iVar2 * iVar5;
       iVar3 = *(int *)(param_1 + 0x50);
       iVar6 = iVar6 + 1;
     } while (iVar6 < iVar3);
-  }
+  } } }
   (**(code **)(param_1 + 0x38))
             (param_2,iVar3,((unsigned int)0x0206513c),iVar2,*(undefined4 *)(param_1 + 0x28),
              *(undefined4 *)(param_1 + 0x3c),param_4);

@@ -170,7 +170,7 @@ void func_02068924(short *param_1,undefined4 param_2,undefined4 param_3,undefine
     iVar9 = func_02068834(param_1[1]);
     sVar4 = func_02002a1c((((int)*(short *)(iVar9 + 8) - (iVar5 - param_1[2])) * 0x10000 >> 0x10) *
                          (param_1[4] - iVar8));
-    sVar4 = (short)iVar8 + sVar4;
+    sVar4 = (short)(sVar4 + iVar8);
     break;
   default:
     iVar5 = func_02037d90(uVar10,*(undefined4 *)(param_1 + 6));

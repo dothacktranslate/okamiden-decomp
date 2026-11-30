@@ -93,10 +93,10 @@ void func_020462bc(int param_1)
   undefined4 *puVar2;
 
   puVar1 = (undefined4 *)func_02045fac();
-  for (puVar2 = *(undefined4 **)(param_1 + 8); puVar1 < puVar2; puVar2 = puVar2 + -2) {
+  { puVar2 = *(undefined4 **)(param_1 + 8); { if (puVar2 > puVar1) { do { {
     *puVar2 = puVar2[-2];
     puVar2[1] = puVar2[-1];
-  }
+  } puVar2 = puVar2 + -2; } while (puVar2 > puVar1); } } }
   puVar2 = *(undefined4 **)(param_1 + 8);
   *puVar1 = *puVar2;
   puVar1[1] = puVar2[1];

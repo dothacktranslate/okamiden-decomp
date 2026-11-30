@@ -171,13 +171,13 @@ void func_02059188(int *param_1,int *param_2,undefined4 param_3,undefined4 param
   int iVar4;
   uint uVar6;
   int iVar12;
-  uint uVar10;
+  uint uVar5;
   uint uVar8;
   uint *puVar14;
   undefined4 local_68;
   byte bVar1;
   byte bVar3;
-  uint uVar5;
+  uint uVar10;
   uint uVar7;
   uint uVar9;
   uint uVar11;

@@ -173,10 +173,10 @@ short func_02002fdc(int param_1,int param_2)
     sVar3 = 0;
   }
   if (param_1 != 0) {
-    if (sVar3 == 0) {
+    { int okm_condition = !!(sVar3 == 0); if (okm_condition) { {
       iVar4 = func_020028c0(iVar4);
       return sVar2 - *(short *)(((unsigned int)0x02003168) + (iVar4 >> 5) * 2);
-    }
+    } } }
     iVar4 = func_020028c0(iVar4);
     return sVar2 + *(signed char *)(((unsigned int)0x02003168) + (iVar4 >> 5) * 2);
   }

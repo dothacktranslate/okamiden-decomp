@@ -87,25 +87,24 @@ extern int LZCOUNT();
 void func_0203b234(int param_1,int param_2)
 
 {
-  longlong lVar1;
-  uint iVar2;
-  uint uVar3;
   uint uVar4;
+  uint uVar3;
+  uint iVar2;
+  longlong lVar1;
 
   if ((*(uint *)(param_1 + 0xc) & 1) != 0) {
     return;
   }
   uVar4 = (uint)*(ushort *)(*(int *)(param_1 + 0x1c) + 4);
-  if (param_2 == 0x1000) {
-    uVar3 = *(uint *)(param_1 + 0x10);
-  }
-  else {
+  if (!(param_2 == 0x1000)) {
     lVar1 = (longlong)*(int *)(param_1 + 0x10) * (longlong)param_2 + 0x800;
     uVar3 = (uint)lVar1 >> 0xc | (int)((ulonglong)lVar1 >> 0x20) * 0x100000;
+  } else {
+    uVar3 = *(uint *)(param_1 + 0x10);
   }
   iVar2 = *(int *)(param_1 + 0x14) + uVar3;
   *(int *)(param_1 + 0x14) = iVar2;
-  if (-1 < (int)uVar3 || -1 < iVar2) {
+  { int okm_condition = !!(-1 < (int)uVar3 || -1 < iVar2); if (okm_condition) { {
     if ((int)(uVar4 * 0x1000) <= *(int *)(param_1 + 0x14)) {
       if (!((*(uint *)(param_1 + 0xc) & 2) == 0)) {
         *(uint *)(param_1 + 0x14) = *(int *)(param_1 + 0x14) + uVar4 * -0x1000;
@@ -116,7 +115,7 @@ void func_0203b234(int param_1,int param_2)
       return;
     }
     return;
-  }
+  } } }
   if (!((*(uint *)(param_1 + 0xc) & 2) == 0)) {
     *(uint *)(param_1 + 0x14) = uVar4 + iVar2 * 0x1000;
   } else {

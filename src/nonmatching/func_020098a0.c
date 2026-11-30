@@ -88,8 +88,8 @@ void func_020098a0(undefined4 param_1,undefined4 *param_2,int param_3)
 
 {
   param_3 = (int)param_3 + param_2;
-  for (; (int)param_2 < param_3; param_2 = param_2 + 1) {
+  { while (1) { if (!((int)param_2 < param_3)) break; { {
     *param_2 = param_1;
-  }
+  } param_2 = (1 + param_2); } } }
   return;
 }

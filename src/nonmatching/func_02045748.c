@@ -44,12 +44,20 @@ void func_02045748(int param_1)
   *(undefined2 *)(param_1 + 0x1c) = 0;
   *(undefined2 *)(param_1 + 0x1a) = 0;
   *(undefined2 *)(param_1 + 0x18) = 0;
-  for (; piVar2 != (int *)(param_1 + 0x10); piVar2 = (int *)*piVar2) {
+  for (
+
+; ;
+ piVar2 = (int *)*piVar2
+) { int okm16_test_3 = !!(
+ piVar2 != (int *)(param_1 + 0x10)
+); if (!okm16_test_3) break; {
+{
     uVar1 = piVar2[2];
     if ((uVar1 & 1) != 0) {
       uVar1 = func_02045238(param_1);
     }
   }
+} }
   if (unaff_r4 == 0) {
     uVar1 = (uint)*(ushort *)(param_1 + 0x18);
   }

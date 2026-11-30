@@ -104,10 +104,10 @@ void func_0205ae0c(int *param_1,int param_2)
     }
     iVar2 = *(unsigned short *)(param_2 + 0x10);
     iVar3 = param_2;
-    while (iVar2 != 0) {
+    { if (iVar2 != 0) { do {
       iVar3 = *(int *)(iVar3 + 0x10);
       iVar2 = *(int *)(iVar3 + 0x10);
-    }
+    } while (iVar2 != 0); } }
     *(int *)(iVar3 + 0x10) = iVar4;
     *param_1 = param_2;
     return;

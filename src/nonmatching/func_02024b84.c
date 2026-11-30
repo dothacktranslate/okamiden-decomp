@@ -95,7 +95,7 @@ void func_02024b84(uint param_1,uint param_2,uint param_3)
   int *piVar1;
 
   piVar1 = ((unsigned int)0x02024bbc);
-  for (; param_1 <= param_2; param_1 = param_1 + 1 & 0xffff) {
+  { { if (param_1 <= param_2) { do { {
     if ((param_3 & 1) == 0) {
       func_02022fc0(*piVar1 + 0xf0,param_1);
     }
@@ -103,6 +103,6 @@ void func_02024b84(uint param_1,uint param_2,uint param_3)
       func_02022f84(*piVar1 + 0xf0,param_1);
     }
     param_3 = (param_3 & 0x1ffff) >> 1;
-  }
+  } param_1 = (1 + param_1) & 0xffff; } while (param_1 <= param_2); } } }
   return;
 }

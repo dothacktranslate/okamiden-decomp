@@ -128,13 +128,13 @@ bool func_0204d42c(int param_1,int param_2)
   if (!bVar4 || !bVar5) {
     if (!bVar5) {
       iVar3 = *(int *)(param_2 + 0x1c);
-      while (iVar3 != 0) {
+      { if (iVar3 != 0) { do {
         iVar3 = iVar3 + -1;
         if ((3 < *(int *)(*(int *)(param_2 + 0xc) + iVar3 * 8 + 4)) &&
            ((*(byte *)(*(int *)(*(int *)(param_2 + 0xc) + iVar3 * 8) + 5) & 3) != 0)) {
           func_0204d1d8(param_1);
         }
-      }
+      } while (iVar3 != 0); } }
     }
     iVar3 = 1 << *(sbyte *)(param_2 + 7);
     { if (iVar3 != 0) { do {

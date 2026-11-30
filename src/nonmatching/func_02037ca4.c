@@ -90,12 +90,12 @@ int func_02037ca4(int param_1)
   int *piVar1;
 
   piVar1 = *(int **)(param_1 + 0x10);
-  while( true ) {
+  for (;;) { { int okm_condition = !!(!( (true != 0) )); if (okm_condition) { break; } } {
     if (piVar1 == (int *)(param_1 + 0x10)) {
       return 0;
     }
     if ((piVar1[2] & 1U) != 0) break;
     piVar1 = (int *)*piVar1;
-  }
+  } }
   return (int)(piVar1 + -1);
 }

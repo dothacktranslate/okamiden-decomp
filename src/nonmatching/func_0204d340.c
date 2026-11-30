@@ -98,10 +98,12 @@ int func_0204d340(int param_1,int param_2)
   iVar3 = *(int *)(param_1 + 0x10);
   iVar2 = 0;
   piVar1 = *(int **)(iVar3 + 100);
-  for (piVar5 = (int *)**(int **)(iVar3 + 100); piVar5 != (int *)0x0; piVar5 = (int *)*piVar5) {
+  { piVar5 = (int *)**(int **)(iVar3 + 100); { if (piVar5 != (int *)0x0) { do { {
     if (((*(byte *)((int)5 + piVar5) & 3) != 0 || param_2 != 0) &&
        ((*(byte *)((int)piVar5 + 5) & 8) == 0)) {
-      iVar4 = piVar5[2];
+      {
+          iVar4 = piVar5[2];
+      }
       if (iVar4 == 0) {
         iVar4 = 0;
       }
@@ -132,6 +134,6 @@ int func_0204d340(int param_1,int param_2)
       }
     }
     piVar1 = piVar5;
-  }
+  } piVar5 = (int *)*piVar5; } while (piVar5 != (int *)0x0); } } }
   return iVar2;
 }

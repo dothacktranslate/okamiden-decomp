@@ -164,10 +164,10 @@ undefined4 func_02019124(int param_1,byte *param_2,undefined4 param_3)
   pbVar12 = pbVar5;
   pbVar13 = pbVar6;
   if (!(*(short *)(*(int *)(((unsigned int)0x02019324) + 4) + 8) == 0)) {
-    while (pbVar15 = pbVar15 + -1, pbVar5 <= pbVar15) {
+    { if (pbVar15 = pbVar15 + -1, pbVar5 <= pbVar15) { do {
       *pbVar8 = *pbVar15;
       pbVar8 = pbVar8 + 1;
-    }
+    } while (pbVar15 = pbVar15 + -1, pbVar5 <= pbVar15); } }
   } else {
     for (; pbVar12 < pbVar15; pbVar12 = pbVar12 + 1) {
       *pbVar8 = *pbVar12;

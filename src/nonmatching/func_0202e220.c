@@ -162,7 +162,6 @@ extern undefined4 extraout_r1_01;
 undefined4 func_0202e220(int param_1,ushort *param_2,uint param_3,int param_4)
 
 {
-  uint *puVar22;
   undefined4 uVar24;
   undefined4 uVar26;
   int iStack_22c;
@@ -202,13 +201,14 @@ undefined4 func_0202e220(int param_1,ushort *param_2,uint param_3,int param_4)
   short sVar5;
   ushort *puVar7;
   undefined4 *puVar9;
-  int iVar11;
   int iVar13;
+  int iVar11;
   uint uVar15;
   int iVar17;
   int extraout_r1;
   int extraout_r1_01;
   uint uVar20;
+  uint *puVar22;
 
   iVar19 = _DAT_0202f0f8;
   piVar4 = _DAT_0202f0f4;

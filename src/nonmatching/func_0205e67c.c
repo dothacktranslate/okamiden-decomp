@@ -105,12 +105,14 @@ undefined4 func_0205e67c(int *param_1,int *param_2)
   int local_30;
   int local_34;
   int local_38;
-  undefined4 local_40;
   uint local_24;
+  undefined4 local_40;
   uint local_20;
 
   local_40 = 0;
-  local_3c = 0;
+  {
+      local_3c = 0;
+  }
   func_0205e0c0(0x71,&local_40,2);
   func_0205df8c();
   do {

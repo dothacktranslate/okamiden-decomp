@@ -158,12 +158,11 @@ void func_0205d724(int *param_1)
   uint uVar2;
   unsigned char cVar3;
 
-  if (param_1[0xd] == 0) {
-    cVar3 = '\0';
-  }
-  else {
+  { int okm_condition = !!(!(param_1[0xd] == 0)); if (okm_condition) { {
     cVar3 = *(char *)((int)param_1 + 0x96);
-  }
+  } } else { {
+    cVar3 = '\0';
+  } } }
   if (cVar3 == '\x01') {
     param_1[2] = param_1[2] & 0xffffffbf;
     (*(code *)param_1[0xd])(param_1);

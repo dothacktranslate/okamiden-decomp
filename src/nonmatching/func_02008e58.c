@@ -94,10 +94,10 @@ void func_02008e58(void)
 
   puVar1 = ((unsigned int)0x02008e84);
   pcVar2 = (code *)(*(unsigned int *)0x02008e84);
-  if (pcVar2 != (code *)0x0) {
+  { int okm_condition = !!(!(pcVar2 != (code *)0x0)); if (okm_condition != 0) { {} } else { {
     (*(unsigned int *)0x02008e84) = 0;
     (*pcVar2)(puVar1[1]);
-  }
+  } } }
   func_02008e88();
   return;
 }

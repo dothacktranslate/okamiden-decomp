@@ -95,9 +95,11 @@ int func_0200acac(void)
 
   func_02008b6c();
   iVar2 = 0;
-  for (piVar1 = *(int **)(((unsigned int)0x0200ace4) + 8); piVar1 != (int *)0x0; piVar1 = (int *)*piVar1) {
-    iVar2 = iVar2 + 1;
-  }
+  { piVar1 = *(int **)(((unsigned int)0x0200ace4) + 8); { if (piVar1 != (int *)0x0) { do { {
+    {
+        iVar2 = iVar2 + 1;
+    }
+  } piVar1 = (int *)*piVar1; } while (piVar1 != (int *)0x0); } } }
   func_02008b80();
   return iVar2;
 }

@@ -105,10 +105,10 @@ int func_020217d4(int param_1,int param_2,uint param_3,code *param_4)
     if (param_4 != (code *)0x0) {
       iVar1 = iVar2 + param_3;
       local_24 = auStack_38;
-      for (; param_1 != 0; param_1 = param_1 + -1) {
+      { { if (param_1 != 0) { do { {
         (*param_4)(iVar1);
         iVar1 = iVar1 + param_2;
-      }
+      } param_1 = param_1 + -1; } while (param_1 != 0); } } }
     }
     return iVar2 + param_3;
   }

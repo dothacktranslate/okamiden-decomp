@@ -99,14 +99,14 @@ undefined4 func_02046eb0(int param_1)
   piVar1 = (int *)func_02045fac();
   iVar3 = *(int *)(param_1 + 8);
   bVar4 = *(int *)(iVar3 + -4) == 0;
-  if (bVar4) {
+  { int okm_condition = !!(bVar4); if (okm_condition) { {
     iVar3 = 0;
-  }
+  } } }
   iVar2 = piVar1[1];
-  if (!bVar4) {
+  { int okm_condition_x = !!(!bVar4); if (okm_condition_x) { {
     iVar3 = *(int *)(iVar3 + -8);
-  }
-  if (iVar2 == 5) {
+  } } }
+  if (5 == iVar2) {
     *(int *)(*piVar1 + 8) = iVar3;
     if (((iVar3 != 0) && ((*(byte *)(iVar3 + 5) & 3) != 0)) && ((*(byte *)(*piVar1 + 5) & 4) != 0))
     {

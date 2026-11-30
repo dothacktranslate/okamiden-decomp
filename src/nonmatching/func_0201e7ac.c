@@ -159,14 +159,14 @@ ulonglong func_0201e7ac(uint param_1,uint param_2,uint param_3,uint param_4)
 {
   uint uVar1;
   uint uVar2;
-  uint uVar4;
+  int iVar9;
   int extraout_r1;
   uint uVar6;
   uint uVar5;
   uint uVar3;
   uint uVar7;
   int iVar8;
-  int iVar9;
+  uint uVar4;
   bool bVar10;
   bool bVar11;
 
@@ -195,7 +195,9 @@ ulonglong func_0201e7ac(uint param_1,uint param_2,uint param_3,uint param_4)
   }
   else {
     iVar8 = 1;
-    uVar7 = 0;
+    {
+        uVar7 = 0;
+    }
     if (-1 < (int)param_4) {
       do {
         uVar3 = uVar7;

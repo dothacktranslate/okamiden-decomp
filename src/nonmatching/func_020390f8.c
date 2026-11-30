@@ -106,7 +106,7 @@ void func_020390f8(int param_1)
   if ((*(uint *)(param_1 + 8) & 1) == 1) {
     uVar5 = 0;
     piVar3 = (int *)*(int *)(param_1 + 0x10);
-    while (piVar3 != (int *)(param_1 + 0x10)) {
+    { if (piVar3 != (int *)(param_1 + 0x10)) { do {
       if (piVar3[2] < 4) {
         uVar5 = uVar5 + piVar3[5];
         if (((unsigned int)0x0000ff28) <= uVar5) break;
@@ -122,7 +122,7 @@ void func_020390f8(int param_1)
       else {
         piVar3 = (int *)*piVar3;
       }
-    }
+    } while (piVar3 != (int *)(param_1 + 0x10)); } }
     puVar4 = *(undefined4 **)(param_1 + 0x10);
     if (puVar4 != (undefined4 *)(param_1 + 0x10)) {
       do {

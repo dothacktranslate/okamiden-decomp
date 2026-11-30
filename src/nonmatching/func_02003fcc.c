@@ -87,9 +87,9 @@ extern int LZCOUNT();
 int func_02003fcc(void)
 
 {
-  if ((2 < ((*(unsigned int *)0x02004010) & 7)) &&
-     ((5 < ((*(unsigned int *)0x02004010) & 7) || ((*(ushort *)((int)((unsigned int)0x02004010) + 0xe) & 0x80) != 0)))) {
+  { int okm_condition = !!(!((2 < ((*(unsigned int *)0x02004010) & 7)) &&
+     ((5 < ((*(unsigned int *)0x02004010) & 7) || ((*(ushort *)((int)((unsigned int)0x02004010) + 0xe) & 0x80) != 0))))); if (okm_condition) { {} } else { {
     return 0;
-  }
+  } } }
   return ((*(unsigned char *)((int)((unsigned int)0x02004010) + 0xe) & 0x3c) >> 2) * 0x4000 + 0x6200000;
 }

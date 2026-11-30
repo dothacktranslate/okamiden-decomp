@@ -113,11 +113,11 @@ int func_020211ac(undefined4 *param_1,undefined4 *param_2,undefined4 param_3)
   undefined1 auStack_b0 [4];
   undefined1 auStack_b4 [4];
   undefined4 local_b8;
-  undefined4 local_bc;
+  undefined4 *puVar7;
   undefined1 auStack_c0 [4];
   undefined4 *puVar6;
   undefined1 auStack_c8 [4];
-  undefined4 *puVar7;
+  undefined4 local_bc;
   undefined1 auStack_c4 [4];
   int iVar5;
   undefined4 uVar4;

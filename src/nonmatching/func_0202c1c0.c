@@ -232,7 +232,7 @@ LAB_0202c2f6:
         do {
           iVar11 = iVar4 + uVar14 * 0x18;
           sVar2 = *(short *)(iVar11 + 6);
-          if (sVar2 == 1) {
+          if (1 == sVar2) {
             if (*(uint *)(iVar11 + 0xc) < 0x00002710U) goto LAB_0202c3e4;
           }
           else if ((sVar2 == 2) || (sVar2 == 3)) {
@@ -241,7 +241,7 @@ LAB_0202c3e4:
                (*(uint *)(iVar11 + 0x14) == (uint)*(ushort *)(iVar5 + 0x00000c2eU))) {
               iVar12 = iVar13 * 2;
               iVar13 = iVar13 + 1;
-              *(short *)(*(int *)(param_1 + iVar8 * 4 + 0xd30) + iVar12) =
+              *(short *)(*(int *)((iVar8 + param_1) * 4 + 0xd30) + iVar12) =
                    (short)*(undefined4 *)(iVar11 + 0xc);
             }
           }

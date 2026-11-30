@@ -94,12 +94,11 @@ short func_02002f24(int param_1)
 
   if (-2 <= param_1) {
     if (param_1 <= 0x1000) {
-      if (param_1 < 0x1000) {
-        sVar1 = *(short *)(((unsigned int)0x02002fd8) + (param_1 >> 5) * 2);
-      }
-      else {
+      { int okm_condition = !!(!(param_1 < 0x1000)); if (okm_condition) { {
         sVar1 = 0x2000;
-      }
+      } } else { {
+        sVar1 = *(short *)(((unsigned int)0x02002fd8) + (param_1 >> 5) * 2);
+      } } }
       return sVar1;
     }
     iVar2 = func_020028d0();

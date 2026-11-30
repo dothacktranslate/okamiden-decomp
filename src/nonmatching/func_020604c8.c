@@ -112,9 +112,9 @@ void func_020604c8(int *param_1,uint param_2,uint *param_3,int param_4)
   int iVar8;
   uint uVar4;
   int local_2c;
-  int local_3c;
-  int local_4c;
   int local_5c;
+  int local_4c;
+  int local_3c;
   int local_6c;
   int iVar7;
   int iVar3;

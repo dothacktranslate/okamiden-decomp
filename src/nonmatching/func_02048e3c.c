@@ -96,30 +96,29 @@ extern int func_02047aa8();
 int func_02048e3c(undefined4 param_1)
 
 {
-  int iVar1;
-  int iVar2;
-  int iVar3;
   int iVar4;
+  int iVar3;
+  int iVar2;
+  int iVar1;
 
   func_02047928(param_1,1,5);
   iVar1 = func_02047aa8(param_1,2,1);
   iVar2 = func_02046444(param_1,3);
-  if (iVar2 <= 0) {
+  if (!(iVar2 <= 0)) {
+    iVar2 = func_02047a64(param_1,3);
+  } else {
     iVar2 = func_020466e4(param_1,1);
   }
-  else {
-    iVar2 = func_02047a64(param_1,3);
-  }
-  if (iVar2 >= iVar1) {
+  if (((iVar2 >= iVar1) != 0)) {
     iVar4 = (iVar2 - iVar1) + 1;
-    if ((0 < iVar4) && (iVar3 = func_020460b4(param_1,iVar4), iVar3 != 0)) {
+    { int okm_condition = !!((0 < iVar4) && (iVar3 = func_020460b4(param_1,iVar4), iVar3 != 0)); if (okm_condition) { {
       func_02046b84(param_1,1,iVar1);
       { if (iVar1 < iVar2) { do {
         iVar1 = iVar1 + 1;
         func_02046b84(param_1,1,iVar1);
       } while (iVar1 < iVar2); } }
       return iVar4;
-    }
+    } } }
     iVar1 = func_02047714(param_1,((unsigned int)0x02048f20));
     return iVar1;
   }

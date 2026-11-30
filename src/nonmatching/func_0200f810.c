@@ -91,10 +91,9 @@ void func_0200f810(int param_1,undefined4 param_2,undefined4 param_3)
 {
   int iVar1;
 
-  { if (!(param_1 == 1)) { if (param_1 == 2) {
+  { if (!(param_1 == 1)) { { if (!(param_1 == 2)) { if (!(param_1 == 3)) { iVar1 = 0; } else { iVar1 = 2; } } else { {
     iVar1 = 3;
-  }
-  else if (!(param_1 == 3)) { iVar1 = 0; } else { iVar1 = 2; } } else { {
+  } } } } else { {
     iVar1 = 1;
   } } }
   if (iVar1 != 0) {

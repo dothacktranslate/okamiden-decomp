@@ -97,7 +97,9 @@ uint func_0201e178(uint param_1,uint param_2,uint param_3,uint param_4)
   }
   if (-1 < (int)(param_4 | param_2)) {
     bVar1 = param_2 == param_4;
-    bVar3 = param_2 >= param_4;
+    {
+        bVar3 = param_2 >= param_4;
+    }
     if (bVar1) {
       bVar3 = param_3 <= param_1;
     }
@@ -110,12 +112,12 @@ uint func_0201e178(uint param_1,uint param_2,uint param_3,uint param_4)
     }
     return param_1;
   }
-  if ((param_1 != 0 || ((param_4 | param_2) & 0x7fffffff) != 0) || param_3 != 0) {
+  { int okm_condition_x = !!((param_1 != 0 || ((param_4 | param_2) & 0x7fffffff) != 0) || param_3 != 0); if (okm_condition_x) { {
     bVar3 = param_2 <= param_4;
     bVar1 = param_4 == param_2;
-    if (bVar1) {
+    { int okm_condition_x_x = !!(bVar1); if (okm_condition_x_x) { {
       bVar3 = param_1 <= param_3;
-    }
+    } } }
     bVar2 = param_3 == param_1;
     if (!bVar3 || bVar1 && bVar2) {
       param_1 = 1;
@@ -124,6 +126,6 @@ uint func_0201e178(uint param_1,uint param_2,uint param_3,uint param_4)
       param_1 = 0;
     } } }
     return param_1;
-  }
+  } } }
   return 1;
 }

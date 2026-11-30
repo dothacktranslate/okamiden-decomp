@@ -110,8 +110,8 @@ undefined4 func_0202d6dc(int param_1,undefined4 param_2,undefined4 param_3,undef
   if (iVar3 != 0) {
     return 0;
   }
-  if (((*(uint *)(param_1 + ((unsigned int)0x00000be8)) & 1) == 0) &&
-     ((*(uint *)(param_1 + ((unsigned int)0x00000be8)) & 2) == 0)) {
+  { int okm_condition_x = !!(((*(uint *)(param_1 + ((unsigned int)0x00000be8)) & 1) == 0) &&
+     ((*(uint *)(param_1 + ((unsigned int)0x00000be8)) & 2) == 0)); if (okm_condition_x) { {
     uVar4 = *(undefined4 *)*piVar1;
     if (!(*(char *)(*piVar1 + 0x14f) == '\0')) {
       iVar3 = func_0202404c(uVar4,0);
@@ -120,12 +120,11 @@ undefined4 func_0202d6dc(int param_1,undefined4 param_2,undefined4 param_3,undef
         local_18 = 0;
         bVar6 = ((uint)*(ushort *)(*(int *)((*(unsigned int *)0x0202d83c) + 0xc) + 2) & iVar5 + 0x27U) != 0;
         iVar5 = func_020389a8((*(unsigned int *)0x0202d840),0,(int)&local_18 + 2,&local_18);
-        if (iVar5 == 0) {
-          *(uint *)(param_1 + ((unsigned int)0x00000be8)) = *(uint *)(param_1 + ((unsigned int)0x00000be8)) | 0x100;
-        }
-        else if ((*(uint *)(param_1 + ((unsigned int)0x00000be8)) & 0x100) != 0) {
+        { if (!(iVar5 == 0)) { if ((*(uint *)(param_1 + ((unsigned int)0x00000be8)) & 0x100) != 0) {
           bVar6 = true;
-        }
+        } } else { {
+          *(uint *)(param_1 + ((unsigned int)0x00000be8)) = *(uint *)(param_1 + ((unsigned int)0x00000be8)) | 0x100;
+        } } }
         piVar1 = ((unsigned int)0x0202d834);
         if (bVar6) {
           func_02023f04(*(undefined4 *)(*(unsigned int *)0x0202d834),0,3,0x1e);
@@ -138,7 +137,7 @@ undefined4 func_0202d6dc(int param_1,undefined4 param_2,undefined4 param_3,undef
     } else {
       iVar3 = func_0202404c(uVar4,0);
       { int okm_condition = !!((((iVar3 != 0) && (*(char *)(param_1 + iVar5 + -10) != '\0')) &&
-          (*(short *)(param_1 + 0xab0) != 0xe))); if (okm_condition) okm_condition = !!(((*(ushort *)(*(int *)((*(unsigned int *)0x0202d83c) + 0xc) + 2) & 4) != 0)); if (okm_condition) { {
+          (*(short *)(param_1 + 0xab0) != 0xe))); if (!!okm_condition) okm_condition = !!(((*(ushort *)(*(int *)((*(unsigned int *)0x0202d83c) + 0xc) + 2) & 4) != 0)); if (okm_condition) { {
         if (*(int *)(param_1 + 0xad0) == *(int *)(param_1 + 0xac8) + 0x1000) {
           func_0202d844(param_1);
           uVar2 = 0xb;
@@ -153,6 +152,6 @@ undefined4 func_0202d6dc(int param_1,undefined4 param_2,undefined4 param_3,undef
         return 1;
       } } }
     }
-  }
+  } } }
   return 0;
 }

@@ -94,9 +94,9 @@ undefined4 func_020423ac(int param_1)
 
   bVar1 = true;
   uVar2 = 1;
-  if ((*(int *)(0x1cc + param_1) != 2) && (*(int *)(param_1 + 0x1cc) != 3)) {
+  { int okm_condition = !!((*(int *)(0x1cc + param_1) != 2)); if (okm_condition) okm_condition = !!((*(int *)(param_1 + 0x1cc) != 3)); if (okm_condition) { {
     bVar1 = false;
-  }
+  } } }
   if ((!bVar1) && ((*(uint *)(param_1 + 0x124) & 0x80) == 0)) {
     uVar2 = 0;
   }

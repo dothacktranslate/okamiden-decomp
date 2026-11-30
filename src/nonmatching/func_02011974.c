@@ -110,23 +110,23 @@ int func_02011974(int param_1,int param_2,int param_3,undefined4 param_4,ushort 
   longlong lVar1;
 
   iVar3 = 0;
-  if (0 < param_3) {
+  { int okm_condition = !!(0 < param_3); if (okm_condition) { {
     do {
       *(undefined4 *)(param_1 + iVar3 * 4) = 0;
       *(undefined4 *)(iVar3 + param_2 * 4) = 0;
       iVar3 = (1 + iVar3);
     } while (iVar3 < param_3);
-  }
+  } } }
   iVar3 = param_6[0xe];
   if ((int)param_6[0xe] < *(int *)(param_5 + 0x1a)) {
     iVar3 = *(int *)(param_5 + 0x1a);
   }
-  if (!(param_8 == (int *)0x0)) {
-    local_38 = *param_8;
-    local_3c = param_8[1];
-  } else {
+  if (!(!(param_8 == (int *)0x0))) {
     local_3c = 3;
     local_38 = iVar3;
+  } else {
+    local_38 = *param_8;
+    local_3c = param_8[1];
   }
   local_34 = 0;
   local_40 = 0;
@@ -135,8 +135,8 @@ int func_02011974(int param_1,int param_2,int param_3,undefined4 param_4,ushort 
     iVar2 = param_3 + -1;
     uStack_28 = param_4;
     do {
-      if (!(((**(int **)(puVar7 + 0x1a) != 0) && (((*(int **)(puVar7 + 0x1a))[1] & param_7) != 0)) &&
-         (*param_5 == *puVar7))) {} else {
+      if (!(!(((**(int **)(puVar7 + 0x1a) != 0) && (((*(int **)(puVar7 + 0x1a))[1] & param_7) != 0)) &&
+         (*param_5 == *puVar7)))) {
         iVar9 = 0;
         local_34 = local_34 + 1;
         iVar10 = 0;
@@ -179,7 +179,7 @@ int func_02011974(int param_1,int param_2,int param_3,undefined4 param_4,ushort 
             }
           }
         }
-      }
+      } else {}
       puVar7 = puVar7 + 0x1c;
       local_40 = local_40 + 1;
     } while (local_40 < (int)param_6[1]);

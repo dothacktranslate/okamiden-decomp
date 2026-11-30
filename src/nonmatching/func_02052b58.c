@@ -102,11 +102,14 @@ int func_02052b58(undefined4 param_1,undefined4 *param_2)
   undefined1 uVar5;
 
   iVar4 = param_2[1];
-  if (iVar4 == 0) {
+  { int okm_condition = !!(iVar4 == 0); if (okm_condition) { {
     return ((unsigned int)0x02052c00);
-  }
+  } } }
   uVar5 = iVar4 == 3;
-  if ((bool)uVar5) {
+  { if (!((bool)uVar5)) { if (iVar4 == 4) {
+    iVar4 = func_02052b04(param_1,*param_2);
+    return iVar4;
+  } } else { {
     uVar1 = func_0201edc4(*param_2);
     uVar2 = func_0201e6a0();
     func_0201e54c(uVar2,*param_2);
@@ -114,11 +117,7 @@ int func_02052b58(undefined4 param_1,undefined4 *param_2)
       iVar4 = func_02052a90(param_1,uVar1);
       return iVar4;
     }
-  }
-  else if (iVar4 == 4) {
-    iVar4 = func_02052b04(param_1,*param_2);
-    return iVar4;
-  }
+  } } }
   iVar4 = func_02052064(param_1,param_2);
   do {
     iVar3 = func_0204f4f0(iVar4 + 8,param_2);

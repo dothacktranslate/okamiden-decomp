@@ -260,10 +260,10 @@ void func_0200fb50(ushort param_1,ushort param_2,ushort param_3)
   func_0200f704(param_1 | uVar17 | uVar16,param_2 | param_3);
   iVar13 = ((unsigned int)0x0200fe28);
   iVar14 = *(int *)(((unsigned int)0x0200fe28) + 0xc);
-  while (!iVar14) {
+  { if (!iVar14) { do {
     func_02008e98();
     iVar14 = *(int *)(iVar13 + 0xc);
-  }
+  } while (!iVar14); } }
   iVar13 = func_0200830c();
   if (!iVar13) {
     uVar15 = 0;
@@ -288,10 +288,10 @@ void func_0200fb50(ushort param_1,ushort param_2,ushort param_3)
     else {
       iVar11 = func_0200f874(1);
       uVar9 = ((unsigned int)0x00051d23);
-      while (iVar11) {
+      { if (iVar11) { do {
         func_02008be8(uVar9);
         iVar11 = func_0200f874(1);
-      }
+      } while (iVar11); } }
     }
   }
   _REG_B_DISPCNT = uVar7;

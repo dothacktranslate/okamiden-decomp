@@ -99,11 +99,11 @@ extern int func_0203d930();
 void func_0202f604(int param_1,uint *param_2,uint param_3,undefined4 param_4)
 
 {
-  uint uVar1;
   undefined4 uVar2;
-  int iVar3;
   uint extraout_r1;
+  int iVar3;
   undefined4 uVar4;
+  uint uVar1;
 
   if (param_2 != (uint *)0x0) {
     uVar4 = (*(unsigned int *)0x0202f6d0);
@@ -122,12 +122,11 @@ void func_0202f604(int param_1,uint *param_2,uint param_3,undefined4 param_4)
     *(uint *)(*(int *)(param_1 + 0x48) + 0xc) =
          *(uint *)(*(int *)(param_1 + 0x48) + 0xc) & 0xfffffffe;
     if ((*param_2 & 0x10) == 0) {
-      if ((*(uint *)(param_1 + 0xfc) & 1) == 0) {
-        uVar4 = 0;
-      }
-      else {
+      { int okm_condition = !!(!((*(uint *)(param_1 + 0xfc) & 1) == 0)); if (okm_condition) { {
         uVar4 = 4;
-      }
+      } } else { {
+        uVar4 = 0;
+      } } }
       func_0203ba20(param_2[2],uVar4);
       *param_2 = *param_2 | 0x10;
     }

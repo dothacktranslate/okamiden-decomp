@@ -111,12 +111,12 @@ undefined4 func_02048754(undefined4 param_1)
   { int okm_condition = !!(!(bool)uVar3); if (((okm_condition) != 0)) { {
     uVar2 = func_02046598(param_1,1);
     func_0201e54c(0,uVar2);
-    if ((bool)uVar3) {
+    { int okm_condition_x = !!((bool)uVar3); if (okm_condition_x) { {
       func_02046a90(param_1);
       func_020462bc(param_1,0xfffffffe);
       func_02046f78(param_1,0xfffffffe);
       return 0;
-    }
+    } } }
   } } }
   iVar1 = func_02046480(param_1,0xfffffffe);
   if ((iVar1 != 0) || (iVar1 = func_02046f78(param_1,0xfffffffe), iVar1 == 0)) {

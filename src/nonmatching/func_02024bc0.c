@@ -97,12 +97,12 @@ uint func_02024bc0(uint param_1,uint param_2)
 
   piVar1 = ((unsigned int)0x02024bf4);
   uVar3 = 0;
-  for (; param_2 >= param_1; param_2 = param_2 - 1 & 0xffff) {
+  { { if (param_2 >= param_1) { do { {
     uVar3 = (0x7fff & uVar3) << 1;
     iVar2 = func_02022ffc(*piVar1 + 0xf0,param_2);
     if (iVar2 != 0) {
       uVar3 = 1 | uVar3;
     }
-  }
+  } param_2 = param_2 - 1 & 0xffff; } while (param_2 >= param_1); } } }
   return uVar3;
 }

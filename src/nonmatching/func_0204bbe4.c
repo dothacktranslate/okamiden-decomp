@@ -94,12 +94,16 @@ void func_0204bbe4(int param_1,int param_2)
   iVar2 = *(int *)(param_1 + 8) - param_2;
   *(int *)(param_1 + 8) =
        *(unsigned short *)(param_1 + 0x20) + ((int)(iVar2 + ((uint)(iVar2 >> 2) >> 0x1d)) >> 3) * 8;
-  for (; piVar1 != (int *)0x0; piVar1 = (int *)*piVar1) {
+  { { if (piVar1 != (int *)0x0) { do { {
     piVar1[2] = *(unsigned char *)(param_1 + 0x20) +
                 ((int)((piVar1[2] - param_2) + ((uint)(piVar1[2] - param_2 >> 2) >> 0x1d)) >> 3) * 8
     ;
+  } piVar1 = (int *)*piVar1; } while (piVar1 != (int *)0x0); } } }
+  {
+      {
+          piVar1 = *(int **)(param_1 + 0x28);
+      }
   }
-  piVar1 = *(int **)(param_1 + 0x28);
   if (piVar1 <= *(int **)(param_1 + 0x14)) {
     do {
       piVar1[2] = *(int *)(param_1 + 0x20) +

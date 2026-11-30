@@ -101,8 +101,8 @@ bool func_02012518(int param_1,int *param_2,int param_3,int param_4,undefined4 *
   uint uVar3;
   uint uVar4;
   int iVar5;
-  int iVar6;
   short *psVar7;
+  int iVar6;
 
   {
       {

@@ -107,8 +107,8 @@ void func_02020744(int param_1,int param_2,byte *param_3)
   int local_44;
   int local_50;
   int local_48;
-  int local_4c;
   int local_54;
+  int local_4c;
   int local_58;
   int local_5c;
   int local_60;

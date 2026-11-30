@@ -136,10 +136,10 @@ undefined4 func_0200fe3c(int param_1,int param_2,int param_3,int param_4)
     if (param_2 != 0) {
       if (param_4 == 0) {
         iVar3 = func_0200f810(param_2,0,0,0,0);
-        while (iVar3 != 0) {
+        for (;;) { if (!(iVar3 != 0)) break; {
           func_02008be8(uVar1);
           iVar3 = func_0200f810(param_2,0,0);
-        }
+        } }
       }
       else {
         iVar3 = func_0200f874(param_2);
