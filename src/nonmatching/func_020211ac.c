@@ -109,9 +109,9 @@ int func_020211ac(undefined4 *param_1,undefined4 *param_2,undefined4 param_3)
   undefined4 local_a0;
   int local_a4;
   undefined4 local_a8;
-  undefined4 local_ac;
-  undefined1 auStack_b0 [4];
   undefined1 auStack_b4 [4];
+  undefined1 auStack_b0 [4];
+  undefined4 local_ac;
   undefined4 local_b8;
   undefined4 *puVar7;
   undefined1 auStack_c0 [4];

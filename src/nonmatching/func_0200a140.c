@@ -93,13 +93,13 @@ int func_0200a140(undefined4 *param_1,byte *param_2,int param_3)
   byte bVar3;
   byte *pbVar4;
   byte *pbVar5;
-  unsigned char cVar2;
+  uint uVar11;
   byte *pbVar6;
   bool bVar1;
   uint uVar10;
   uint uVar9;
   uint uVar12;
-  uint uVar11;
+  unsigned char cVar2;
 
   pbVar6 = (byte *)*param_1;
   iVar7 = param_1[1];

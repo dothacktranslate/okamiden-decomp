@@ -171,9 +171,9 @@ void func_0203ea90(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   undefined4 local_20;
   undefined4 local_24;
   uint local_28;
-  int local_78 [20];
-  undefined4 local_7c;
   undefined4 local_80;
+  undefined4 local_7c;
+  int local_78 [20];
   undefined4 local_84;
   undefined4 local_88;
   undefined4 local_8c;
@@ -200,7 +200,7 @@ void func_0203ea90(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
     piVar4[1] = iVar2;
     piVar4 = piVar4 + 2;
     iVar3 = iVar3 + -1;
-  } while (iVar3 != 0);
+  } while (iVar3);
   local_78[0] = (*(unsigned int *)0x0203ec04);
   local_78[1] = ((unsigned int *)0x0203ec04)[1];
   local_78[2] = ((unsigned int *)0x0203ec04)[2];
@@ -208,7 +208,7 @@ void func_0203ea90(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   local_78[3] = *(int *)(param_1 + 0x44) + -0x1000;
   local_78[4] = *(int *)(param_1 + 0x40) + -0x1000;
   iVar3 = (int)*(short *)(param_1 + 0x10);
-  if (0 < iVar3) {
+  { { int okm_condition = !!(!(0 < iVar3)); if (okm_condition != 0) { {} } else { { {
     iVar2 = 0;
     local_78[5] = local_78[3];
     local_78[6] = local_78[4];
@@ -250,6 +250,6 @@ void func_0203ea90(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
     func_0205e0c0(0x41,0,0);
     local_98 = 1;
     func_0205e0c0(0x12,&local_98,1);
-  }
+  } } } } }
   return;
 }

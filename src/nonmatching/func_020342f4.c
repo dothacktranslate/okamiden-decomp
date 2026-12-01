@@ -155,7 +155,7 @@ func_020342f4(undefined4 *param_1,int param_2,int param_3,undefined4 *param_4,un
       aiStack_104[iVar6 * 0xf + 1] = param_3 + iVar3;
       aiStack_104[iVar6 * 0xf + 2] = iVar2;
       iVar2 = uVar8 * 0xc;
-      iVar3 = param_2 + iVar2;
+      iVar3 = (iVar2 + param_2);
       iVar4 = *(int *)(iVar3 + 8);
       iVar5 = *(int *)(iVar3 + 4);
       aiStack_104[iVar6 * 0xf + 3] = *(int *)(param_2 + iVar2);

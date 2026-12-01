@@ -90,13 +90,13 @@ void func_0205fd70(uint *param_1,int param_2,uint *param_3,int param_4)
   uint uVar14;
   short sVar1;
   short sVar2;
-  longlong lVar3;
+  uint uVar9;
   longlong lVar4;
   uint uVar5;
   uint *puVar6;
   int iVar7;
   uint uVar10;
-  uint uVar9;
+  longlong lVar3;
   uint uVar8;
   uint uVar11;
   int iVar12;

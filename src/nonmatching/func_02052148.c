@@ -97,14 +97,14 @@ undefined4 func_02052148(undefined4 *param_1)
   undefined1 uVar4;
 
   uVar4 = param_1[1] == 3;
-  if ((bool)uVar4) {
+  { int okm_condition_x = !!((bool)uVar4); if (okm_condition_x) { {
     uVar3 = *param_1;
     uVar1 = func_0201edc4(uVar3);
     uVar2 = func_0201e6a0();
     func_0201e54c(uVar2,uVar3);
-    if ((bool)uVar4) {
+    { { int okm_condition = !!(!((bool)uVar4)); if (okm_condition) { {} } else { { {
       return uVar1;
-    }
-  }
+    } } } } }
+  } } }
   return 0xffffffff;
 }

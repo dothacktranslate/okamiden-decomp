@@ -94,20 +94,20 @@ func_0203b358(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param
             )
 
 {
-  undefined4 uVar1;
-  int iVar2;
   undefined4 *puVar3;
-  undefined1 auStack_30 [20];
+  int iVar2;
   undefined4 uStack_1c;
+  undefined4 uVar1;
+  undefined1 auStack_30 [20];
 
   uStack_1c = param_4;
   iVar2 = func_0205ac50(param_2,param_3);
   puVar3 = (undefined4 *)
            (**(code **)(**(int **)(param_1 + 4) + 8))(*(int **)(param_1 + 4),iVar2 + 0x30,4,param_5)
   ;
-  if (puVar3 == (undefined4 *)0x0) {
+  { { int okm_condition = !!(!(puVar3 == (undefined4 *)0x0)); if (((okm_condition) != 0)) { {} } else { { {
     return (undefined4 *)0x0;
-  }
+  } } } } }
   puVar3[1] = 0;
   uVar1 = ((unsigned int)0x0203b400);
   puVar3[2] = 0;

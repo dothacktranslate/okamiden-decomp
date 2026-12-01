@@ -97,11 +97,11 @@ void func_02053b10(undefined4 *param_1,int param_2,undefined4 param_3,undefined4
 
 {
   int iVar1;
-  undefined4 uVar2;
   int iVar3;
+  uint *puVar6;
   uint uVar4;
   int iVar5;
-  uint *puVar6;
+  undefined4 uVar2;
 
   iVar1 = func_02053a00();
   if (iVar1 + 1U < 0x1fffffff || iVar1 == 0x1ffffffe) {
@@ -168,7 +168,7 @@ void func_02053b10(undefined4 *param_1,int param_2,undefined4 param_3,undefined4
     } while (iVar5 < iVar1);
   }
   iVar5 = 0;
-  if (0 < iVar1) {
+  if (!(0 < iVar1)) {} else {
     do {
       uVar2 = func_02053e74(param_1,*(undefined4 *)(param_2 + 0x20));
       *(undefined4 *)(*(int *)(param_2 + 0x10) + iVar5 * 4) = uVar2;

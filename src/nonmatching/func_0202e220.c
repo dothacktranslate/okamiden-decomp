@@ -269,7 +269,7 @@ undefined4 func_0202e220(int param_1,ushort *param_2,uint param_3,int param_4)
         } while (uVar15 < uVar14);
       }
       iVar11 = param_1 + 0xdb0;
-      *(short *)(iVar11 + iStack_268) = sVar12;
+      *(short *)((iStack_268 + iVar11)) = sVar12;
       *(short *)(iVar11 + iStack_268) = *(short *)(iVar11 + iStack_268) + 1;
       if ((uint)*(ushort *)(param_1 + iStack_268 + 0xcee) <= (uint)*(ushort *)(iVar11 + iStack_268))
       {

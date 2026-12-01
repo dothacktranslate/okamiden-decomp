@@ -127,15 +127,15 @@ void func_02020744(int param_1,int param_2,byte *param_3)
   int iStack_94;
   int local_9c [2];
   int local_a0;
-  int local_a8;
   int local_a4;
+  int local_a8;
   int local_ac;
   int local_b0;
-  int local_b4;
   int local_b8;
+  int local_b4;
   int local_bc;
-  undefined1 auStack_c4 [4];
   int local_c0;
+  undefined1 auStack_c4 [4];
   int iVar12;
   code *pcVar11;
   byte *pbVar10;
@@ -173,7 +173,9 @@ LAB_020207a0:
   case 2:
     puVar9 = (undefined4 *)func_020201f8(pbVar10 + 1,&local_2c);
     (*(code *)*puVar9)(*(unsigned char *)(param_1 + 0x18) + local_2c,0xffffffff);
-    puVar9 = puVar9 + 1;
+    {
+        puVar9 = puVar9 + 1;
+    }
     goto LAB_0202081c;
   default:
 switchD_020207ac_default:

@@ -94,17 +94,19 @@ undefined4 func_02037ba4(int param_1,undefined4 param_2,int param_3,undefined4 p
 {
   undefined4 uVar1;
 
-  if (param_3 != 0) {
+  { int okm_condition_x = !!(param_3 != 0); if (okm_condition_x) { {
     uVar1 = func_02008b6c();
-    if (*(int *)(param_1 + 0x5f4) < 0x10) {
+    { { int okm_condition = !!(!(*(int *)(param_1 + 0x5f4) < 0x10)); if (okm_condition != 0) { {} } else { { {
       *(undefined4 *)(param_1 + *(int *)(param_1 + 0x5f4) * 4 + 0x594) = param_2;
       *(short *)(param_1 + *(int *)(param_1 + 0x5f4) * 2 + 0x5d4) = (short)param_4;
       *(int *)(param_1 + 0x5f4) = *(int *)(param_1 + 0x5f4) + 1;
       func_02008f70(param_1 + 0x17c,1);
-    }
+    } } } } }
     func_02008b80(uVar1);
     return 1;
+  } } }
+  {
+      uVar1 = func_02065f48(param_2,*(undefined4 *)(param_1 + 0x18),0,param_4,param_4);
   }
-  uVar1 = func_02065f48(param_2,*(undefined4 *)(param_1 + 0x18),0,param_4,param_4);
   return uVar1;
 }

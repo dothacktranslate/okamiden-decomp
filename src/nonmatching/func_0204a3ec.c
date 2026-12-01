@@ -185,9 +185,9 @@ undefined4 func_0204a3ec(int param_1)
   undefined4 uVar8;
   char *local_70;
   int iVar6;
-  int iVar3;
-  char cVar1;
   bool bVar2;
+  char cVar1;
+  int iVar3;
   int iVar4;
 
   bVar2 = true;
@@ -195,15 +195,15 @@ undefined4 func_0204a3ec(int param_1)
       iVar3 = func_020499ac(param_1,&local_80);
   }
   iVar4 = func_020464b0(param_1,local_80 + 2);
-  if (!(iVar4 == 0)) {
+  { int okm_condition = !!(!(iVar4 == 0)); if (okm_condition) { {
     iVar4 = func_020465d8(param_1,local_80 + 2);
     func_02046204(param_1,0xfffffffe);
-  } else {
+  } } else { {
     iVar4 = 1;
     if (param_1 != iVar3) {
       iVar4 = 0;
     }
-  }
+  } } }
   iVar5 = func_020461e8(param_1);
   iVar6 = local_80;
   if (!(!(iVar6 == iVar5))) {

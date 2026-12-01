@@ -98,9 +98,9 @@ undefined4 func_0203d7e0(int param_1,undefined4 param_2)
 
   piVar3 = *(int **)(param_1 + 0x10);
   while( true ) {
-    if (piVar3 == (int *)(param_1 + 0x10)) {
+    { { int okm_condition = !!(!(piVar3 == (int *)(param_1 + 0x10))); if (((okm_condition) != 0)) { {} } else { { {
       return 0;
-    }
+    } } } } }
     iVar1 = func_0203d554(piVar3 + -1,param_2);
     if (iVar1 != 0) break;
     piVar3 = (int *)*piVar3;

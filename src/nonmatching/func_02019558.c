@@ -174,7 +174,6 @@ extern int func_0201f5a0();
 undefined8 func_02019558(int param_1,code *param_2,undefined4 param_3,int *param_4,uint *param_5)
 
 {
-  undefined1 uVar1;
   undefined1 uVar2;
   bool bVar3;
   bool bVar4;
@@ -202,9 +201,9 @@ undefined8 func_02019558(int param_1,code *param_2,undefined4 param_3,int *param
   uint uVar26;
   int unaff_r10;
   byte *pbVar27;
-  undefined1 uVar28;
-  undefined1 uVar29;
   bool bVar30;
+  undefined1 uVar29;
+  undefined1 uVar28;
   bool bVar31;
   undefined1 uVar32;
   bool bVar33;
@@ -223,6 +222,7 @@ undefined8 func_02019558(int param_1,code *param_2,undefined4 param_3,int *param
   byte bStack_4b;
   short local_4a [17];
   int *piStack_28;
+  undefined1 uVar1;
 
   local_a4 = 0;
   uVar19 = 0;
@@ -255,7 +255,9 @@ undefined8 func_02019558(int param_1,code *param_2,undefined4 param_3,int *param
   iVar24 = 4;
   uVar11 = (*param_2)(param_3);
   pbVar15 = local_8b + 8;
-  pbVar27 = ((unsigned int)0x0201a448);
+  {
+      pbVar27 = ((unsigned int)0x0201a448);
+  }
   do {
     bVar7 = *pbVar27;
     pbVar12 = pbVar27 + 1;
@@ -770,7 +772,7 @@ code_r0x02019704:
       uVar11 = (*param_2)(param_3);
     }
     if ((iVar22 == 3) || (iVar22 == 8)) {
-      if (bVar3) {
+      if ((bVar3 != 0)) {
         uVar13 = func_0201f5a0(0,(*(unsigned int *)0x0201a458));
       }
       else {

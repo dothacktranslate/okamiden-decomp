@@ -102,17 +102,18 @@ void func_0205b5d0(int param_1,int param_2)
     puVar4 = (ushort *)(param_1 + param_2);
   }
   else {
-    puVar4 = (ushort *)0x0;
+    {
+        puVar4 = (ushort *)0x0;
+    }
   }
   iVar2 = (int)puVar4 + (uint)*puVar4;
   if (*(char *)(iVar2 + 1) != '\0') {
     do {
-      if ((iVar2 == 0) || (*(byte *)(iVar2 + 1) <= uVar3)) {
-        iVar1 = 0;
-      }
-      else {
+      if (!((iVar2 == 0) || (*(byte *)(iVar2 + 1) <= uVar3))) {
         iVar1 = *(ushort *)(iVar2 + (uint)*(ushort *)(iVar2 + 6)) * uVar3 +
                 iVar2 + (uint)*(ushort *)(iVar2 + 6) + 4;
+      } else {
+        iVar1 = 0;
       }
       if ((*(byte *)(iVar1 + 3) & 1) != 0) {
         func_0205b378(puVar4);

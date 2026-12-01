@@ -183,7 +183,7 @@ LAB_0202c2f6:
         iVar5 = 0;
         uVar10 = uVar9 & 0xffff;
         do {
-          iVar13 = param_1 + iVar5 * 2;
+          iVar13 = (iVar5 + param_1) * 2;
           uVar15 = (uint)*(ushort *)(iVar13 + 0x00000c2eU + -0x40);
           if (uVar15 == 0x0000ffffU) {
             if (uVar10 == 0) {

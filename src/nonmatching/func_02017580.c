@@ -289,7 +289,7 @@ char * func_02017580(uint param_1,undefined4 param_2,int param_3,undefined4 para
         return pcVar14;
       }
       pcVar14 = (char *)(param_3 + -5);
-      if ((*(unsigned char *)((unsigned char *)&param_5 + 1)) == 'A') {
+      if (!((*(unsigned char *)((unsigned char *)&param_5 + 1)) == 'A')) {} else {
         cVar1 = ((unsigned int *)0x02017a18)[1];
         *pcVar14 = (*(unsigned int *)0x02017a18);
         *(char *)(param_3 + -4) = cVar1;
@@ -347,15 +347,14 @@ char * func_02017580(uint param_1,undefined4 param_2,int param_3,undefined4 para
                           0xffU;
       }
       cVar10 = (char)(uVar16 & 0xf);
-      if ((uVar16 & 0xf) < 10) {
-        cVar10 = cVar10 + '0';
-      }
-      else if ((*(unsigned char *)((unsigned char *)&param_5 + 1)) == 'a') {
+      { if (!((uVar16 & 0xf) < 10)) { if ((*(unsigned char *)((unsigned char *)&param_5 + 1)) == 'a') {
         cVar10 = cVar10 + 'W';
       }
       else {
         cVar10 = cVar10 + '7';
-      }
+      } } else { {
+        cVar10 = cVar10 + '0';
+      } } }
     }
     else {
       cVar10 = '0';

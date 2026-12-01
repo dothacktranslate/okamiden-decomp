@@ -185,7 +185,7 @@ LAB_020535cc:
       local_28 = iVar3;
     }
     func_020534e0(param_1,iVar2,iVar1);
-    if (local_28 <= param_2) {
+    if (param_2 >= local_28) {
       return;
     }
   } while( true );

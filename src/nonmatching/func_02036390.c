@@ -90,10 +90,10 @@ void func_02036390(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
 
 {
   int iVar3;
-  uint uVar2;
   uint uVar4;
-  uint uVar5;
   ulonglong uVar1;
+  uint uVar2;
+  uint uVar5;
   int iVar6;
 
   uVar5 = 0;

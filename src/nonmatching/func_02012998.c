@@ -163,9 +163,9 @@ bool func_02012998(int param_1,int *param_2,int param_3,int param_4,int *param_5
 
 {
   ushort uVar3;
-  short sVar7;
-  undefined2 *puVar11;
   int iVar15;
+  undefined2 *puVar11;
+  short sVar7;
   uint uVar19;
   bool bVar23;
   short sVar4;

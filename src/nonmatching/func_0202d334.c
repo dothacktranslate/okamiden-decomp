@@ -104,12 +104,11 @@ void func_0202d334(int param_1,int param_2,undefined4 param_3,undefined4 param_4
   uVar4 = (uint)*(ushort *)(param_1 + ((unsigned int)0x00000e54) + 4);
   if (uVar4 < uVar1) {
     do {
-      if (*(int *)(param_1 + ((unsigned int)0x00000e54)) == 0) {
-        puVar3 = (ushort *)0x0;
-      }
-      else {
+      { int okm_condition = !!(!(*(int *)(param_1 + ((unsigned int)0x00000e54)) == 0)); if (okm_condition) { {
         puVar3 = (ushort *)(*(int *)(param_1 + ((unsigned int)0x00000e54)) + uVar4 * 0x18);
-      }
+      } } else { {
+        puVar3 = (ushort *)0x0;
+      } } }
       if ((uVar6 == *puVar3) &&
          (iVar2 = func_0202e220(param_1,puVar3,uVar4,param_2,param_2,uVar1,param_4), iVar2 != 0)) {
         return;

@@ -101,7 +101,7 @@ void func_0204c09c(int param_1,undefined4 *param_2,undefined4 param_3,undefined4
   if (puVar1[1] != 6) {
     func_0204b744(param_1,param_2,((unsigned int)0x0204c14c));
   }
-  { puVar3 = *(undefined4 **)(param_1 + 8); { if (param_2 < puVar3) { do { {
+  { puVar3 = *(undefined4 **)(param_1 + 8); { if (puVar3 > param_2) { do { {
     *puVar3 = puVar3[-2];
     puVar3[1] = puVar3[-1];
   } puVar3 = puVar3 + -2; } while (param_2 < puVar3); } } }

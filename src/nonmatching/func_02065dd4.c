@@ -95,8 +95,8 @@ extern int func_02065f28();
 void func_02065dd4(undefined4 *param_1,int param_2)
 
 {
-  ushort uVar1;
   undefined4 uVar3;
+  ushort uVar1;
   bool bVar2;
   int iVar4;
 
@@ -105,14 +105,14 @@ void func_02065dd4(undefined4 *param_1,int param_2)
     uVar1 = *(ushort *)(param_1 + 3);
     { if (param_2 < (int)(uint)uVar1) { do {
       uVar3 = func_02056388(param_1 + 1,0);
-      for (iVar4 = func_02056388(uVar3,0); iVar4 != 0; iVar4 = func_02056388(uVar3,iVar4)) {
+      { iVar4 = func_02056388(uVar3,0); { if (iVar4 != 0) { do { {
         if (*(code **)(iVar4 + 0xc) != (code *)0x0) {
           (**(code **)(iVar4 + 0xc))
                     (iVar4 + 0x20,*(undefined4 *)(iVar4 + 8),*(undefined4 *)(iVar4 + 0x10),
                      *(undefined4 *)(iVar4 + 0x14));
           bVar2 = true;
         }
-      }
+      } iVar4 = func_02056388(uVar3,iVar4); } while (iVar4 != 0); } } }
       func_02056310(param_1 + 1,uVar3);
       uVar1 = *(ushort *)(param_1 + 3);
     } while (param_2 < (int)(uint)uVar1); } }

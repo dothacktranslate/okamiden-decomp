@@ -96,13 +96,13 @@ undefined4 func_0205312c(undefined4 param_1,undefined4 param_2,undefined4 param_
 
 {
   int iVar2;
-  int iVar1;
-  int iVar3;
   undefined4 uVar4;
+  int iVar3;
+  int iVar1;
 
   func_02047928(param_1,1,5,param_4,param_4);
   iVar3 = func_020466e4(param_1,1);
-  iVar3 = iVar3 + 1;
+  iVar3 = (1 + iVar3);
   iVar2 = func_020461e8(param_1);
   if (iVar2 != 2) {
     if (!(iVar2 == 3)) {

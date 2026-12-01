@@ -27,10 +27,10 @@ extern unsigned int func_0201a4f8();
 uint func_0201a8fc(int param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  uint uVar1;
   int local_24 [3];
   int local_18;
   int local_14;
+  uint uVar1;
   undefined4 uStack_10;
 
   local_24[1] = 0;
@@ -48,9 +48,10 @@ uint func_0201a8fc(int param_1,int *param_2,undefined4 param_3,undefined4 param_
     return uVar1;
   }
   uVar1 = 0;
-  if (local_18 != 0) {
+  { int okm_condition; { int okm17_tmp_13 = (!!(local_18 != 0)
+); okm_condition = okm17_tmp_13; } if (okm_condition) { {
     uVar1 = 0x80000000;
-  }
+  } } }
   *DAT_0201a9bc = 0x22;
   if (local_18 == 0) {
     uVar1 = 0x7fffffff;

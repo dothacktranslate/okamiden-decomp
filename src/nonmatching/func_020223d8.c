@@ -164,8 +164,8 @@ int func_020223d8(undefined4 param_1,int param_2)
   int iVar25;
   int iVar27;
   int iVar29;
-  int iVar31;
   int iVar33;
+  int iVar31;
 
   func_02021fdc(param_1,((unsigned int)0x02022758));
   iVar64 = 0;

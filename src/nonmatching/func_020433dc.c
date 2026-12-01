@@ -43,10 +43,10 @@ Func020433Node *func_020433dc(
     node->flag_3d =
         input->field_0c != 0;
 
-    for (i = 0; i < 16; i++) {
+    { i = 0; { if (i < 16) { do { {
         ((u8 *)node->bytes_14)[i] =
             input->bytes_10[i];
-    }
+    } i++; } while (i < 16); } } }
 
     *func_020433d4(node) =
         input->field_20;
@@ -60,11 +60,7 @@ Func020433Node *func_020433dc(
 
     previous = 0;
 
-    for (
-        i = 0;
-        i < node->field_0c;
-        i++
-    ) {
+    { i = 0; { if (i < node->field_0c) { do { {
         child = func_020433dc(
             cursor,
             value
@@ -76,14 +72,14 @@ Func020433Node *func_020433dc(
 
         child->parent_28 = node;
 
-        if (previous == 0) {
+        if (!previous) {
             node->child_2c = child;
         } else {
             previous->next_34 = child;
         }
 
         previous = child;
-    }
+    } i++; } while (i < node->field_0c); } } }
 
     return node;
 }

@@ -166,12 +166,7 @@ switchD_020508a0_default:
   case 0x76:
     goto switchD_020508a0_default;
   case 0x77:
-    if (param_1 < 0x80) {
-      uVar1 = *(ushort *)(((unsigned int)0x020509f0) + param_1 * 2) & 9;
-    }
-    else {
-      uVar1 = 0;
-    }
+    if (!(param_1 < 0x80)) { uVar1 = 0; } else { uVar1 = *(ushort *)(((unsigned int)0x020509f0) + param_1 * 2) & 9; }
     break;
   case 0x78:
     if (param_1 < 0x80) {

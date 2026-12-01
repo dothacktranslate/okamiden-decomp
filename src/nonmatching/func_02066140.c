@@ -99,8 +99,8 @@ int func_02066140(undefined4 param_1,uint param_2,int param_3,undefined4 param_4
   int iStack_2c;
   uint *puVar3;
   int iVar4;
-  int iVar2;
   int iVar6;
+  int iVar2;
   int iVar5;
 
   puVar1 = (undefined4 *)func_020657a0();
@@ -123,7 +123,7 @@ int func_02066140(undefined4 param_1,uint param_2,int param_3,undefined4 param_4
         return 5;
       }
       iVar5 = param_3;
-      iVar4 = func_02066280(*(undefined2 *)((int)puVar1 + iVar6 * 2 + 4),param_2,param_3,param_4);
+      iVar4 = func_02066280(*(undefined2 *)((int)(iVar6 + puVar1) * 2 + 4),param_2,param_3,param_4);
       if (iVar4 != 0) {
         return iVar4;
       }

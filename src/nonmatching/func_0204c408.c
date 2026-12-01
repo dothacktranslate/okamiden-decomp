@@ -94,7 +94,9 @@ int func_0204c408(int param_1,undefined4 *param_2)
   undefined4 *puVar3;
 
   if ((*(byte *)(0x38 + param_1) & 2) != 0) {
-    param_2 = (undefined4 *)func_0204c388(param_1);
+    {
+        param_2 = (undefined4 *)func_0204c388(param_1);
+    }
   }
   iVar2 = *(int *)(param_1 + 0x14);
   *(int *)(param_1 + 0x14) = iVar2 + -0x18;
@@ -109,10 +111,10 @@ int func_0204c408(int param_1,undefined4 *param_2)
     puVar3[1] = param_2[1];
     puVar3 = puVar3 + 2;
   }
-  for (; 0 < iVar2; iVar2 = iVar2 + -1) {
+  { { if (0 < iVar2) { do { {
     puVar3[1] = 0;
     puVar3 = puVar3 + 2;
-  }
+  } iVar2 = iVar2 + -1; } while (0 < iVar2); } } }
   *(undefined4 **)(param_1 + 8) = puVar3;
-  return iVar1 + 1;
+  { register int okm18_0_part1 = (1); return  iVar1 + okm18_0_part1; }
 }

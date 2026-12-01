@@ -90,11 +90,11 @@ extern int func_0204dafc();
 void func_0204db54(int param_1)
 
 {
-  uint iVar1;
-  int iVar2;
   int iVar3;
+  int iVar2;
+  uint iVar1;
 
-  if (param_1 != 0) {
+  if (!(param_1 != 0)) {} else {
     do {
       iVar2 = *(int *)(param_1 + 0x1c);
       if ((*(byte *)(param_1 + 5) & 0x10) != 0) {
@@ -103,7 +103,7 @@ void func_0204db54(int param_1)
           iVar3 = *(unsigned short *)(param_1 + 0xc) + iVar2 * 8;
           iVar1 = func_0204dafc(iVar3,0);
           if (iVar1 != 0) {
-            *(undefined4 *)(iVar3 + 4) = 0;
+            *(undefined4 *)((4 + iVar3)) = 0;
           }
         } while (iVar2 != 0); } }
       }

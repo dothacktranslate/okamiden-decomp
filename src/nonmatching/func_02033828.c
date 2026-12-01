@@ -100,11 +100,11 @@ int func_02033828(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,int
   undefined1 auStack_3c [12];
   undefined4 local_40;
   undefined1 auStack_58 [24];
-  undefined1 auStack_80 [24];
+  undefined4 local_90;
   undefined4 local_68;
   undefined1 auStack_64 [12];
   undefined1 auStack_8c [12];
-  undefined4 local_90;
+  undefined1 auStack_80 [24];
   undefined1 auStack_a8 [24];
   undefined1 auStack_b4 [12];
   undefined4 local_b8;

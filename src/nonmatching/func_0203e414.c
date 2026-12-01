@@ -107,10 +107,10 @@ void func_0203e414(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   int local_50;
   int local_34;
   undefined4 uStack_18;
-  undefined4 local_a8;
+  int local_78;
   undefined4 local_98;
   undefined4 local_a0;
-  int local_78;
+  undefined4 local_a8;
   undefined4 local_68;
   int local_4c;
   int local_30 [4];

@@ -98,7 +98,7 @@ uint func_020547e0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   bool bVar1;
 
   iVar2 = func_02053958(param_1,param_2,param_4);
-  if (*(int *)(iVar2 + 4) == 0) {
+  if (!(*(int *)(iVar2 + 4) == 0)) {} else {
     return 0xffffffff;
   }
   uVar3 = func_02053958(param_1,param_3,param_4);
@@ -107,14 +107,14 @@ uint func_020547e0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
     func_020542c0(param_1,*(undefined4 *)(param_1 + 8),iVar2,param_2);
     bVar1 = true;
     iVar2 = (*(int **)(param_1 + 8))[1];
-    if (iVar2 != 0) {
+    if (!(iVar2 == 0)) {
       bVar5 = iVar2 == 1;
-      if (bVar5) {
+      { int okm_condition_x = !!(bVar5); if (okm_condition_x) { {
         iVar2 = **(int **)(param_1 + 8);
-      }
-      if (!bVar5 || iVar2 != 0) {
+      } } }
+      { int okm_condition = !!(!bVar5 || iVar2 != 0); if (okm_condition) { {
         bVar1 = false;
-      }
+      } } }
     }
     return (uint)!bVar1;
   }

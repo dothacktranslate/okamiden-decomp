@@ -105,7 +105,9 @@ void func_02054bd0(int param_1,int param_2,int param_3,undefined4 param_4)
   uint uVar8;
 
   do {
-    iVar3 = 2;
+    {
+        iVar3 = 2;
+    }
     piVar2 = (int *)(*(int *)(param_1 + 0xc) + param_3 * 8);
     if (!((piVar2[-1] - 3U < 2) &&
        ((piVar2[1] == 4 || (iVar6 = func_02054180(param_1,piVar2), iVar6 != 0))))) {
@@ -116,7 +118,7 @@ void func_02054bd0(int param_1,int param_2,int param_3,undefined4 param_4)
     } else {
       uVar1 = ((unsigned int)0x02054d80);
       iVar6 = *(int *)(*piVar2 + 0xc);
-      if (iVar6 == 0) {
+      if (!(iVar6 != 0)) {
         if (piVar2[-1] != 4) {
           func_02054180(param_1,piVar2 + -2);
         }
@@ -127,25 +129,27 @@ void func_02054bd0(int param_1,int param_2,int param_3,undefined4 param_4)
                ((piVar2[iVar3 * -2 + 1] == 4 ||
                 (iVar4 = func_02054180(param_1,piVar2 + iVar3 * -2), iVar4 != 0))))) {
           uVar8 = *(uint *)(piVar2[iVar3 * -2] + 0xc);
-          if (-iVar6 - 3U <= uVar8) {
+          { int okm_condition = !!(-iVar6 - 3U <= uVar8); if (okm_condition) { {
             func_0204b9e0(param_1,uVar1);
-          }
+          } } }
           iVar6 = iVar6 + uVar8;
           iVar3 = iVar3 + 1;
         }
         iVar5 = func_02056174(param_1,*(int *)(param_1 + 0x10) + 0x34,iVar6);
         iVar6 = 0;
-        for (iVar4 = iVar3; 0 < iVar4; iVar4 = iVar4 + -1) {
+        { iVar4 = iVar3; { if (0 < iVar4) { do { {
           iVar7 = *(int *)(piVar2[iVar4 * -2 + 2] + 0xc);
           func_02016ac4(iVar5 + iVar6,piVar2[iVar4 * -2 + 2] + 0x10,iVar7);
           iVar6 = iVar6 + iVar7;
-        }
+        } iVar4 = iVar4 + -1; } while (0 < iVar4); } } }
         iVar6 = func_02050028(param_1,iVar5,iVar6);
         piVar2[iVar3 * -2 + 2] = iVar6;
         (piVar2 + iVar3 * -2 + 2)[1] = 4;
       }
     }
-    param_2 = param_2 - (iVar3 + -1);
+    {
+        param_2 = param_2 - (iVar3 + -1);
+    }
     param_3 = param_3 - (iVar3 + -1);
   } while (1 < param_2);
   return;

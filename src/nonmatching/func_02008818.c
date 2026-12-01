@@ -86,22 +86,24 @@ extern int LZCOUNT();
 
 extern int func_02008928();
 
-void func_02008818(int param_1)
+void func_02008818(register int param_1)
 
 {
   int iVar1;
   int iVar2;
 
-  iVar1 = ((unsigned int)0x0200884c);
+  {
+      iVar1 = ((unsigned int)0x0200884c);
+  }
   iVar2 = *(int *)(((unsigned int)0x0200884c) + 0x10);
   *(int *)(param_1 + 0x14) = iVar2;
   *(undefined4 *)(param_1 + 0x18) = 0;
   *(int *)(iVar1 + 0x10) = param_1;
-  if (iVar2 == 0) {
+  { int okm_condition = !!(!(iVar2 == 0)); if ((okm_condition != 0)) { {} } else { {
     *(int *)(iVar1 + 0xc) = param_1;
     func_02008928();
     return;
-  }
+  } } }
   *(int *)(iVar2 + 0x18) = param_1;
   return;
 }

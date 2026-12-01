@@ -98,10 +98,10 @@ extern int func_0205117c();
 int func_020511f4(undefined4 param_1,int param_2)
 
 {
-  uint iVar1;
+  undefined4 uVar3;
   uint uVar5;
   int iVar4;
-  undefined4 uVar3;
+  uint iVar1;
   unsigned char *pcVar2;
   int unaff_r8;
   undefined4 local_128;
@@ -127,11 +127,11 @@ int func_020511f4(undefined4 param_1,int param_2)
      ((iVar4 = func_0204661c(param_1,4), iVar4 == 0 &&
       (iVar4 = func_02019368(pcVar2,((unsigned int)0x020513b4)), iVar4 != 0))))) {
     iVar4 = func_02051054((uVar5 + iVar1),local_138 - uVar5,pcVar2,local_13c);
-    if (iVar4 != 0) {
+    { if (!(iVar4 != 0)) {} else { {
       func_02046868(param_1,(iVar4 - iVar1) + 1);
       func_02046868(param_1,local_13c + (iVar4 - iVar1));
       return 2;
-    }
+    } } }
   } else {
     uVar5 = iVar1 + uVar5;
     if (*pcVar2 == '^') {
@@ -150,7 +150,7 @@ int func_020511f4(undefined4 param_1,int param_2)
       local_128 = 0;
       iVar4 = func_02050d78(&local_134,uVar5,pcVar2);
       if (iVar4 != 0) {
-        if (param_2 == 0) {
+        if ((((! ((param_2) != (0)))) != 0)) {
           iVar1 = func_0205117c(&local_134,uVar5,iVar4);
           return iVar1;
         }

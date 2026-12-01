@@ -126,14 +126,14 @@ int func_02059e18(uint *param_1,uint param_2,uint param_3,int param_4,int param_
   }
   uVar1 = func_02058c74();
   for (iVar8 = 0; iVar8 < (int)param_3 >> uVar4; iVar8 = iVar8 + 1) {
-    for (iVar2 = 0; iVar2 < (int)param_2 >> uVar3; iVar2 = iVar2 + 1) {
+    { iVar2 = 0; { if (iVar2 < (int)param_2 >> uVar3) { do { {
       uVar7 = (*param_1 & ((unsigned int)0x0205a110) | param_5 + (iVar8 << uVar4) * 8 & 0xffU |
               (param_4 + (iVar2 << uVar3) * 8 & 0x1ffU) << 0x10) & ((unsigned int)0x0205a114);
       *(ushort *)(param_1 + 1) = (ushort)param_1[1] & 0xfc00 | (ushort)param_7;
       param_7 = param_7 + (((local_48 << uVar3) << uVar4) >> (param_8 & 0xff));
       *param_1 = (uVar7 | uVar1) & 0xffffdfff | param_6 << 0xd;
       param_1 = param_1 + 2;
-    }
+    } iVar2 = iVar2 + 1; } while (iVar2 < (int)param_2 >> uVar3); } } }
   }
   local_3c = ((int)param_2 >> uVar3) * ((int)param_3 >> uVar4);
   if (uVar5 < param_2) {
@@ -161,5 +161,5 @@ int func_02059e18(uint *param_1,uint param_2,uint param_3,int param_4,int param_
                          param_5 + uVar6 * 8,param_6,param_7,param_8);
     local_3c = local_3c + iVar8;
   }
-  return local_3c;
+  { int okm_result; okm_result = (local_3c); return okm_result; }
 }

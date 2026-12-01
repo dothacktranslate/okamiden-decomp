@@ -112,16 +112,16 @@ void func_0200f290(ushort *param_1,ushort *param_2)
   uVar2 = param_2[2];
   puVar1 = param_2 + 3;
   bVar10 = uVar2 == 0;
-  if (bVar10) {
+  if (!!bVar10) {
     param_2 = (ushort *)0x0;
   }
   param_1[3] = *puVar1;
-  if (bVar10) {
+  { int okm_condition_x = !!(bVar10); if (okm_condition_x) { {
     *param_1 = (ushort)param_2;
     param_1[1] = (ushort)param_2;
-  }
+  } } }
   param_1[2] = uVar2;
-  if (!bVar10) {
+  { int okm_condition = !!(!bVar10); if (!(okm_condition)) {} else { {
     uVar7 = *puVar6;
     uVar9 = puVar6[2];
     uVar8 = (uint)*param_2 * 4 - uVar7;
@@ -139,20 +139,22 @@ void func_0200f290(ushort *param_1,ushort *param_2)
     uVar7 = puVar6[3];
     uVar9 = puVar6[5];
     uVar8 = (uint)param_2[1] * 4 - uVar7;
-    lVar5 = (ulonglong)uVar8 * (ulonglong)uVar9;
+    {
+        lVar5 = (ulonglong)uVar8 * (ulonglong)uVar9;
+    }
     param_1[1] = (ushort)((ulonglong)lVar5 >> 0x10) >> 6 |
                  ((short)((int)uVar9 >> 0x1f) * (short)uVar8 +
                  (short)uVar9 *
                  -((short)((int)uVar7 >> 0x1f) + (ushort)((uint)param_2[1] * 4 < uVar7)) +
                  (short)((ulonglong)lVar5 >> 0x20)) * 0x400;
-    if (-1 < (short)param_1[1]) {
+    { if (!(-1 < (short)param_1[1])) {} else { {
       if (0xbf < (short)param_1[1]) {
         param_1[1] = 0xbf;
       }
       return;
-    }
+    } } }
     param_1[1] = 0;
     return;
-  }
+  } } }
   return;
 }
