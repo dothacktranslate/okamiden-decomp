@@ -89,11 +89,11 @@ extern int func_02052a90();
 uint func_02052d44(undefined4 param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  uint uVar1;
-  uint uVar2;
-  int iVar3;
-  int iVar4;
   uint uVar5;
+  uint uVar2;
+  int iVar4;
+  int iVar3;
+  uint uVar1;
 
   iVar3 = func_02052a90(param_1,param_2 + 1,param_3,param_4,param_4);
   iVar3 = *(short *)(iVar3 + 4);

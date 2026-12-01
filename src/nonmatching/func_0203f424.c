@@ -149,12 +149,11 @@ void func_0203f424(int param_1)
     func_02009930(param_1 + 0x58,local_4c + 1,0xc);
     func_0205e0c0(local_4c[1],local_4c + 2,2);
     iVar7 = (int)*(short *)(param_1 + 0x10) >> 0x1f;
-    if ((*(uint *)((*(unsigned int *)0x0203f690) + 0x124) & 0x20000) == 0) {
-      local_18 = 0;
-    }
-    else {
+    { int okm_condition = !!(!((*(uint *)((*(unsigned int *)0x0203f690) + 0x124) & 0x20000) == 0)); if (okm_condition) { {
       local_18 = 0x20;
-    }
+    } } else { {
+      local_18 = 0;
+    } } }
     local_18 = ((unsigned int)0x0203f68c) |
                (((uint)(*(short *)(param_1 + 0x10) * 0x8000000 + iVar7) >> 0x1b | iVar7 << 5) -
                iVar7) * 0x10000 | local_18;
@@ -196,7 +195,7 @@ void func_0203f424(int param_1)
       local_5c = 3;
       func_0205e0c0(0x40,&local_5c,1);
       iVar7 = *(int *)(param_1 + 0x70);
-      if (iVar7 < 0) {
+      if (0 > iVar7) {
         iVar7 = 0;
       }
       local_6c = param_1 + 0x74;

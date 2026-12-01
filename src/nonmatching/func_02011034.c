@@ -143,9 +143,9 @@ func_02011034(short *param_1,int *param_2,undefined4 param_3,undefined4 param_4,
       do {
         if (*psVar3 != -1) {
           iVar15 = (int)*psVar3;
-          if (!(iVar15 < iVar12)) {} else {
+          { int okm_condition = !!(!(iVar15 < iVar12)); if (okm_condition) { {} } else { {
             iVar12 = iVar15;
-          }
+          } } }
           if (iVar15 > iVar9) {
             iVar9 = iVar15;
           }
@@ -167,7 +167,7 @@ func_02011034(short *param_1,int *param_2,undefined4 param_3,undefined4 param_4,
       local_38 = iVar4 - iVar14;
     }
     local_30 = (iVar12 + iVar9) / 2 - local_38 / 2;
-    unaff_r11 = ((iVar4 + iVar14)) / 2 - local_38 / 2;
+    unaff_r11 = (((iVar14 + iVar4))) / 2 - local_38 / 2;
   }
   iVar12 = *(int *)(param_1 + 0xc);
   iVar9 = 0;

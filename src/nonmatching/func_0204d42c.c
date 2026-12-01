@@ -120,7 +120,7 @@ bool func_0204d42c(int param_1,int param_2)
     iVar3 = func_02019064(iVar1 + 0x10,0x76);
     bVar5 = iVar3 != 0;
     if (bVar4 || bVar5) {
-      *(byte *)(param_2 + 5) = *(byte *)(param_2 + 5) & 0xe7 | bVar5 << 4 | bVar4 << 3;
+      *(byte *)(param_2 + 5) = *(byte *)(param_2 + 5) & 0xe7 | bVar5 << (bVar4 | 4) << 3;
       *(undefined4 *)(param_2 + 0x18) = *(undefined4 *)(param_1 + 0x2c);
       *(int *)(param_1 + 0x2c) = param_2;
     }

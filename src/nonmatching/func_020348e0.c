@@ -100,7 +100,7 @@ int func_020348e0(int param_1,undefined4 param_2)
       return 0;
     }
     iVar1 = func_02015ce0(piVar2[7],param_2);
-    if (iVar1 == 0) break;
+    { int okm_condition = !!(!(iVar1 != 0)); if (okm_condition) { break; } }
     piVar2 = (int *)*piVar2;
   }
   return (int)(piVar2 + -1);

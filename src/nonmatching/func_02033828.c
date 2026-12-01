@@ -109,9 +109,9 @@ int func_02033828(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,int
   undefined1 auStack_b4 [12];
   undefined4 local_b8;
   undefined1 auStack_d0 [24];
-  undefined1 auStack_dc [12];
-  undefined4 local_e0;
   undefined1 auStack_f8 [24];
+  undefined4 local_e0;
+  undefined1 auStack_dc [12];
   undefined1 auStack_104 [12];
   undefined4 local_108;
   undefined1 auStack_120 [24];
@@ -164,7 +164,7 @@ int func_02033828(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,int
   func_0x01ff9a0c(auStack_164,*param_1,param_1[1],param_1[2]);
   func_0x01ff9a0c(auStack_170,*param_2,param_2[1],param_2[2]);
   local_178 = 0;
-  if (0 < param_6) {
+  { int okm_condition = !!(0 < param_6); if (okm_condition) { {
     do {
       iVar3 = func_0203237c(uVar2,auStack_164,auStack_170,param_3,&local_158,8,((unsigned int)0x0203394c),
                            *(undefined4 *)(param_5 + local_178 * 4));
@@ -176,8 +176,10 @@ int func_02033828(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,int
           iVar5 = iVar5 + 1;
         } while (iVar4 < iVar3);
       }
-      local_178 = local_178 + 1;
+      {
+          local_178 = local_178 + 1;
+      }
     } while (local_178 < param_6);
-  }
+  } } }
   return iVar5;
 }

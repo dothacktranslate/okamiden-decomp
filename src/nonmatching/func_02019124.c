@@ -122,9 +122,9 @@ undefined4 func_02019124(int param_1,byte *param_2,undefined4 param_3)
   for (pbVar8 = pbVar5; pbVar8 < pbVar5 + iVar2; pbVar8 = (1 + pbVar8)) {
     *pbVar8 = 0;
   }
-  for (pbVar8 = pbVar6; pbVar8 < pbVar6 + iVar2; pbVar8 = pbVar8 + 1) {
+  { pbVar8 = pbVar6; { if (pbVar8 < pbVar6 + iVar2) { do { {
     *pbVar8 = 0;
-  }
+  } pbVar8 = pbVar8 + 1; } while (pbVar8 < pbVar6 + iVar2); } } }
   uVar11 = 0;
   iVar2 = func_02018d9c(param_2);
   pbVar8 = pbVar4;

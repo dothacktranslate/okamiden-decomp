@@ -105,7 +105,7 @@ int func_0200bfb4(undefined4 param_1,int param_2)
       iVar3 = func_02015d98(iVar2,param_1,param_2);
       bVar5 = iVar3 == 0;
       if (bVar5) {
-        iVar3 = (int)*(char *)(param_2 + iVar2);
+        iVar3 = (int)*(char *)((iVar2 + param_2));
       }
       { int okm_condition_x = !!(bVar5); if (okm_condition_x) okm_condition_x = !!(iVar3 == 0); if (okm_condition_x) { break; } }
     } } } } } } }

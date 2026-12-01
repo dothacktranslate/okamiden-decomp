@@ -89,13 +89,13 @@ longlong func_0201d518(uint param_1,uint param_2,uint param_3,uint param_4)
 {
   int iVar9;
   bool bVar10;
-  uint uVar8;
+  uint uVar2;
   uint uVar7;
   uint uVar6;
   uint uVar5;
   uint uVar4;
   uint uVar3;
-  uint uVar2;
+  uint uVar8;
   byte bVar1;
 
   if ((int)(param_2 ^ param_4) < 0) {
@@ -151,7 +151,9 @@ longlong func_0201d518(uint param_1,uint param_2,uint param_3,uint param_4)
         return CONCAT44(param_4,param_3);
       }
       uVar8 = 1;
-      uVar3 = param_2 & 0x7fffffff | uVar6;
+      {
+          uVar3 = param_2 & 0x7fffffff | uVar6;
+      }
       uVar4 = param_4 << 0xb | param_3 >> 0x15;
       iVar9 = (param_4 >> 0x14) * 0x200000;
       uVar6 = param_4 >> 0x14 & 0x7ff | uVar2 >> 0x14;

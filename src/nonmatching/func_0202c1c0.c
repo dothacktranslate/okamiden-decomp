@@ -98,15 +98,15 @@ extern int func_0x020ae848();
 undefined4 func_0202c1c0(int param_1)
 
 {
-  ushort uVar1;
-  short sVar2;
-  undefined4 *puVar3;
-  int iVar4;
-  int iVar5;
-  uint uVar6;
-  undefined4 uVar7;
   int iVar8;
+  undefined4 uVar7;
   uint uVar9;
+  int iVar5;
+  int iVar4;
+  undefined4 *puVar3;
+  short sVar2;
+  ushort uVar1;
+  uint uVar6;
   uint uVar10;
   int iVar11;
   int iVar12;
@@ -227,7 +227,7 @@ LAB_0202c2f6:
       uVar7 = func_02032bcc((uint)*(ushort *)(iVar5 + 0xcee) << 1,4,0x02071cf4U);
       *(undefined4 *)(iVar16 + 0xd30) = uVar7;
       uVar14 = 0;
-      if (uVar6) {
+      if (((uVar6) != 0)) {
         iVar16 = 0x00000c2eU + -0x40;
         do {
           iVar11 = iVar4 + uVar14 * 0x18;

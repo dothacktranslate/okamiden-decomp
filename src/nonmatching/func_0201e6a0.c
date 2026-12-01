@@ -92,18 +92,18 @@ uint func_0201e6a0(uint param_1)
   uint uVar3;
 
   uVar3 = param_1 & 0x80000000;
-  if ((int)uVar3 < 0) {
+  { int okm_condition_x = !!((int)uVar3 < 0); if (okm_condition_x) { {
     param_1 = -param_1;
-  }
-  if (param_1 == 0) {
+  } } }
+  { int okm_condition = !!(!(param_1 != 0)); if ((okm_condition != 0)) { {
     return 0;
-  }
+  } } }
   uVar2 = param_1 << LZCOUNT(param_1);
   uVar1 = (uVar2 & 0x7fffffff) >> 8;
   uVar3 = uVar3 | uVar1 | (0x9e - LZCOUNT(param_1)) * 0x800000;
-  if ((uVar2 & 0xff) == 0) {
+  { if (!((uVar2 & 0xff) == 0)) {} else { {
     return uVar3;
-  }
+  } } }
   if ((uVar2 & 0x80) == 0) {
     return uVar3;
   }

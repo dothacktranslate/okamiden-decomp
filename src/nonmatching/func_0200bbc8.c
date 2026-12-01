@@ -95,10 +95,10 @@ int func_0200bbc8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
 {
   int *piVar2;
-  uint uVar4;
+  undefined4 uStack_28;
   int *piVar6;
   undefined1 auStack_70 [8];
-  undefined4 uStack_28;
+  uint uVar4;
   int *piVar1;
   undefined4 uVar3;
   int iVar5;
@@ -118,9 +118,9 @@ int func_0200bbc8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
     do {
       piVar6 = (int *)*piVar2;
       { int okm_condition = !!((((piVar2[3] & 2U) != 0) && ((piVar2[3] & 0x40U) == 0)) &&
-         (func_0200b74c(piVar2,3), piVar6 == (int *)0x0)); if (okm_condition != 0) { {
+         (func_0200b74c(piVar2,3), piVar6 == (int *)0x0)); { int okm_condition_x = !!(okm_condition); if (okm_condition_x) { { {
         piVar6 = *(int **)(param_1 + 8);
-      } } }
+      } } } } }
       piVar2 = piVar6;
     } while (piVar2 != (int *)0x0);
   }
