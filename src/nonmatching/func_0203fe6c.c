@@ -199,7 +199,7 @@ void func_0203fe6c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
             local_64 = (int)*(short *)(*(int *)(param_1 + 100) + iVar3) << 0xc;
             local_60 = (int)*(short *)(*(int *)(param_1 + 100) + iVar3 + 2) << 0xc;
             local_5c = 0;
-            local_6c = (int)*(short *)(*(int *)(param_1 + 0x68) + iVar3 + 2) << 0xc;
+            local_6c = (int)*(short *)(*(int *)(param_1 + 0x68) + (2 + iVar3)) << 0xc;
             local_70 = (int)*(short *)(*(int *)(param_1 + 0x68) + iVar3) << 0xc;
             local_68 = 0;
             func_02002ac4(&local_70,&local_64,auStack_7c);

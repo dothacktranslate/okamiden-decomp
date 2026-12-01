@@ -22,10 +22,10 @@ void func_02044a24(undefined4 param_1,uint param_2,undefined4 param_3,undefined4
 
 {
   undefined4 *puVar1;
-  int iVar2;
   uint uVar3;
   undefined1 auStack_a8 [128];
   undefined4 uStack_28;
+  int iVar2;
 
   if (!((param_2 & 0x100) == 0)) {
     iVar2 = 0x10000;

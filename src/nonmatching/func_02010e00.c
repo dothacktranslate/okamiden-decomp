@@ -87,13 +87,13 @@ extern int LZCOUNT();
 int func_02010e00(int *param_1,int param_2,int param_3,int param_4,int param_5)
 
 {
-  int iVar1;
-  int iVar2;
-  int iVar3;
   int iVar5;
   int iVar6;
   int iVar4;
   int iVar7;
+  int iVar1;
+  int iVar2;
+  int iVar3;
 
   param_3 = param_3 + 1;
   iVar7 = param_5 * 0x38 + param_3 * 4;
@@ -109,7 +109,7 @@ int func_02010e00(int *param_1,int param_2,int param_3,int param_4,int param_5)
   param_1[6] = param_2 + iVar1;
   param_1[8] = param_2 + iVar5;
   param_1[1] = param_2 + param_5 * 0x38;
-  param_1[2] = param_2 + iVar4;
+  param_1[2] = (iVar4 + param_2);
   param_1[3] = param_2 + iVar2;
   param_1[7] = param_2 + iVar3;
   return (param_4 + iVar3) * 2;

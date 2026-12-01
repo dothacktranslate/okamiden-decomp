@@ -172,7 +172,7 @@ int func_02011974(int param_1,int param_2,int param_3,undefined4 param_4,ushort 
             if (iVar9 < iVar10) {
               *(int *)(param_2 + iVar8 * 4) = iVar10;
               *(int *)(iVar5 + 4) = iVar9;
-              puVar4 = (undefined4 *)((iVar8 + param_1) * 4);
+              puVar4 = (undefined4 *)(((param_1 + iVar8)) * 4);
               uVar6 = *(undefined4 *)(param_1 + iVar8 * 4);
               *puVar4 = puVar4[1];
               puVar4[1] = uVar6;

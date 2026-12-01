@@ -111,18 +111,17 @@ void func_02062d00(uint *param_1)
   undefined4 local_14;
   undefined4 local_10;
 
-  if ((*param_1 & 8) == 0) {
-    local_58 = ((unsigned int)0x00101810);
-  }
-  else {
+  { int okm_condition = !!(!((*param_1 & 8) == 0)); if (okm_condition) { {
     local_58 = ((unsigned int)0x02062e68);
-  }
+  } } else { {
+    local_58 = ((unsigned int)0x00101810);
+  } } }
   if ((*param_1 & 1) != 0) {
     param_1[7] = 0x1000;
     param_1[6] = 0x1000;
   }
   bVar2 = (*param_1 & 2) != 0;
-  if (bVar2) {
+  if (!!bVar2) {
     *(undefined2 *)(param_1 + 8) = 0;
   }
   local_14 = 0x1000;

@@ -94,7 +94,9 @@ void func_0205cec8(int *param_1)
   int iVar5;
   int iVar6;
 
-  uVar1 = param_1[2];
+  {
+      uVar1 = param_1[2];
+  }
   if (((uVar1 & 0x200) != 0) ||
      (((uVar4 = (uint)*(byte *)(*param_1 + 1), (uVar1 & 1) == 0 && ((uVar1 & 8) != 0)) &&
       (uVar4 == *(byte *)((int)param_1 + 0xad))))) goto LAB_0205cf64;
@@ -106,8 +108,7 @@ LAB_0205cf4c:
   else {
     iVar5 = iVar6 + 4;
     if (!((iVar5 == 0) || (*(byte *)(iVar6 + 5) <= uVar4))) {
-      piVar2 = (int *)(*(ushort *)(iVar5 + (uint)*(ushort *)(iVar6 + 10)) * uVar4 +
-                      iVar5 + (uint)*(ushort *)(iVar6 + 10) + 4);
+      piVar2 = (int *)(*(ushort *)(iVar5 + (uint)*(ushort *)(iVar6 + 10)) * (iVar5 + uVar4) + (uint)*(ushort *)(iVar6 + 10) + 4);
     } else {
       piVar2 = (int *)0x0;
     }

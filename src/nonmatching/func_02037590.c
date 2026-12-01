@@ -93,10 +93,10 @@ extern int func_0206705c();
 int func_02037590(int param_1,int param_2,int param_3,undefined4 param_4,int param_5,int *param_6)
 
 {
-  int iVar1;
   int iVar2;
-  uint iVar4;
   int iVar3;
+  uint iVar4;
+  int iVar1;
 
   iVar2 = *(int *)(param_1 + 0x614);
   iVar3 = 0;

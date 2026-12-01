@@ -171,10 +171,10 @@ undefined4 func_02019124(int param_1,byte *param_2,undefined4 param_3)
       pbVar8 = pbVar8 + 1;
     } while (pbVar15 = pbVar15 + -1, pbVar5 <= pbVar15); } } } }
   } else {
-    for (; pbVar12 < pbVar15; pbVar12 = pbVar12 + 1) {
+    { { if (pbVar12 < pbVar15) { do { {
       *pbVar8 = *pbVar12;
       pbVar8 = pbVar8 + 1;
-    }
+    } pbVar12 = pbVar12 + 1; } while (pbVar12 < pbVar15); } } }
   }
   { { if (pbVar13 < pbVar17) { do { {
     *pbVar8 = *pbVar13;

@@ -202,7 +202,7 @@ switchD_020207ac_default:
       uVar4 = *(undefined4 *)(*(int *)(param_1 + 0x18) + local_38);
     }
     else {
-      uVar4 = *(undefined4 *)(local_38 + param_1 * 4 + 0x1c);
+      uVar4 = *(undefined4 *)((param_1 + local_38) * 4 + 0x1c);
     }
     (*(code *)*puVar5)(uVar4,0xffffffff);
     break;
