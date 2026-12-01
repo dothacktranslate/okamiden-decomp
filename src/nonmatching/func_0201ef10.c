@@ -88,9 +88,9 @@ undefined8 func_0201ef10(uint param_1,uint param_2)
 
 {
   uint uVar2;
-  uint uVar6;
-  uint uVar4;
   int iVar8;
+  uint uVar4;
+  uint uVar6;
   int iVar10;
   byte bVar12;
   uint uVar3;

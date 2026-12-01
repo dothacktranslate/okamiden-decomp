@@ -93,10 +93,12 @@ void func_0200a6fc(void)
 {
   undefined4 uVar1;
 
-  uVar1 = ((unsigned int)0x0200a730);
-  if ((*(unsigned int *)0x0200a72c) != 0) {
-    return;
+  {
+      uVar1 = ((unsigned int)0x0200a730);
   }
+  { int okm_condition = !!((*(unsigned int *)0x0200a72c) != 0); { int okm_condition_x = !!(!(okm_condition == 0)); if (okm_condition_x != 0) { { {
+    return;
+  } } } } }
   (*(unsigned int *)0x0200a72c) = 1;
   func_02007534(uVar1);
   func_0200a75c();

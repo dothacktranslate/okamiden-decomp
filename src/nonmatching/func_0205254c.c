@@ -110,12 +110,11 @@ void func_0205254c(undefined4 param_1,int param_2,int param_3,undefined4 param_4
       func_0204b9e0(param_1,((unsigned int)0x0205261c));
     }
     iVar1 = 1 << (uVar5 & 0xff);
-    if (((unsigned int)0x0ccccccc) < iVar1 + 1U) {
-      uVar2 = func_0204e544(param_1);
-    }
-    else {
+    { int okm_condition = !!(!(((unsigned int)0x0ccccccc) < iVar1 + 1U)); if (okm_condition) { {
       uVar2 = func_0204e55c(param_1,0,0,iVar1 * 0x14,param_4);
-    }
+    } } else { {
+      uVar2 = func_0204e544(param_1);
+    } } }
     *(undefined4 *)(param_2 + 0x10) = uVar2;
     iVar4 = 0;
     if (0 < iVar1) {

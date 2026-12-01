@@ -91,10 +91,10 @@ void func_02065090(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
 {
   int iVar6;
   int iVar5;
-  int iVar4;
-  int iVar3;
   int iVar2;
+  int iVar3;
   int iVar1;
+  int iVar4;
 
   iVar2 = func_0201ebe0(*(undefined4 *)(param_1 + 0x30),*(undefined4 *)(param_1 + 0x34));
   iVar1 = ((unsigned int)0x0206513c);

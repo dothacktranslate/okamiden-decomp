@@ -111,14 +111,14 @@ void func_0202bd84(int param_1)
   int *piVar5;
   int iVar6;
   uint uVar7;
-  int iVar8;
+  int extraout_r1;
   uint local_34;
-  int iVar9;
+  short *psVar12;
   ushort *puVar10;
   undefined4 uVar11;
-  short *psVar12;
+  int iVar9;
   int iVar13;
-  int extraout_r1;
+  int iVar8;
   int local_38;
   int iVar14;
   int local_30;
@@ -220,7 +220,7 @@ LAB_0202be42:
         puVar10 = (ushort *)(*(int *)(param_1 + ((unsigned int)0x0202c090)) + iVar9 * 0x18);
       }
       local_30 = 0;
-      if (iVar9) {
+      if (!!(iVar9)) {
         if (puVar10[1] != 0) {
           local_34 = (int)(*piVar4 + ((uint)(*piVar4 >> 0xb) >> 0x14)) >> 0xc;
           local_30 = local_34 - puVar10[1];
@@ -234,7 +234,7 @@ LAB_0202be42:
                   func_02037590(iVar13,*(undefined4 *)(puVar10 + 4),iVar14,0x7f,0,0);
                 }
               }
-              else if (0 < local_30) {
+              else if (!!(0 < local_30)) {
                 if (puVar10[1] != 0) {
                   func_020376dc(iVar13,iVar9,*(undefined4 *)(puVar10 + 10),0);
                 }
@@ -248,7 +248,7 @@ LAB_0202be42:
                    (iVar9 = func_02037500(iVar13,*(undefined4 *)(puVar10 + 4),
                                          *(undefined4 *)(puVar10 + 6),iVar14,0x7f,0,0), iVar9 != 0))
                 {
-                  func_020644fc(iVar9 + 0x2c,*psVar12 + 1);
+                  func_020644fc(iVar9 + 0x2c,*(1 + psVar12));
                 }
               }
               else if (0 < local_30) {

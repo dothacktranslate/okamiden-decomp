@@ -122,9 +122,9 @@ uint func_02052d44(undefined4 param_1,uint param_2,undefined4 param_3,undefined4
   }
   iVar3 = 1;
   iVar4 = func_02052a90(param_1,1);
-  for (iVar4 = *(int *)(iVar4 + 4); iVar4 != 0; iVar4 = *(int *)(iVar4 + 4)) {
-    iVar3 = iVar3 + 1;
+  { iVar4 = *(int *)(iVar4 + 4); { if (iVar4 != 0) { do { {
+    iVar3 = (1 + iVar3);
     iVar4 = func_02052a90(param_1,iVar3);
-  }
+  } iVar4 = *(int *)(iVar4 + 4); } while (iVar4 != 0); } } }
   return iVar3 - 1;
 }

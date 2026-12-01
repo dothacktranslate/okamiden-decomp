@@ -111,10 +111,10 @@ void func_02058dc0(int *param_1,undefined4 param_2,undefined4 param_3,undefined4
   undefined1 uStack_34;
   int iStack_38;
   uint uVar14;
-  int local_50;
+  int iVar15;
   uint *puVar16;
   uint *local_44;
-  int iVar15;
+  int local_50;
   int iVar13;
 
   uStack_28 = param_4;

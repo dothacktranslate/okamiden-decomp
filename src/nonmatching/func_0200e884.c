@@ -131,10 +131,10 @@ void func_0200e884(undefined4 param_1)
     func_0200e87c(iVar2);
   }
   iVar2 = ((unsigned int)0x0200e9b4);
-  if ((*(uint *)(((unsigned int)0x0200e9b4) + 0x14) & 2) == 0) {
+  { int okm_condition = !!(!((*(uint *)(((unsigned int)0x0200e9b4) + 0x14) & 2) == 0)); if (okm_condition) { {} } else { {
     func_0200e564(((unsigned int)0x0200e9b4),((unsigned int)0x0200e9c8),0xffffffff);
     func_0200e478(iVar2,0,0,0,0,0,((unsigned int)0x0200e9cc),((unsigned int)0x0200e9d0));
-  }
+  } } }
   func_0200c040(((unsigned int)0x0200e9d4));
   return;
 }

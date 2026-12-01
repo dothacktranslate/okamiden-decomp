@@ -124,7 +124,7 @@ void func_02059894(undefined2 *param_1,int param_2,int param_3,short param_4,sho
   }
   iVar5 = ((unsigned int)0x02059a94);
   iVar10 = 0;
-  if (0 < param_3) {
+  { if (!(0 < param_3)) {} else { {
     do {
       if (param_8 == 0x300) {
         uVar8 = *(short *)(param_2 + iVar10 * 8);
@@ -147,7 +147,7 @@ void func_02059894(undefined2 *param_1,int param_2,int param_3,short param_4,sho
       }
       iVar10 = iVar10 + 1;
     } while (param_3 > iVar10);
-  }
+  } } }
   iVar5 = 0;
   if (0 < param_3) {
     do {
@@ -162,12 +162,12 @@ void func_02059894(undefined2 *param_1,int param_2,int param_3,short param_4,sho
   bVar12 = param_8 == 0x20000000;
   bVar13 = param_8 == 0x10000000;
   bVar14 = param_8 == 0x30000000;
-  if (bVar14) {
+  { int okm_condition_x = !!(bVar14); if (okm_condition_x) { {
     param_8 = 1;
-  }
-  if (!bVar14) {
+  } } }
+  { int okm_condition = !!(!bVar14); if (okm_condition) { {
     param_8 = 0;
-  }
+  } } }
   *param_1 = (short)param_3;
   param_1[1] = local_28 |
                (ushort)bVar12 << 9 | (ushort)bVar13 << 8 | (ushort)((param_8 & 0x3f) << 10);

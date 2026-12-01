@@ -104,11 +104,11 @@ func_02011034(short *param_1,int *param_2,undefined4 param_3,undefined4 param_4,
   int iVar7;
   short *psVar6;
   short sVar10;
-  int iVar4;
+  short *psVar13;
   short *psVar3;
   short sVar2;
   unsigned short sVar1;
-  short *psVar13;
+  int iVar4;
   int iVar14;
   int iVar15;
   uint uVar16;
@@ -184,13 +184,13 @@ func_02011034(short *param_1,int *param_2,undefined4 param_3,undefined4 param_4,
         (iVar7 = func_0201e9d4(iVar7 * local_38,local_3c), iVar7 == 0)))) {
       iVar7 = 1;
     }
-    { if (!(iVar11 == 1)) { { if (!(iVar11 == 2)) { if (iVar11 == 3) {
-      iVar9 = func_02012998(iVar12,&local_28,param_3,param_4,param_2,iVar7,
-                           *(undefined4 *)(param_1 + 2));
-    } } else { {
+    { if (!(iVar11 == 1)) { { { if (!(!(iVar11 == 2))) { { {
       iVar9 = func_020126b4(iVar12,&local_28,param_3,param_4,param_2,iVar7,
                            *(undefined4 *)(param_1 + 2));
-    } } } } else { {
+    } } } else { { if (iVar11 == 3) {
+      iVar9 = func_02012998(iVar12,&local_28,param_3,param_4,param_2,iVar7,
+                           *(undefined4 *)(param_1 + 2));
+    } } } } } } else { {
       iVar9 = func_02012518(iVar12,&local_28,param_3,param_4,param_2,iVar7,
                            *(undefined4 *)(param_1 + 2));
     } } }

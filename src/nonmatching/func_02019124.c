@@ -99,9 +99,9 @@ undefined4 func_02019124(int param_1,byte *param_2,undefined4 param_3)
   int iVar10;
   uint uVar9;
   byte *pbVar14;
-  byte *pbVar16;
-  ushort uVar1;
   uint uVar11;
+  ushort uVar1;
+  byte *pbVar16;
   byte *pbVar5;
   undefined4 uVar7;
   byte *pbVar12;
@@ -111,7 +111,9 @@ undefined4 func_02019124(int param_1,byte *param_2,undefined4 param_3)
   byte *pbVar17;
 
   iVar2 = func_02018d9c(param_2);
-  iVar3 = func_02018d9c(param_2);
+  {
+      iVar3 = func_02018d9c(param_2);
+  }
   pbVar4 = (byte *)func_02016050((iVar3 + 1) * 3);
   iVar10 = **(int **)(((unsigned int)0x02019324) + 4);
   iVar3 = (*(int **)(((unsigned int)0x02019324) + 4))[1];
@@ -143,10 +145,10 @@ undefined4 func_02019124(int param_1,byte *param_2,undefined4 param_3)
         if (uVar1 != 0) {
           pbVar8 = pbVar13 + 1;
           *pbVar13 = (byte)uVar1;
-          if ((uVar1 & 0xf00) != 0) {
+          { int okm_condition = !!((uVar1 & 0xf00) != 0); if (okm_condition) { {
             pbVar15 = pbVar14 + 1;
             *pbVar14 = (byte)(uVar1 >> 8) & 0xf;
-          }
+          } } }
           if ((uVar1 & 0xf000) != 0) {
             pbVar17 = pbVar16 + 1;
             *pbVar16 = (byte)((int)(uVar1 & 0xf000) >> 0xc);
@@ -164,20 +166,20 @@ undefined4 func_02019124(int param_1,byte *param_2,undefined4 param_3)
   pbVar12 = pbVar5;
   pbVar13 = pbVar6;
   if (!(*(short *)(*(int *)(((unsigned int)0x02019324) + 4) + 8) == 0)) {
-    { if (pbVar15 = pbVar15 + -1, pbVar5 <= pbVar15) { do {
+    { { if (!(pbVar15 = pbVar15 + -1, pbVar5 <= pbVar15)) {} else { { do {
       *pbVar8 = *pbVar15;
       pbVar8 = pbVar8 + 1;
-    } while (pbVar15 = pbVar15 + -1, pbVar5 <= pbVar15); } }
+    } while (pbVar15 = pbVar15 + -1, pbVar5 <= pbVar15); } } } }
   } else {
     for (; pbVar12 < pbVar15; pbVar12 = pbVar12 + 1) {
       *pbVar8 = *pbVar12;
       pbVar8 = pbVar8 + 1;
     }
   }
-  for (; pbVar13 < pbVar17; pbVar13 = pbVar13 + 1) {
+  { { if (pbVar13 < pbVar17) { do { {
     *pbVar8 = *pbVar13;
     pbVar8 = pbVar8 + 1;
-  }
+  } pbVar13 = pbVar13 + 1; } while (pbVar13 < pbVar17); } } }
   *pbVar8 = 0;
   func_02016068(pbVar5);
   func_02016068(pbVar6);

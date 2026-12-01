@@ -94,17 +94,17 @@ undefined4 func_02000f6c(uint *param_1,uint *param_2,undefined4 param_3,undefine
 
 {
   uint uVar18;
-  uint uVar10;
+  longlong lVar3;
   longlong lVar2;
   uint uVar19;
   uint uVar11;
-  longlong lVar3;
+  uint uVar10;
   uint uStack_64;
   uint uVar12;
   longlong lVar4;
-  int iStack_60;
   uint uVar13;
   uint uVar17;
+  int iStack_60;
   int iVar1;
   uint uVar9;
   longlong lVar5;
@@ -113,9 +113,9 @@ undefined4 func_02000f6c(uint *param_1,uint *param_2,undefined4 param_3,undefine
   int iStack_58;
   uint auStack_4c [9];
   uint uVar8;
-  uint uVar15;
-  uint uVar16;
   uint uVar6;
+  uint uVar16;
+  uint uVar15;
   uint *puVar14;
   uint uStack_5c;
 
@@ -161,7 +161,7 @@ undefined4 func_02000f6c(uint *param_1,uint *param_2,undefined4 param_3,undefine
                    ((int)((ulonglong)((longlong)(int)param_1[1] * (longlong)(int)uVar13) >> 0x20) +
                    (uint)(uVar12 < uVar11)),uVar12 - uVar11) + 0x800;
   uVar9 = (uint)lVar2 >> 0xc | (int)((ulonglong)lVar2 >> 0x20) * 0x100000;
-  if (!(uVar9 != 0)) {} else {
+  { int okm_condition = !!(!(uVar9 != 0)); if (okm_condition) { {} } else { {
     uStack_28 = param_4;
     func_02002998(uVar9);
     uVar12 = param_1[2];
@@ -238,10 +238,10 @@ undefined4 func_02000f6c(uint *param_1,uint *param_2,undefined4 param_3,undefine
                  ((int)((ulonglong)((longlong)(int)param_1[3] * (longlong)(int)param_1[1]) >> 0x20)
                  + (uint)(uVar10 < uVar9))) * 0x100000);
     puVar14[8] = (uint)lVar2 >> 0xc | (int)((ulonglong)lVar2 >> 0x20) << 0x14;
-    if (puVar14 == auStack_4c) {
+    if (!(puVar14 == auStack_4c)) {} else {
       func_02009984(auStack_4c,param_2);
     }
     return 0;
-  }
+  } } }
   return 0xffffffff;
 }

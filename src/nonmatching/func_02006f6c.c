@@ -93,11 +93,11 @@ void func_02006f6c(void)
   code *pcVar1;
 
   pcVar1 = *(code **)(**(int **)(((unsigned int)0x02006fa0) + 8) + 0xb4);
-  if (pcVar1 != (code *)0x0) {
+  { int okm_condition = !!(!(pcVar1 != (code *)0x0)); { { int okm_condition_x = !!(!(okm_condition)); { int okm_condition_x_x = !!(!(okm_condition_x == 0)); if (((okm_condition_x_x) != 0)) { { { { {
     *(undefined4 *)(**(int **)(((unsigned int)0x02006fa0) + 8) + 0xb4) = 0;
     (*pcVar1)();
     func_02008b6c();
-  }
+  } } } } } else { { { { {} } } } } } } } }
   func_02006fa4();
   return;
 }

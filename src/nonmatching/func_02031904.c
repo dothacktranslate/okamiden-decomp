@@ -105,11 +105,11 @@ func_02031904(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param
   int iVar2;
   int extraout_r1;
   int iVar3;
-  undefined1 auStack_34 [12];
+  undefined1 auStack_4c [12];
   bool bVar5;
   undefined1 auStack_28 [20];
   longlong lVar7;
-  undefined1 auStack_4c [12];
+  undefined1 auStack_34 [12];
   undefined1 auStack_40 [12];
   uint uVar4;
   undefined8 uVar6;

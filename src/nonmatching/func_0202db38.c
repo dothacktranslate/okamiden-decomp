@@ -387,7 +387,7 @@ LAB_0202ded8:
         if (iVar7 == *psVar12) {
           func_0202e220(param_1,psVar12,0,param_3);
         }
-        iVar13 = *(int *)(iVar10 + iVar3 * 4);
+        iVar13 = *(int *)((iVar3 + iVar10) * 4);
         if (iVar7 == *(short *)(iVar13 + 2)) {
           func_0202f144(param_1,iVar13,0,param_3);
         }

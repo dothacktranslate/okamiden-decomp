@@ -99,11 +99,11 @@ func_02030b74(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined
 {
   undefined1 auStack_74 [12];
   undefined1 auStack_20 [12];
-  undefined1 auStack_5c [12];
+  undefined1 auStack_2c [12];
   undefined1 auStack_38 [12];
   undefined1 auStack_44 [12];
   undefined1 auStack_50 [12];
-  undefined1 auStack_2c [12];
+  undefined1 auStack_5c [12];
   undefined1 auStack_68 [12];
   int extraout_r1_00;
   int extraout_r1_01;

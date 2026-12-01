@@ -99,12 +99,14 @@ void func_0205642c(undefined4 *param_1,undefined4 param_2,undefined4 param_3,und
   param_1[6] = param_3;
   param_1[7] = param_4;
   param_1[8] = param_5 & 0xff;
-  func_020561c4(param_1 + 3,4);
-  piVar1 = ((unsigned int)0x020564a0);
-  if ((*(unsigned int *)0x020564a0) == 0) {
+  func_020561c4(((param_1 + 3)),4);
+  {
+      piVar1 = ((unsigned int)0x020564a0);
+  }
+  { int okm_condition = !!((*(unsigned int *)0x020564a0) == 0); { { int okm_condition_x = !!(!(okm_condition)); if (!!(okm_condition_x)) { {} } else { { { {
     func_020561c4(((unsigned int)0x020564a4),4);
     *piVar1 = 1;
-  }
+  } } } } } } }
   uVar2 = func_02056404(param_1);
   func_02056208(uVar2,param_1);
   return;

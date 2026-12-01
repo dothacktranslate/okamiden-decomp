@@ -94,7 +94,7 @@ void func_0204b8b0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
 {
   undefined4 uVar1;
   uint uVar2;
-  int iVar3;
+  register int iVar3;
   bool bVar4;
   undefined1 auStack_54 [60];
   undefined4 uStack_18;
@@ -102,9 +102,9 @@ void func_0204b8b0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   iVar3 = *(int *)(param_1 + 0x14);
   uVar2 = (*(int **)(iVar3 + 4))[1];
   bVar4 = uVar2 == 6;
-  if (bVar4) {
+  { { int okm_condition = !!(!(bVar4)); if (((okm_condition) != 0)) { {} } else { { {
     uVar2 = (uint)*(byte *)(**(int **)(iVar3 + 4) + 6);
-  }
+  } } } } }
   if (bVar4 && uVar2 == 0) {
     uStack_18 = param_4;
     uVar1 = func_0204a704(param_1,iVar3);

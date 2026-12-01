@@ -99,8 +99,8 @@ int func_0200bfb4(undefined4 param_1,int param_2)
   int iVar2;
 
   uVar1 = func_02008b6c();
-  for (iVar4 = (*(unsigned int *)0x0200c03c); iVar4 != 0; iVar4 = *(int *)(iVar4 + 4)) {
-    { int okm_condition = !!((*(uint *)(iVar4 + 0x14) & 2) != 0); { int okm_condition_x_x = !!(okm_condition); { int okm_condition_x_x_x = !!(okm_condition_x_x); if (okm_condition_x_x_x) { { { {
+  { iVar4 = (*(unsigned int *)0x0200c03c); { if (iVar4 != 0) { do { {
+    { int okm_condition = !!((*(uint *)(iVar4 + 0x14) & 2) != 0); { int okm_condition_x_x = !!(okm_condition); { int okm_condition_x_x_x = !!(okm_condition_x_x); if (!!okm_condition_x_x_x) { { { {
       iVar2 = func_0200c580(iVar4);
       iVar3 = func_02015d98(iVar2,param_1,param_2);
       bVar5 = iVar3 == 0;
@@ -109,7 +109,7 @@ int func_0200bfb4(undefined4 param_1,int param_2)
       }
       { int okm_condition_x = !!(bVar5); if (okm_condition_x) okm_condition_x = !!(iVar3 == 0); if (okm_condition_x) { break; } }
     } } } } } } }
-  }
+  } iVar4 = *(int *)(iVar4 + 4); } while (iVar4 != 0); } } }
   func_02008b80(uVar1);
   return iVar4;
 }

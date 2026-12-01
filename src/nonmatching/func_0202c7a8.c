@@ -205,9 +205,9 @@ undefined4 func_0202c7a8(int param_1)
         func_0203af30(*(uint *)(iVar4 + 8) & 0xffff,1);
         iVar3 = *piVar7;
         iVar4 = iVar3 + iVar10 * 0x18;
-        if (iVar3 == 0) {
+        { int okm_condition_x_x = !!(iVar3 == 0); if (okm_condition_x_x) { {
           iVar4 = 0;
-        }
+        } } }
         func_0203c264((*(unsigned int *)0x0202ca3c),*(uint *)(iVar4 + 8) & 0xffff);
       }
       iVar10 = iVar10 + 1;

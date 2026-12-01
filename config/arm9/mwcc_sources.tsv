@@ -611,3 +611,5 @@ src/main/func_0203b20c.c	-O1 -interworking
 src/main/func_02046090.c	-O1 -interworking
 src/main/func_0204815c.c	-O1 -interworking
 src/main/func_02056d5c.c	-O1 -interworking
+src/main/func_02023560.c	-O2
+src/main/func_02044010.c	-O2 -interworking

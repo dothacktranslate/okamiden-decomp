@@ -90,9 +90,9 @@ void func_0205df6c(undefined4 *param_1)
   int *piVar1;
 
   piVar1 = ((unsigned int)0x01fffb80);
-  if ((*(unsigned int *)0x01fffb80) == 0) {
+  { int okm_condition = !!((*(unsigned int *)0x01fffb80) == 0); { int okm_condition_x = !!(!(okm_condition)); if ((okm_condition_x != 0)) { {} } else { { {
     *param_1 = 0;
     *piVar1 = (int)param_1;
-  }
+  } } } } }
   return;
 }

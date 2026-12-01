@@ -106,13 +106,13 @@ void func_020600c4(int *param_1,int param_2,uint *param_3,int param_4)
   int iVar2;
   int iVar4;
   int local_24;
-  int local_68;
+  int local_38;
   int local_60;
   int local_58;
   int local_50;
-  int local_48;
+  int local_68;
   int local_40;
-  int local_38;
+  int local_48;
   int local_30;
   int local_28;
   int iStack_20;
@@ -136,7 +136,9 @@ void func_020600c4(int *param_1,int param_2,uint *param_3,int param_4)
               uVar3 = uVar3 >> 2;
               uVar7 = uVar3 + 1;
             } else {
-              uVar7 = uVar3 >> 2;
+              {
+                  uVar7 = uVar3 >> 2;
+              }
               uVar3 = uVar7 + 1;
             }
             iVar4 = func_02060800(param_1,param_4 + iVar5,param_4 + iVar2,
@@ -180,7 +182,7 @@ LAB_020602e4:
                              *(undefined2 *)((uVar3 + iVar6) * 2));
         iVar2 = func_02060800(&local_68,param_4 + iVar5,param_4 + iVar2,
                              *(undefined2 *)(iVar6 + uVar3 * 2 + 2));
-        *param_1 = *param_1 + local_68;
+        *param_1 = *(local_68 + param_1);
         param_1[1] = param_1[1] + local_64;
         param_1[2] = param_1[2] + local_60;
         param_1[3] = param_1[3] + local_5c;

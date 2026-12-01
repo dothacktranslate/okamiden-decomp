@@ -112,9 +112,9 @@ void func_0200f290(ushort *param_1,ushort *param_2)
   uVar2 = param_2[2];
   puVar1 = param_2 + 3;
   bVar10 = uVar2 == 0;
-  if (!!bVar10) {
+  { int okm_condition_x_x = !!(!(!!bVar10)); if (okm_condition_x_x) { {} } else { {
     param_2 = (ushort *)0x0;
-  }
+  } } }
   param_1[3] = *puVar1;
   { int okm_condition_x = !!(bVar10); if (okm_condition_x) { {
     *param_1 = (ushort)param_2;

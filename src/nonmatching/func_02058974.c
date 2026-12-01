@@ -89,17 +89,19 @@ extern int func_02058888();
 undefined4 func_02058974(int *param_1,uint param_2)
 
 {
+  bool bVar4;
+  bool bVar3;
   ushort *puVar1;
   undefined4 uVar2;
-  bool bVar3;
-  bool bVar4;
 
   puVar1 = *(ushort **)(*param_1 + 0x10);
-  while( true ) {
+  { { int okm_condition = !!( !!true ); if (okm_condition) { { do {
     if (puVar1 == (ushort *)0x0) {
       return ((unsigned int)0x0000ffff);
     }
-    bVar4 = param_2 <= *puVar1;
+    {
+        bVar4 = param_2 <= *puVar1;
+    }
     bVar3 = *puVar1 == param_2;
     if (!bVar4 || bVar3) {
       bVar4 = puVar1[1] <= param_2;
@@ -107,7 +109,7 @@ undefined4 func_02058974(int *param_1,uint param_2)
     }
     if (!bVar4 || bVar3) break;
     puVar1 = *(ushort **)(puVar1 + 4);
-  }
+  } while ( !!true ); } } } }
   uVar2 = func_02058888();
   return uVar2;
 }

@@ -101,11 +101,11 @@ void func_020604c8(int *param_1,uint param_2,uint *param_3,int param_4)
   int iVar6;
   int local_70;
   int local_60;
-  int local_50;
+  int local_38;
   int local_40;
   int local_30;
   int iStack_28;
-  int local_38;
+  int local_50;
   int local_48;
   int local_58;
   int local_68;

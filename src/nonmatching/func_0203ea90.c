@@ -166,11 +166,11 @@ extern int func_0205e0c0();
 void func_0203ea90(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  undefined4 uStack_18;
+  uint local_28;
   uint local_1c;
   undefined4 local_20;
   undefined4 local_24;
-  uint local_28;
+  undefined4 uStack_18;
   undefined4 local_80;
   undefined4 local_7c;
   int local_78 [20];
@@ -208,7 +208,7 @@ void func_0203ea90(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   local_78[3] = *(int *)(param_1 + 0x44) + -0x1000;
   local_78[4] = *(int *)(param_1 + 0x40) + -0x1000;
   iVar3 = (int)*(short *)(param_1 + 0x10);
-  { { int okm_condition = !!(!(0 < iVar3)); if (okm_condition != 0) { {} } else { { {
+  { { int okm_condition = !!(!(0 < iVar3)); { int okm_condition_x = !!(okm_condition != 0); if (okm_condition_x) { { {} } } else { { { {
     iVar2 = 0;
     local_78[5] = local_78[3];
     local_78[6] = local_78[4];
@@ -250,6 +250,6 @@ void func_0203ea90(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
     func_0205e0c0(0x41,0,0);
     local_98 = 1;
     func_0205e0c0(0x12,&local_98,1);
-  } } } } }
+  } } } } } } }
   return;
 }

@@ -192,7 +192,7 @@ void func_02027220(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
                     /* WARNING: Could not recover jumptable at 0x02027262. Too many branches */
                     /* WARNING: Treating indirect jump as call */
 
-  if (uVar2 == 0) {
+  { int okm_condition_x_x = !!(uVar2 == 0); if (okm_condition_x_x) { {
     unsigned int object_id = (unsigned short)func_020465d8(param_1, 3);
     int enabled = (func_020465d8(param_1, 4) != 0);
     int engine = *(int *)(*(int *)(*(int *)0x02078d0cU) + 0x5c);
@@ -200,8 +200,7 @@ void func_02027220(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
     if (object_id != 0) {
       unsigned int *object = (unsigned int *)func_020be4fc(manager, object_id);
       if (object != 0) {
-        if (enabled) object[0x344 / 4] |= 0x06000001U;
-        else object[0x344 / 4] &= 0xfffef9ffU;
+        { int okm_condition_x = !!(enabled); if (okm_condition_x != 0) { object[0x344 / 4] |= 0x06000001U; } else { object[0x344 / 4] &= 0xfffef9ffU; } }
         func_020974f0(object, enabled ? 0 : 1);
       }
     } else {
@@ -209,7 +208,7 @@ void func_02027220(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
     }
     func_02027ebe(param_1, -1);
     return;
-  }
+  } } }
 
   if (uVar2 == 1) {
     unsigned int object_id = (unsigned short)func_020465d8(param_1, 3);
@@ -223,7 +222,9 @@ void func_02027220(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
         int count0, count1;
         unsigned short value = (unsigned short)func_020465d8(param_1, 4);
         *(unsigned short *)(object + 0x34a) = value;
-        count0 = func_020a0de8(engine + 0x88, 4);
+        {
+            count0 = func_020a0de8(engine + 0x88, 4);
+        }
         count1 = func_020a0df4(engine + 0x88, 1);
         if (count0 > 0 || count1 > 0) {
           int global0 = *(int *)(*(int *)0x02078d44U);

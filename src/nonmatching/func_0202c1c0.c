@@ -144,7 +144,7 @@ undefined4 func_0202c1c0(int param_1)
   iVar8 = (uint)*(ushort *)(*(int *)(param_1 + 0x00000e54U) + 2) * 0x1000;
   *(int *)(param_1 + iVar16 + -0x10) = iVar8;
   *(int *)(param_1 + iVar16 + -0xc) = iVar8 + 1;
-  if (*(int *)(param_1 + iVar16 + -8) == 0) {
+  if (*(int *)((iVar16 + param_1) + -8) == 0) {
     *(int *)(param_1 + iVar16 + -8) = iVar8 + 0x1000;
   }
   func_02034d04((*(unsigned int *)0x0202c430),*(undefined4 *)(param_1 + 0x00000be4U));
@@ -172,7 +172,7 @@ LAB_0202c2a6:
   if (1 < uVar6) {
     do {
       iVar8 = uVar14 * 0x18;
-      sVar2 = *(short *)(*(int *)(param_1 + 0x00000e54U) + iVar8 + 6);
+      sVar2 = *(short *)(*(int *)(param_1 + 0x00000e54U) + (6 + iVar8));
       if (sVar2 == 1) {
         if (*(uint *)(iVar4 + iVar8 + 0xc) < 0x00002710U) goto LAB_0202c2f6;
       }
@@ -227,7 +227,7 @@ LAB_0202c2f6:
       uVar7 = func_02032bcc((uint)*(ushort *)(iVar5 + 0xcee) << 1,4,0x02071cf4U);
       *(undefined4 *)(iVar16 + 0xd30) = uVar7;
       uVar14 = 0;
-      if (uVar6 != 0) {
+      if (uVar6) {
         iVar16 = 0x00000c2eU + -0x40;
         do {
           iVar11 = iVar4 + uVar14 * 0x18;

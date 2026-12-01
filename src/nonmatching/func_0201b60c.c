@@ -103,9 +103,9 @@ void func_0201b60c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   undefined1 auStack_46 [38];
   undefined1 auStack_6c [38];
   int local_70;
-  uint uVar4;
-  bool bVar7;
   uint uVar6;
+  bool bVar7;
+  uint uVar4;
   uint uVar5;
   undefined8 uVar8;
   int iVar3;
@@ -130,10 +130,10 @@ void func_0201b60c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
     return;
   } } }
   iVar3 = func_02016974(param_2,param_3);
-  if (2 < iVar3) {
-    if (bVar1) {
+  { if (!(2 < iVar3)) {} else { {
+    { int okm_condition_x = !!(bVar1); if (((okm_condition_x) != 0)) { {
       uVar8 = func_0201d848(0,0,param_2,param_3);
-    }
+    } } }
     uVar8 = func_0201d1ec((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),&local_70);
     uVar5 = (uint)((ulonglong)uVar8 >> 0x20);
     uVar4 = (uint)uVar8;
@@ -148,7 +148,7 @@ void func_0201b60c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
     func_0201ac10(param_1,auStack_46,auStack_6c);
     *(bool *)param_1 = bVar1;
     return;
-  }
+  } } }
   *(bool *)param_1 = bVar1;
   *(undefined2 *)(param_1 + 2) = 0;
   *(undefined1 *)(param_1 + 4) = 1;

@@ -92,18 +92,18 @@ extern int func_0205f40c();
 undefined4 func_0203bac0(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint *param_4)
 
 {
-  undefined2 *puVar1;
   uint *puVar2;
   uint uVar3;
+  undefined2 *puVar1;
 
   puVar1 = (uint *)func_0205f40c();
   uVar3 = *puVar1;
-  if ((uVar3 & 6) != 0) {
+  { { int okm_condition = !!(!((uVar3 & 6) != 0)); if (okm_condition != 0) { {} } else { { {
     *param_4 = 0;
     param_4[1] = 0;
     param_4[2] = 0;
     return 0;
-  }
+  } } } } }
   if ((uVar3 & 8) == 0) {
     func_0203b7a4(param_4,param_3,puVar1 + 1,param_1);
     puVar2 = puVar1 + 3;

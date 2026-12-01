@@ -161,20 +161,20 @@ extern int LZCOUNT();
 void func_020009fc(void)
 
 {
-  int iVar9;
-  undefined4 *puVar7;
+  undefined4 *puVar8;
+  int *piVar2;
   uint uVar6;
   undefined4 *puVar5;
   undefined4 *puVar4;
   undefined4 *puVar3;
-  undefined4 *puVar8;
-  int *piVar2;
   undefined4 *puVar1;
+  int iVar9;
+  undefined4 *puVar7;
 
   puVar1 = (undefined4 *)(*(unsigned int *)0x02000a70);
   puVar3 = (undefined4 *)((unsigned int *)0x02000a70)[1];
   puVar4 = (undefined4 *)((unsigned int *)0x02000a70)[2];
-  for (;;) { if (!(puVar1 != puVar3)) break; {
+  for (;;) { { if (!(!(puVar1 != puVar3))) {} else { break; } } {
     puVar7 = (undefined4 *)*puVar1;
     piVar2 = puVar1 + 2;
     iVar9 = puVar1[1];
@@ -184,9 +184,9 @@ void func_020009fc(void)
     }
     puVar1 = puVar1 + 3;
     puVar8 = (undefined4 *)((int)puVar5 + *piVar2);
-    for (; puVar5 < puVar8; puVar5 = puVar5 + 1) {
+    { for (;;) { if (!(puVar5 < puVar8)) break; { {
       *puVar5 = 0;
-    }
+    } puVar5 = puVar5 + 1; } } }
     uVar6 = (uint)puVar7 & 0xffffffe0;
     do {
       coproc_moveto_Data_Synchronization(0);

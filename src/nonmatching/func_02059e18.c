@@ -90,16 +90,16 @@ int func_02059e18(uint *param_1,uint param_2,uint param_3,int param_4,int param_
                 int param_7,uint param_8)
 
 {
-  int local_3c;
-  int local_48;
-  int iVar8;
-  uint uVar7;
-  uint uVar6;
-  uint uVar5;
-  uint uVar4;
-  uint uVar3;
-  int iVar2;
   uint uVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  int iVar8;
+  int local_48;
+  int local_3c;
 
   if ((int)param_2 < 8) {
     iVar8 = 0x1f - LZCOUNT(param_2);
@@ -118,41 +118,40 @@ int func_02059e18(uint *param_1,uint param_2,uint param_3,int param_4,int param_
   uVar4 = (uint)*(byte *)(iVar2 + iVar8 * 2 + 1);
   uVar5 = param_2 & -1 << uVar3;
   uVar6 = param_3 & -1 << uVar4;
-  if (param_6 == 0) {
+  { int okm_condition = !!(param_6 == 0); if (okm_condition) { {
     local_48 = 1;
-  }
-  else {
+  } } else { {
     local_48 = 2;
-  }
+  } } }
   uVar1 = func_02058c74();
-  for (iVar8 = 0; iVar8 < (int)param_3 >> uVar4; iVar8 = iVar8 + 1) {
-    { iVar2 = 0; { if (iVar2 < (int)param_2 >> uVar3) { do { {
+  { iVar8 = 0; { if (iVar8 < (int)param_3 >> uVar4) { do { {
+    { iVar2 = 0; { { int okm_condition_x_x = !!(iVar2 < (int)param_2 >> uVar3); if (okm_condition_x_x) { { do { {
       uVar7 = (*param_1 & ((unsigned int)0x0205a110) | param_5 + (iVar8 << uVar4) * 8 & 0xffU |
               (param_4 + (iVar2 << uVar3) * 8 & 0x1ffU) << 0x10) & ((unsigned int)0x0205a114);
       *(ushort *)(param_1 + 1) = (ushort)param_1[1] & 0xfc00 | (ushort)param_7;
       param_7 = param_7 + (((local_48 << uVar3) << uVar4) >> (param_8 & 0xff));
       *param_1 = (uVar7 | uVar1) & 0xffffdfff | param_6 << 0xd;
       param_1 = param_1 + 2;
-    } iVar2 = iVar2 + 1; } while (iVar2 < (int)param_2 >> uVar3); } } }
-  }
+    } iVar2 = iVar2 + 1; } while (iVar2 < (int)param_2 >> uVar3); } } } } }
+  } iVar8 = iVar8 + 1; } while (iVar8 < (int)param_3 >> uVar4); } } }
   local_3c = ((int)param_2 >> uVar3) * ((int)param_3 >> uVar4);
-  if (uVar5 < param_2) {
+  if (!(uVar5 < param_2)) {} else {
     iVar8 = func_02059e18(param_1,param_2 - uVar5,uVar6,param_4 + uVar5 * 8,param_5,param_6,param_7,
                          param_8);
     param_1 = param_1 + iVar8 * 2;
     param_7 = param_7 + (uVar6 * local_48 * (param_2 - uVar5) >> (param_8 & 0xff));
     local_3c = local_3c + iVar8;
   }
-  if (uVar6 < param_3) {
+  { int okm_condition_x = !!(uVar6 < param_3); if (okm_condition_x) { {
     iVar8 = func_02059e18(param_1,uVar5,param_3 - uVar6,param_4,param_5 + uVar6 * 8,param_6,param_7,
                          param_8);
     param_1 = param_1 + iVar8 * 2;
     param_7 = param_7 + ((param_3 - uVar6) * local_48 * uVar5 >> (param_8 & 0xff));
     local_3c = local_3c + iVar8;
-  }
+  } } }
   uVar3 = param_2;
   uVar4 = uVar5;
-  if (uVar5 < param_2) {
+  if (param_2 > uVar5) {
     uVar3 = param_3;
     uVar4 = uVar6;
   }

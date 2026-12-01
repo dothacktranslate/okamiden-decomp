@@ -92,11 +92,11 @@ extern int func_0200af30();
 int * func_0200a82c(uint param_1)
 
 {
-  undefined4 *puVar1;
-  undefined4 uVar2;
   int iVar3;
-  int *piVar4;
+  undefined4 uVar2;
   int *piVar5;
+  int *piVar4;
+  undefined4 *puVar1;
 
   puVar1 = ((unsigned int)0x0200a924);
   uVar2 = func_02008b6c();

@@ -115,16 +115,16 @@ undefined4 func_0202b3a0(int param_1)
   iVar1 = func_02034c68((*(unsigned int *)0x0202b4e8),auStack_54,0,0,0);
   iVar3 = ((unsigned int)0x0202b4ec);
   *(int *)(param_1 + ((unsigned int)0x0202b4ec)) = iVar1;
-  if (iVar1 == 0) {
+  { int okm_condition = !!(!(iVar1 != 0)); if (((okm_condition) != 0)) { {
     do {
                     /* WARNING: Do nothing block with infinite loop */
     } while( true );
-  }
+  } } }
   *(uint *)((*(unsigned int *)0x0202b4f0) + 0x124) = *(uint *)((*(unsigned int *)0x0202b4f0) + 0x124) | 0x80000000;
   *(undefined2 *)(param_1 + iVar2 + -4) = 0;
   iVar1 = *(int *)(*(int *)(*(int *)(*(unsigned int *)0x0202b4f4) + 0x5c) + 0x50);
   *(char *)(param_1 + iVar3 + -0x6f) = (char)*(undefined2 *)(iVar1 + 0x1c);
-  *(char *)(param_1 + iVar3 + -0x70) = (char)*(undefined2 *)(iVar1 + 0x1e);
+  *(char *)((iVar3 + param_1) + -0x70) = (char)*(undefined2 *)(iVar1 + 0x1e);
   *(undefined4 *)(param_1 + iVar3 + -0x58) = *(undefined4 *)(iVar1 + 0x28);
   *(undefined4 *)(param_1 + iVar3 + -0x54) = *(undefined4 *)(iVar1 + 0x2c);
   *(undefined4 *)(param_1 + iVar3 + -0x50) = *(undefined4 *)(iVar1 + 0x30);
