@@ -105,14 +105,14 @@ func_02031904(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param
   int iVar2;
   int extraout_r1;
   int iVar3;
-  uint uVar4;
+  undefined1 auStack_34 [12];
   bool bVar5;
-  undefined8 uVar6;
+  undefined1 auStack_28 [20];
   longlong lVar7;
   undefined1 auStack_4c [12];
   undefined1 auStack_40 [12];
-  undefined1 auStack_34 [12];
-  undefined1 auStack_28 [20];
+  uint uVar4;
+  undefined8 uVar6;
 
   uVar6 = func_0201e9b4(param_3,param_3 >> 0x1f,param_3,param_3 >> 0x1f);
   lVar7 = func_02030454((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),0xc);

@@ -113,17 +113,17 @@ undefined4 func_0205be34(undefined4 param_1,int param_2,undefined4 param_3,undef
   do {
     uVar3 = 0;
     iVar5 = iVar9;
-    for (iVar2 = iVar9; iVar2 < 4; iVar2 = iVar2 + 1) {
+    { iVar2 = iVar9; { if (iVar2 < 4) { do { {
       uVar6 = local_68[iVar9 + iVar2 * 4];
       if ((int)uVar6 < 0) {
         uVar6 = -uVar6;
       }
-      if ((int)uVar3 < (int)uVar6) {
+      { int okm_condition = !!((int)uVar3 < (int)uVar6); if (okm_condition) { {
         uVar3 = uVar6;
         iVar5 = iVar2;
-      }
-    }
-    if (uVar3 == 0) {
+      } } }
+    } iVar2 = iVar2 + 1; } while (iVar2 < 4); } } }
+    if (0 == uVar3) {
       return 0xffffffff;
     }
     if (!(iVar5 == iVar9)) {

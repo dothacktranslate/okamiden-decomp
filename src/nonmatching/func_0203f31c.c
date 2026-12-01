@@ -112,10 +112,10 @@ void func_0203f31c(int param_1,int param_2,int param_3)
   undefined4 local_68;
   undefined4 local_64;
   undefined4 local_60;
-  undefined4 local_4c;
+  undefined4 local_30;
   undefined4 local_48;
   undefined4 local_44;
-  undefined4 local_30;
+  undefined4 local_4c;
   undefined4 local_2c;
   undefined4 local_28;
   int local_24;

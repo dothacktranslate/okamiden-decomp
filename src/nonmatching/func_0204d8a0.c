@@ -102,7 +102,9 @@ void func_0204d8a0(undefined4 param_1,int param_2)
   piVar2 = *(int **)(param_2 + 8);
   { if (uVar3 <= *(uint *)(param_2 + 0x14)) { do {
     puVar1 = (uint *)(uVar3 + 8);
-    uVar3 = uVar3 + 0x18;
+    {
+        uVar3 = uVar3 + 0x18;
+    }
     if (piVar2 < (int *)*puVar1) {
       piVar2 = (int *)*puVar1;
     }
@@ -116,9 +118,9 @@ void func_0204d8a0(undefined4 param_1,int param_2)
       piVar4 = piVar4 + 2;
     } while (piVar4 < *(int **)(param_2 + 8));
   }
-  for (; piVar4 <= piVar2; piVar4 = piVar4 + 2) {
+  { { if (piVar4 <= piVar2) { do { {
     piVar4[1] = 0;
-  }
+  } piVar4 = piVar4 + 2; } while (piVar4 <= piVar2); } } }
   func_0204d814(param_2,piVar2);
   return;
 }

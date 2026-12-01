@@ -96,12 +96,12 @@ bool func_020126b4(int param_1,int *param_2,int param_3,int param_4,undefined4 *
   uint uVar4;
   uint uVar5;
   int iVar6;
-  int unaff_r9;
+  int iVar7;
   int iVar8;
   int iVar9;
   int local_34;
   short *psVar11;
-  int iVar7;
+  int unaff_r9;
   bool bVar12;
   int local_38;
   int iVar10;

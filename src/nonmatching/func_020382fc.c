@@ -90,23 +90,23 @@ int func_020382fc(int param_1,undefined4 param_2,undefined4 param_3)
 
 {
   uint iVar1;
-  int iVar2;
+  uint uVar6;
   int *piVar3;
   int iVar4;
+  int iVar2;
   uint uVar5;
-  uint uVar6;
 
   iVar4 = 0;
   uVar5 = 0;
   uVar6 = 1;
   if (*(short *)(param_1 + 0x10) != 0) {
     do {
-      if ((*(uint *)(param_1 + 8) & uVar6) == 0) {
+      if (!((*(uint *)(param_1 + 8) & uVar6) == 0)) {} else {
         iVar1 = uVar5 * 0xc + *(int *)(param_1 + 0xc);
-        for (piVar3 = *(int **)(iVar1 + 4); piVar3 != (int *)(iVar1 + 4); piVar3 = (int *)*piVar3) {
+        { piVar3 = *(int **)(iVar1 + 4); { if (piVar3 != (int *)(iVar1 + 4)) { do { {
           iVar2 = func_020382c0(param_1,piVar3 + -1,param_2,param_3);
           iVar4 = iVar4 + iVar2;
-        }
+        } piVar3 = (int *)*piVar3; } while (piVar3 != (int *)(iVar1 + 4)); } } }
       }
       uVar5 = uVar5 + 1;
       uVar6 = uVar6 << 1;

@@ -98,18 +98,18 @@ void func_02061088(int param_1,int param_2,int param_3)
 
   bVar4 = param_3 != 0;
   iVar2 = param_1;
-  if (bVar4) {
+  { int okm_condition = !!(bVar4); if (okm_condition) { {
     iVar2 = *(unsigned short *)(param_3 + 8);
-  }
-  if (bVar4 && iVar2 != 0) {
+  } } }
+  if (!(bVar4 && iVar2 != 0)) {} else {
     unaff_r8 = param_3 + iVar2;
   }
   uVar3 = 0;
   *(undefined4 *)(param_1 + 0xc) = (*(signed char *)0x02061150);
   bVar1 = *(byte *)(param_3 + 0x18);
-  if (!bVar4 || iVar2 == 0) {
+  { int okm_condition_x = !!(!bVar4); if (!okm_condition_x) okm_condition_x = !!(iVar2 == 0); if (okm_condition_x) { {
     unaff_r8 = 0;
-  }
+  } } }
   *(byte *)(param_1 + 0x19) = bVar1;
   func_0200986c(0,param_1 + 0x1a,(uint)bVar1 << 1);
   if (*(char *)(param_2 + 9) == '\0') {

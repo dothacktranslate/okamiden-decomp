@@ -90,10 +90,10 @@ bool func_020509f4(uint param_1,byte *param_2,byte *param_3)
 
 {
   byte *pbVar1;
-  uint iVar2;
+  bool bVar5;
   uint uVar3;
   bool bVar4;
-  bool bVar5;
+  uint iVar2;
 
   bVar4 = param_2[1] != 0x5e;
   if (!bVar4) {
@@ -103,9 +103,9 @@ bool func_020509f4(uint param_1,byte *param_2,byte *param_3)
     while( true ) {
       while( true ) {
         pbVar1 = param_2 + 1;
-        if (pbVar1 >= param_3) {
+        { int okm_condition_x = !!(!(pbVar1 >= param_3)); if (okm_condition_x) { {} } else { {
           return !bVar4;
-        }
+        } } }
         if (*pbVar1 != 0x25) break;
         iVar2 = func_02050840(param_1,param_2[2]);
         param_2 = param_2 + 2;

@@ -29,7 +29,7 @@ void func_02044cd0(uint param_1,int param_2,undefined4 param_3,uint param_4)
   uVar2 = (uint)(3 < (int)param_1);
   if ((param_4 & 2) == 0) {
     bVar3 = (param_4 & 4) != 0;
-    if (bVar3) {
+    if (bVar3 != 0) {
       param_1 = uVar2 + 2;
     }
     if (bVar3) {
@@ -40,11 +40,12 @@ void func_02044cd0(uint param_1,int param_2,undefined4 param_3,uint param_4)
     return;
   }
   func_02007820(*(undefined4 *)(iVar1 + 0xc),*(undefined4 *)(iVar1 + 8),param_3,param_4,param_4);
-  if ((param_4 & 4) == 0) {
+  { int okm_condition; { int okm17_tmp_11 = (!!((param_4 & 4) == 0)
+); okm_condition = okm17_tmp_11; } if (okm_condition) { {
     (**(code **)(((unsigned int)0x02044d9c) + uVar2 * 4))
               (*(undefined4 *)(iVar1 + 0xc),param_3,*(undefined4 *)(iVar1 + 8));
     return;
-  }
+  } } }
   (**(code **)(((unsigned int)0x02044d90) + uVar2 * 4))();
   (**(code **)(((unsigned int)0x02044d94) + uVar2 * 4))
             (*(undefined4 *)(iVar1 + 0xc),param_3,*(undefined4 *)(iVar1 + 8));

@@ -111,7 +111,7 @@ undefined4 func_020215c4(char *param_1,char *param_2,int *param_3)
       return 1;
     }
   }
-  if ((*param_1 == '!') || (*param_1 == '*')) {
+  { int okm_condition = !!((*param_1 == '!') || (*param_1 == '*')); if (okm_condition) { {
     pbVar3 = (byte *)(param_1 + 1);
     pbVar6 = (byte *)(param_2 + 1);
     if (*param_1 != *param_2) {
@@ -150,7 +150,7 @@ undefined4 func_020215c4(char *param_1,char *param_2,int *param_3)
       pbVar6 = (byte *)(param_2 + 1);
     }
     return 0;
-  }
+  } } }
   while( true ) {
     cVar4 = *param_1;
     if ((cVar4 != 'P' && cVar4 != 'R') || (cVar4 != *param_2)) {

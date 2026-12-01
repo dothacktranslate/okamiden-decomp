@@ -89,12 +89,12 @@ extern int LZCOUNT();
 extern int func_0203664c();
 extern int func_02044a24();
 
-undefined4 func_02023560(int param_1)
+undefined4 func_02023560(register int param_1)
 
 {
   undefined4 uVar1;
 
-  { int okm_condition = !!(!((*(uint *)(param_1 + 0x18) & 2) == 0)); if (okm_condition) { {
+  { int okm_condition = !!(!((*(uint *)(param_1 + 0x18) & 2) == 0)); if (((okm_condition) != 0)) { {
     func_0203664c(param_1 + 0x34);
   } } else { {
     if ((*(uint *)(param_1 + 0x18) & 1) == 0) {
@@ -104,12 +104,11 @@ undefined4 func_02023560(int param_1)
       uVar1 = 0x80000;
     }
     func_02044a24(param_1 + 0x34,uVar1);
-    if ((*(uint *)(param_1 + 0x18) & 1) == 0) {
-      uVar1 = 0x200;
-    }
-    else {
+    { int okm_condition_x = !!(!((*(uint *)(param_1 + 0x18) & 1) == 0)); if (okm_condition_x) { {
       uVar1 = 0x10000;
-    }
+    } } else { {
+      uVar1 = 0x200;
+    } } }
     func_02044a24(param_1 + 0x74,uVar1);
     if ((*(uint *)(param_1 + 0x18) & 1) == 0) {
       uVar1 = 0x800;

@@ -109,7 +109,7 @@ void func_020420d8(int param_1)
   }
   if (*(int *)(param_1 + 0x1cc) != 0) {
     if (*(short *)(param_1 + 0x1cc) == 0xb) {
-      if (*(unsigned short *)(param_1 + 0xdc) == 0) {
+      { int okm_condition = !!(*(unsigned short *)(param_1 + 0xdc) == 0); if (okm_condition) { {
         if (!(*(char *)(param_1 + 0x1d0) == '\0')) {
           *(uint *)(param_1 + 0x124) = *(uint *)(param_1 + 0x124) | 0x2000;
           *(undefined4 *)(param_1 + 0xe8) = 1;
@@ -120,15 +120,14 @@ void func_020420d8(int param_1)
           *(undefined4 *)(param_1 + 0xdc) = 0;
         }
         func_02039b04(param_1 + 0xc0);
-      }
-      else if (*(int *)(param_1 + 0xdc) == 4) {
+      } } else { if (*(int *)(param_1 + 0xdc) == 4) {
         func_02039de4(param_1 + 0xc0);
         *(uint *)(param_1 + 0x124) = ((unsigned int)0xfffbffff) & *(uint *)(param_1 + 0x124);
         func_02041680(param_1);
       }
       else {
         func_02039cf0(param_1 + 0xc0);
-      }
+      } } }
     }
     if (*(int *)(param_1 + 0x1cc) == 6) {
       iVar2 = *(int *)(((unsigned int)0x020421fc) + 0x10);

@@ -194,8 +194,8 @@ undefined8 func_02019558(int param_1,code *param_2,undefined4 param_3,int *param
   undefined4 uVar18;
   uint uVar19;
   uint uVar20;
-  uint uVar21;
   int iVar22;
+  uint uVar21;
   short *psVar23;
   int iVar24;
   int iVar25;

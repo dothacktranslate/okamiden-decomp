@@ -97,11 +97,11 @@ undefined4 func_0200e6c4(int param_1)
   int iVar4;
 
   uVar3 = 0;
-  if ((*(uint *)(0x14 + param_1) & 2) != 0) {
+  { { int okm_condition = !!(!((*(uint *)(0x14 + param_1) & 2) != 0)); if (okm_condition != 0) { {} } else { { {
     iVar2 = *(int *)(param_1 + 0x20);
     iVar1 = func_0200c5d8(param_1);
     iVar4 = func_0200e758(param_1);
-    if (iVar4 != 0) {
+    if (iVar4) {
       *(uint *)(param_1 + 0x14) = *(uint *)(param_1 + 0x14) & 0xfffffffb;
       uVar3 = *(undefined4 *)(iVar2 + 0x1c);
       *(undefined4 *)(iVar2 + 4) = *(undefined4 *)(iVar2 + 0x14);
@@ -111,6 +111,6 @@ undefined4 func_0200e6c4(int param_1)
     if (iVar1 != 0) {
       func_0200c668(param_1);
     }
-  }
+  } } } } }
   return uVar3;
 }

@@ -121,7 +121,9 @@ undefined4 func_0200d734(int param_1,undefined4 param_2,undefined4 param_3,undef
   uint uVar11;
 
   uVar3 = *(undefined4 *)(param_1 + 8);
-  uStack_28 = param_4;
+  {
+      uStack_28 = param_4;
+  }
   func_0200c8e0(auStack_104);
   local_fc = uVar3;
   if (!((*(uint *)(param_1 + 0xc) & 0x20) == 0)) {
@@ -166,7 +168,7 @@ undefined4 func_0200d734(int param_1,undefined4 param_2,undefined4 param_3,undef
   }
   sVar10 = (short)iVar4;
   uVar11 = uVar8;
-  while (uVar11 != 0) {
+  { if (uVar11 != 0) { do {
     func_0200d32c(auStack_104,local_d8);
     local_d4 = auStack_bc;
     local_d0 = 1;
@@ -180,12 +182,12 @@ undefined4 func_0200d734(int param_1,undefined4 param_2,undefined4 param_3,undef
     } while (iVar5 == 0); } }
     sVar10 = (short)iVar4;
     uVar11 = (uint)local_e0;
-  }
+  } while (uVar11 != 0); } }
   iVar4 = *(int *)(param_1 + 0x30);
   *(short *)(param_1 + 0x38) = sVar10 + 1;
   *(short *)(param_1 + 0x3a) = (short)uVar8;
-  if ((iVar4 != 0) &&
-     (uVar11 = (uint)*(ushort *)(param_1 + 0x38), uVar11 <= *(uint *)(param_1 + 0x34))) {
+  { int okm_condition = !!((iVar4 != 0) &&
+     (uVar11 = (uint)*(ushort *)(param_1 + 0x38), uVar11 <= *(uint *)(param_1 + 0x34))); if (okm_condition) { {
     uVar3 = func_0200c580(uVar3);
     iVar5 = func_02015c38();
     func_02009b68(iVar5,uVar3,iVar4,iVar5);
@@ -230,6 +232,6 @@ undefined4 func_0200d734(int param_1,undefined4 param_2,undefined4 param_3,undef
         uVar8 = (uint)local_e0;
       } while (uVar8 != 0);
     }
-  }
+  } } }
   return 0;
 }

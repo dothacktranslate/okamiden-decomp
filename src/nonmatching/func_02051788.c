@@ -104,10 +104,10 @@ undefined4 func_02051788(undefined4 param_1)
   int iVar4;
   int iVar5;
   undefined4 local_12c;
-  undefined1 *puVar2;
   undefined1 *puVar7;
   int local_1144;
   undefined1 **local_1140 [1027];
+  undefined1 *puVar2;
   undefined1 *local_134;
   undefined1 *local_130;
   int iVar6;
@@ -116,7 +116,7 @@ undefined4 func_02051788(undefined4 param_1)
   puVar2 = (undefined1 *)func_02047988(param_1,1,&local_1144);
   pcVar3 = (char *)func_02047988(param_1,2,0);
   iVar4 = func_02046444(param_1,3);
-  iVar5 = func_02047aa8(param_1,4,local_1144 + 1);
+  iVar5 = func_02047aa8(param_1,4,(1 + local_1144));
   cVar1 = *pcVar3;
   if (cVar1 == '^') {
     pcVar3 = pcVar3 + 1;

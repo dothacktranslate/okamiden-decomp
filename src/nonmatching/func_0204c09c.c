@@ -91,9 +91,9 @@ extern int func_02053958();
 void func_0204c09c(int param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
 
 {
+  undefined4 *puVar3;
   undefined4 *puVar1;
   int iVar2;
-  undefined4 *puVar3;
   int iVar4;
 
   puVar1 = (undefined4 *)func_02053958(param_1,param_2,0x10,param_4,param_4);
@@ -101,10 +101,10 @@ void func_0204c09c(int param_1,undefined4 *param_2,undefined4 param_3,undefined4
   if (puVar1[1] != 6) {
     func_0204b744(param_1,param_2,((unsigned int)0x0204c14c));
   }
-  for (puVar3 = *(undefined4 **)(param_1 + 8); param_2 < puVar3; puVar3 = puVar3 + -2) {
+  { puVar3 = *(undefined4 **)(param_1 + 8); { if (param_2 < puVar3) { do { {
     *puVar3 = puVar3[-2];
     puVar3[1] = puVar3[-1];
-  }
+  } puVar3 = puVar3 + -2; } while (param_2 < puVar3); } } }
   if (*(int *)(param_1 + 0x1c) - *(int *)(param_1 + 8) < 9) {
     func_0204bdc4(param_1,1);
   }

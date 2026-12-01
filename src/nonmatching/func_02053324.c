@@ -107,7 +107,9 @@ undefined4 func_02053324(undefined4 param_1)
   uVar1 = func_020479b8(param_1,2,((unsigned int)0x02053418),&local_1028);
   func_02047928(param_1,1,5,uVar1);
   iVar2 = func_02047aa8(param_1,3,1);
-  iVar3 = func_02046444(param_1,4);
+  {
+      iVar3 = func_02046444(param_1,4);
+  }
   if (iVar3 <= 0) {
     iVar3 = func_020466e4(param_1,1);
   }
@@ -115,11 +117,11 @@ undefined4 func_02053324(undefined4 param_1)
     iVar3 = func_02047a64(param_1,4);
   }
   func_0204815c(param_1,auStack_1024);
-  for (; iVar2 < iVar3; iVar2 = iVar2 + 1) {
+  { { if (iVar2 < iVar3) { do { {
     func_020532b4(param_1,auStack_1024,iVar2);
     func_02048014(auStack_1024,uVar1,local_1028);
-  }
-  if (iVar3 == iVar2) {
+  } iVar2 = iVar2 + 1; } while (iVar2 < iVar3); } } }
+  if (iVar2 == iVar3) {
     func_020532b4(param_1,auStack_1024,iVar2);
   }
   func_02048094(auStack_1024);

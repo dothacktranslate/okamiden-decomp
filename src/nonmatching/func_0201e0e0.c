@@ -121,9 +121,9 @@ uint func_0201e0e0(uint param_1,uint param_2,uint param_3,uint param_4)
   }
   bVar3 = param_2 <= param_4;
   bVar1 = param_4 == param_2;
-  if (bVar1) {
+  { int okm_condition_x = !!(!(bVar1)); if (okm_condition_x) { {} } else { {
     bVar3 = param_1 <= param_3;
-  }
+  } } }
   bVar2 = param_3 != param_1;
   if (bVar3 && (!bVar1 || bVar2)) {
     param_1 = 1;

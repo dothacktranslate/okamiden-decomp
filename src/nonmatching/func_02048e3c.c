@@ -109,7 +109,7 @@ int func_02048e3c(undefined4 param_1)
   } else {
     iVar2 = func_020466e4(param_1,1);
   }
-  if (((iVar2 >= iVar1) != 0)) {
+  if ((((! ((iVar2) < (iVar1)))) != 0)) {
     iVar4 = (iVar2 - iVar1) + 1;
     { int okm_condition = !!((0 < iVar4) && (iVar3 = func_020460b4(param_1,iVar4), iVar3 != 0)); if (okm_condition) { {
       func_02046b84(param_1,1,iVar1);

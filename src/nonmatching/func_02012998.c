@@ -168,9 +168,9 @@ bool func_02012998(int param_1,int *param_2,int param_3,int param_4,int *param_5
   int iVar15;
   uint uVar19;
   bool bVar23;
-  int local_3c;
-  int local_2c;
   short sVar4;
+  int local_2c;
+  int local_3c;
   undefined2 uVar8;
   int iVar12;
   bool bVar24;
@@ -198,7 +198,9 @@ bool func_02012998(int param_1,int *param_2,int param_3,int param_4,int *param_5
   {
       iVar22 = *param_5;
   }
-  iVar10 = param_5[1];
+  {
+      iVar10 = param_5[1];
+  }
   {
       local_38 = 0;
   }

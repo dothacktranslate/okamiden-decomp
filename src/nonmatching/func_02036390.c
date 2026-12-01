@@ -89,11 +89,11 @@ extern int func_0201e978();
 void func_02036390(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  ulonglong uVar1;
-  uint uVar2;
   int iVar3;
+  uint uVar2;
   uint uVar4;
   uint uVar5;
+  ulonglong uVar1;
   int iVar6;
 
   uVar5 = 0;

@@ -95,10 +95,10 @@ extern int func_02052b04();
 int func_02052b58(undefined4 param_1,undefined4 *param_2)
 
 {
-  undefined4 uVar1;
-  undefined4 uVar2;
   int iVar3;
+  undefined4 uVar1;
   int iVar4;
+  undefined4 uVar2;
   undefined1 uVar5;
 
   iVar4 = param_2[1];
@@ -106,18 +106,18 @@ int func_02052b58(undefined4 param_1,undefined4 *param_2)
     return ((unsigned int)0x02052c00);
   } } }
   uVar5 = iVar4 == 3;
-  { if (!((bool)uVar5)) { if (iVar4 == 4) {
+  { { int okm_condition_x_x = !!(!((bool)uVar5)); if (okm_condition_x_x) { { if (iVar4 == 4) {
     iVar4 = func_02052b04(param_1,*param_2);
     return iVar4;
-  } } else { {
+  } } } else { { {
     uVar1 = func_0201edc4(*param_2);
     uVar2 = func_0201e6a0();
     func_0201e54c(uVar2,*param_2);
-    if ((bool)uVar5) {
+    { int okm_condition_x = !!((bool)uVar5); if (okm_condition_x) { {
       iVar4 = func_02052a90(param_1,uVar1);
       return iVar4;
-    }
-  } } }
+    } } }
+  } } } } }
   iVar4 = func_02052064(param_1,param_2);
   do {
     iVar3 = func_0204f4f0(iVar4 + 8,param_2);

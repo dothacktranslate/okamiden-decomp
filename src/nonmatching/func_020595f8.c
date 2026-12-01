@@ -125,12 +125,11 @@ void func_020595f8(short *param_1,undefined4 param_2,uint param_3,uint param_4,i
   do {
     iVar6 = iVar1;
     uVar4 = uVar8;
-    if ((int)local_30 < (int)param_4) {
-      iVar14 = param_4 - local_30;
-    }
-    else {
+    { { int okm_condition = !!(!((int)local_30 < (int)param_4)); if (okm_condition) { { {
       iVar14 = 0;
-    }
+    } } } else { { {
+      iVar14 = param_4 - local_30;
+    } } } } }
     { { if ((int)uVar4 < (int)(param_3 + (param_5 + 7) & 0xfffffff8)) { do { {
       iVar3 = func_02058b8c(iVar6,iVar13,iVar10,iVar11);
       iVar7 = param_3 - uVar4;

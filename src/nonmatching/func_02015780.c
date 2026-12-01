@@ -89,13 +89,13 @@ void func_02015780(uint *param_1)
 {
   uint uVar5;
   uint uVar2;
-  int iVar10;
   uint uVar4;
   uint uVar6;
   uint uVar9;
   uint *puVar1;
   uint *puVar8;
   uint local_68 [16];
+  int iVar10;
   uint uVar3;
   uint uVar7;
   uint uVar11;

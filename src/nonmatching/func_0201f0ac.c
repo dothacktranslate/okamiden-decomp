@@ -87,11 +87,11 @@ extern int LZCOUNT();
 uint func_0201f0ac(uint param_1)
 
 {
-  uint uVar1;
-  int iVar2;
-  int iVar3;
   int iVar4;
+  int iVar2;
+  uint uVar1;
   int iVar5;
+  int iVar3;
   uint uVar6;
 
   if (param_1 < 0x7f800000) {
@@ -123,7 +123,7 @@ uint func_0201f0ac(uint param_1)
       }
       iVar2 = iVar2 * 2;
       uVar6 = uVar6 >> 1;
-    } while (uVar6 != 0);
+    } while (uVar6);
     if (iVar2 == 0) {
       uVar1 = uVar1 & 0xfffffffe;
     }

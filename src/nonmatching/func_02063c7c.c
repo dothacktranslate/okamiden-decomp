@@ -89,18 +89,18 @@ extern int func_02063b08();
 bool func_02063c7c(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  uint uVar1;
-  undefined4 uVar2;
   int iVar3;
+  undefined4 uVar2;
+  uint uVar1;
 
   uVar1 = (param_1 & ((unsigned int)0x7fff0000)) >> 0x10;
-  if (uVar1 == 0) {
+  { int okm_condition_x = !!(uVar1 == 0); if (okm_condition_x) { {
     return (bool)2;
-  }
+  } } }
   uVar2 = ((unsigned int)0x02063ce0);
-  if ((int)param_1 < 0) {
+  { int okm_condition = !!((int)param_1 < 0); { if (!(!(okm_condition))) { { {
     uVar2 = ((unsigned int)0x02063cdc);
-  }
+  } } } else { {} } } }
   iVar3 = func_02063b08(uVar2,((unsigned int)0x02063ce4),(param_1 & 0xffff) << 3,uVar1 << 4,param_4);
   return iVar3 == 0;
 }

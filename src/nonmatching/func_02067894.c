@@ -99,14 +99,13 @@ void func_02067894(int param_1,int param_2,int param_3,undefined4 param_4,undefi
   int iVar1;
   int iVar2;
   undefined4 uVar3;
-  int iVar4;
+  register int iVar4;
   int iVar5;
 
   uVar3 = ((unsigned int)0x020679c4);
   if (1 < *(int *)(param_6 + 0x124)) {
-    for (iVar4 = func_02056370(((unsigned int)0x020679c4),0,param_3,param_4,param_4);
-        (iVar4 != 0 && (*(int *)(iVar4 + 8) != param_6)); iVar4 = func_02056370(uVar3,iVar4)) {
-    }
+    { iVar4 = func_02056370(((unsigned int)0x020679c4),0,param_3,param_4,param_4); { if ((iVar4 != 0 && (*(int *)(iVar4 + 8) != param_6))) { do { {
+    } iVar4 = func_02056370(uVar3,iVar4); } while ((iVar4 != 0 && (*(int *)(iVar4 + 8) != param_6))); } } }
     iVar1 = 0;
     if (0 < *(int *)(iVar4 + 0x10)) {
       do {

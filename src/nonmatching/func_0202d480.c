@@ -95,22 +95,21 @@ extern int func_0202d58c();
 extern int func_02036bd4();
 extern int func_0203b220();
 
-void func_0202d480(int param_1,int param_2,int param_3,undefined4 param_4,ushort param_5,int param_6)
+void func_0202d480(int param_1,int param_2,register int param_3,undefined4 param_4,ushort param_5,int param_6)
 
 {
-  int iVar1;
-  undefined4 uVar2;
   undefined4 extraout_r1;
-  int iVar3;
   undefined1 auStack_54 [64];
+  int iVar3;
+  undefined4 uVar2;
+  int iVar1;
 
   iVar1 = func_0202c774(param_1,param_3 + (uint)param_5 * 0x10000);
-  if (*(int *)(param_1 + ((unsigned int)0x00000e54)) == 0) {
-    iVar3 = 0;
-  }
-  else {
+  { int okm_condition_x = !!(!(*(int *)(param_1 + ((unsigned int)0x00000e54)) == 0)); if (okm_condition_x) { {
     iVar3 = *(int *)(param_1 + ((unsigned int)0x00000e54)) + param_2 * 0x18;
-  }
+  } } else { {
+    iVar3 = 0;
+  } } }
   if (param_3 == 0) {
     *(uint *)((*(unsigned int *)0x0202d57c) + 0x124) = *(uint *)((*(unsigned int *)0x0202d57c) + 0x124) | 0x80000000;
     func_0202b26c(param_1,0);
@@ -119,10 +118,10 @@ void func_0202d480(int param_1,int param_2,int param_3,undefined4 param_4,ushort
     iVar1 = func_0202c774(param_1,0);
     if (iVar1 != 0) {
       iVar3 = *(int *)(iVar1 + *(int *)(iVar1 + 0x114) * 4 + 0x4c);
-      if ((iVar3 != 0) && (*(int *)(iVar3 + 0x10) != 0)) {
+      { int okm_condition = !!((iVar3 != 0) && (*(int *)(iVar3 + 0x10) != 0)); if (okm_condition) { {
         uVar2 = func_02036bd4(iVar3,auStack_54);
         *(undefined4 *)(param_1 + ((unsigned int)0x00000ab8)) = uVar2;
-      }
+      } } }
       *(undefined4 *)(param_1 + 0xac0) = 0;
       func_0202c5d4(param_1);
     }

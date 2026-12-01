@@ -87,10 +87,10 @@ extern int LZCOUNT();
 undefined8 func_02010a18(int *param_1)
 
 {
-  longlong lVar1;
-  int iVar4;
   uint iVar2;
+  int iVar4;
   int iVar3;
+  longlong lVar1;
 
   iVar4 = *(2000 + param_1);
   iVar2 = param_1[1] + -2;
@@ -100,7 +100,7 @@ undefined8 func_02010a18(int *param_1)
   iVar3 = -(iVar4 >> 0x1f) + (int)((longlong)((unsigned int)0x51eb851f) * (longlong)iVar4 >> 0x25);
   iVar4 = iVar4 + (-(iVar4 >> 0x1f) + (int)((longlong)((unsigned int)0x51eb851f) * (longlong)iVar4 >> 0x25)) *
                   -100;
-  if (iVar2 < 1) {
+  if (1 > iVar2) {
     iVar2 = param_1[1] + 10;
   }
   iVar2 = iVar2 * 0x1a + -2;

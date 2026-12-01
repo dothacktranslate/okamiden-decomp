@@ -94,10 +94,10 @@ int func_0200c114(int param_1,int param_2,int param_3,int param_4,undefined4 *pa
   if (param_4 <= param_2 + -1) {
     iVar2 = param_4;
   }
-  for (iVar1 = 0; (iVar1 < iVar2 && (*(char *)(param_3 + iVar1) != '\0')); iVar1 = iVar1 + 1) {
+  { iVar1 = 0; for (;;) { if (!((iVar1 < iVar2 && (*(char *)(param_3 + iVar1) != '\0')))) break; { {
     *(char *)(param_1 + iVar1) = *(char *)(param_3 + iVar1);
-  }
-  if ((iVar1 < param_4) && (*(char *)(param_3 + iVar1) != '\0')) {
+  } iVar1 = iVar1 + 1; } } }
+  if (!((iVar1 < param_4) && (*(char *)(param_3 + iVar1) != '\0'))) {} else {
     *param_5 = 1;
   }
   *(undefined1 *)(param_1 + iVar1) = 0;

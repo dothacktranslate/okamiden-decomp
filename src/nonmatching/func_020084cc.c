@@ -96,12 +96,12 @@ void func_020084cc(int param_1,undefined4 param_2,undefined4 param_3)
   int iVar3;
   uint uVar4;
   uint uVar5;
-  int iVar6;
-  uint uVar7;
-  uint uVar8;
-  bool bVar9;
-  undefined8 uVar10;
   longlong lVar11;
+  undefined8 uVar10;
+  bool bVar9;
+  uint uVar8;
+  uint uVar7;
+  int iVar6;
 
   lVar1 = CONCAT44(param_3,param_2);
   if (*(int *)(param_1 + 0x20) != 0 || *(int *)(param_1 + 0x1c) != 0) {
@@ -125,7 +125,7 @@ void func_020084cc(int param_1,undefined4 param_2,undefined4 param_3)
   iVar6 = ((unsigned int)0x020085f0);
   *(longlong *)(param_1 + 0xc) = lVar1;
   iVar3 = ((unsigned int)0x020085f0);
-  for (iVar6 = *(int *)(iVar6 + 4); iVar6 != 0; iVar6 = *(int *)(iVar6 + 0x18)) {
+  { iVar6 = *(int *)(iVar6 + 4); { if (iVar6 != 0) { do { {
     if ((int)((int)((ulonglong)lVar1 >> 0x20) -
              (*(int *)(iVar6 + 0x10) + (uint)((uint)lVar1 < *(uint *)(iVar6 + 0xc)))) < 0) {
       *(undefined4 *)(param_1 + 0x14) = *(undefined4 *)(iVar6 + 0x14);
@@ -139,7 +139,7 @@ void func_020084cc(int param_1,undefined4 param_2,undefined4 param_3)
       func_02008424(param_1);
       return;
     }
-  }
+  } iVar6 = *(int *)(iVar6 + 0x18); } while (iVar6 != 0); } } }
   *(undefined4 *)(param_1 + 0x18) = 0;
   iVar6 = *(int *)(iVar3 + 8);
   *(int *)(iVar3 + 8) = param_1;

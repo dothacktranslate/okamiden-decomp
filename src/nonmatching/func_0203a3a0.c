@@ -96,13 +96,13 @@ void func_0203a3a0(byte *param_1,uint param_2,int param_3,int param_4,ushort par
   int iVar9;
   uint uVar11;
   byte *local_50;
-  uint local_2c;
+  uint uVar4;
   uint local_28;
   uint local_24;
   ushort uVar1;
   uint uVar3;
   uint uVar2;
-  uint uVar4;
+  uint local_2c;
   uint uVar5;
   uint uVar6;
   byte bVar7;

@@ -93,7 +93,9 @@ int func_02015d98(uint param_1,uint param_2,int param_3)
 
   if (param_3 != 0) {
     uVar3 = param_1 & 3;
-    iVar1 = 0;
+    {
+        iVar1 = 0;
+    }
     if (uVar3 == (param_2 & 3)) {
       if (uVar3 != 0) {
         for (; (iVar1 + uVar3 < 4 && (iVar1 < param_3)); iVar1 = iVar1 + 1) {
@@ -103,11 +105,11 @@ int func_02015d98(uint param_1,uint param_2,int param_3)
           }
         }
       }
-      while (((param_3 >= iVar1 + -4 &&
+      for (;;) { if (!(((param_3 >= iVar1 + -4 &&
               (uVar3 = *(uint *)(param_1 + iVar1), uVar3 == *(uint *)(param_2 + iVar1))) &&
-             (((uVar3 & ((unsigned int)0x7f7f7f7f)) + ((unsigned int)0x7f7f7f7f) | uVar3 | ((unsigned int)0x7f7f7f7f)) == 0xffffffff))) {
+             (((uVar3 & ((unsigned int)0x7f7f7f7f)) + ((unsigned int)0x7f7f7f7f) | uVar3 | ((unsigned int)0x7f7f7f7f)) == 0xffffffff)))) break; {
         iVar1 = iVar1 + 4;
-      }
+      } }
     }
     for (; iVar1 < param_3; iVar1 = iVar1 + 1) {
       uVar3 = (uint)*(byte *)(param_1 + iVar1);

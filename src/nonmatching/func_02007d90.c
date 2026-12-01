@@ -96,9 +96,9 @@ undefined4 * func_02007d90(int param_1,int param_2,int param_3)
   int iVar5;
   int iVar6;
   undefined4 *puVar7;
-  uint uVar8;
-  undefined4 uVar1;
   undefined4 uVar2;
+  undefined4 uVar1;
+  uint uVar8;
   undefined4 *puVar3;
 
   uVar1 = func_02008b6c();
@@ -112,10 +112,8 @@ undefined4 * func_02007d90(int param_1,int param_2,int param_3)
   }
   iVar6 = param_2 * 0xc + piVar4[4];
   uVar8 = param_3 + 0x3fU & 0xffffffe0;
-  for (puVar7 = *(undefined4 **)(iVar6 + 4);
-      (puVar7 != (undefined4 *)0x0 && ((int)puVar7[2] < (int)uVar8));
-      puVar7 = (undefined4 *)puVar7[1]) {
-  }
+  { puVar7 = *(undefined4 **)(iVar6 + 4); { if ((puVar7 != (undefined4 *)0x0 && ((int)puVar7[2] < (int)uVar8))) { do { {
+  } puVar7 = (undefined4 *)puVar7[1]; } while ((puVar7 != (undefined4 *)0x0 && ((int)puVar7[2] < (int)uVar8))); } } }
   if (puVar7 == (undefined4 *)0x0) {
     func_02008b80(uVar1);
     return (undefined4 *)0x0;
