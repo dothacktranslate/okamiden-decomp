@@ -94,7 +94,38 @@ short func_02002fdc(int param_1,int param_2)
   short sVar3;
   int iVar4;
 
-  if (param_1 <= 0) {
+  { if (!(param_1 <= 0)) { if (param_2 < 1) {
+    if (-1 < param_2) {
+      return 0x4000;
+    }
+    iVar4 = -param_2;
+    if (!(iVar4 < param_1)) {
+      if (-param_1 == param_2 || iVar4 < param_1) {
+        return 0x6000;
+      }
+      sVar2 = -0x8000;
+      param_1 = iVar4;
+      iVar4 = param_1;
+      sVar3 = 0;
+    } else {
+      sVar2 = 0x4000;
+      sVar3 = 1;
+    }
+  }
+  else if (param_1 < param_2) {
+    sVar2 = 0;
+    param_1 = param_2;
+    iVar4 = param_1;
+    sVar3 = 1;
+  }
+  else {
+    if (param_1 <= param_2) {
+      return 0x2000;
+    }
+    sVar2 = 0x4000;
+    iVar4 = param_2;
+    sVar3 = 0;
+  } } else { {
     if (-1 < param_1) {
       sVar2 = 0;
       if (param_2 < 0) {
@@ -138,40 +169,7 @@ short func_02002fdc(int param_1,int param_2)
         sVar3 = sVar2;
       }
     }
-  }
-  else if (param_2 < 1) {
-    if (-1 < param_2) {
-      return 0x4000;
-    }
-    iVar4 = -param_2;
-    if (iVar4 < param_1) {
-      sVar2 = 0x4000;
-      sVar3 = 1;
-    }
-    else {
-      if (-param_1 == param_2 || iVar4 < param_1) {
-        return 0x6000;
-      }
-      sVar2 = -0x8000;
-      param_1 = iVar4;
-      iVar4 = param_1;
-      sVar3 = 0;
-    }
-  }
-  else if (param_1 < param_2) {
-    sVar2 = 0;
-    param_1 = param_2;
-    iVar4 = param_1;
-    sVar3 = 1;
-  }
-  else {
-    if (param_1 <= param_2) {
-      return 0x2000;
-    }
-    sVar2 = 0x4000;
-    iVar4 = param_2;
-    sVar3 = 0;
-  }
+  } } }
   if (param_1 != 0) {
     { int okm_condition = !!(sVar3 == 0); if (okm_condition) { {
       iVar4 = func_020028c0(iVar4);

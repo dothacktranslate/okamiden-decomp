@@ -96,7 +96,7 @@ extern int func_02047714();
 extern int func_02047bd4();
 extern int func_02047e18();
 
-void func_02047bfc(undefined4 param_1,int param_2,int *param_3,int param_4)
+void func_02047bfc(undefined4 param_1,int param_2,int *param_3,register int param_4)
 
 {
   undefined4 uVar1;
@@ -124,12 +124,12 @@ void func_02047bfc(undefined4 param_1,int param_2,int *param_3,int param_4)
   if (*param_3 != 0) {
     do {
       iVar3 = 0;
-      if (0 < param_4) {
+      { { int okm_condition = !!(!(0 < param_4)); if (okm_condition) { {} } else { { {
         do {
           func_02046414(param_1,-param_4);
           iVar3 = iVar3 + 1;
         } while (iVar3 < param_4);
-      }
+      } } } } }
       func_020469a8(param_1,param_3[1],param_4);
       func_02046d44(param_1,-(param_4 + 2),*param_3);
       param_3 = param_3 + 2;

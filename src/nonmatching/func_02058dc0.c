@@ -130,9 +130,9 @@ void func_02058dc0(int *param_1,undefined4 param_2,undefined4 param_3,undefined4
     iVar3 = 0;
   }
   iVar4 = iVar5 + param_1[5];
-  if (8 <= iVar15) {
+  { int okm_condition = !!(8 <= iVar15); if (okm_condition) { {
     iVar15 = 8;
-  }
+  } } }
   if (8 <= iVar4) {
     iVar4 = 8;
   }
@@ -148,7 +148,7 @@ void func_02058dc0(int *param_1,undefined4 param_2,undefined4 param_3,undefined4
   uVar7 = -iVar5 * iVar6 + iVar13 * -iVar8;
   iVar5 = param_1[1];
   iVar8 = *param_1;
-  if (iVar10 != 4) {
+  { if (!(iVar10 != 4)) {} else { {
     iVar11 = param_1[9];
     puVar2 = (uint *)(iVar8 + iVar4 * 8);
     puVar1 = (uint *)(iVar8 + iVar3 * 8);
@@ -161,18 +161,17 @@ void func_02058dc0(int *param_1,undefined4 param_2,undefined4 param_3,undefined4
         uStack_33 = 0;
         iStack_38 = iVar5 + (uVar7 >> 3);
         func_0205ab9c(&iStack_38,(uVar7 * 0x20000000 + iVar8 >> 0x1d | iVar8 << 3) - iVar8);
-        for (uVar14 = local_50 * iVar10; uVar14 < (uint)(iVar15 * iVar10); uVar14 = uVar14 + 8) {
+        { uVar14 = local_50 * iVar10; for (;;) { if (!(uVar14 < (uint)(iVar15 * iVar10))) break; { {
           iVar8 = func_0205ab9c(&iStack_38,iVar13);
           if (iVar8 != 0) {
-            if (uVar14 < 0x20) {
-              uVar9 = uVar9 & ~(0xff << (uVar14 & 0xff)) | iVar11 + iVar8 << (uVar14 & 0xff);
-            }
-            else {
+            { if (!(uVar14 < 0x20)) { {
               uVar12 = uVar12 & ~(0xff << (uVar14 - 0x20 & 0xff)) |
                        iVar11 + iVar8 << (uVar14 - 0x20 & 0xff);
-            }
+            } } else { {
+              uVar9 = uVar9 & ~(0xff << (uVar14 & 0xff)) | iVar11 + iVar8 << (uVar14 & 0xff);
+            } } }
           }
-        }
+        } uVar14 = uVar14 + 8; } } }
         puVar1[1] = uVar12;
         puVar16 = puVar1 + 2;
         *puVar1 = uVar9;
@@ -182,7 +181,7 @@ void func_02058dc0(int *param_1,undefined4 param_2,undefined4 param_3,undefined4
       return;
     }
     return;
-  }
+  } } }
   iVar11 = param_1[9];
   local_44 = (uint *)(iVar8 + iVar3 * 4);
   puVar1 = (uint *)(iVar8 + iVar4 * 4);

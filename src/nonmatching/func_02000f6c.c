@@ -93,9 +93,9 @@ extern int func_02009984();
 undefined4 func_02000f6c(uint *param_1,uint *param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  uint uVar18;
-  longlong lVar3;
   longlong lVar2;
+  longlong lVar3;
+  uint uVar18;
   uint uVar19;
   uint uVar11;
   uint uVar10;

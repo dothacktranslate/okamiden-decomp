@@ -97,13 +97,15 @@ undefined4 * func_02037328(int param_1,uint param_2)
 
   puVar2 = (undefined4 *)(**(code **)(**(int **)(param_1 + 4) + 8))(*(int **)(param_1 + 4),0x30,4,0)
   ;
-  if (puVar2 != (undefined4 *)0x0) {
+  { int okm_condition_x = !!(puVar2 != (undefined4 *)0x0); if (okm_condition_x) { {
     if (!(!(puVar2 == (undefined4 *)0x0))) {
       { piVar3 = *(int **)(param_1 + 0x10); { if (piVar3 != (int *)(param_1 + 0x10)) { do { {
-        if (((piVar3[2] & 0x11U) == 0) && ((uint)piVar3[4] < param_2)) {
+        { int okm_condition = !!(((piVar3[2] & 0x11U) == 0) && ((uint)piVar3[4] < param_2)); if (okm_condition) { {
           func_0203717c(piVar3 + -1,param_2);
-          puVar2 = piVar3 + -1;
-        }
+          {
+              puVar2 = piVar3 + -1;
+          }
+        } } }
       } piVar3 = (int *)*piVar3; } while (piVar3 != (int *)(param_1 + 0x10)); } } }
       if (puVar2 == (undefined4 *)0x0) {
         (**(code **)(**(int **)(param_1 + 4) + 0xc))(*(int **)(param_1 + 4),0);
@@ -117,6 +119,6 @@ undefined4 * func_02037328(int param_1,uint param_2)
       func_02035834(auStack_50,param_1 + 0xc,param_1 + 0x10,puVar2 + 1);
     }
     return puVar2;
-  }
+  } } }
   return (undefined4 *)0x0;
 }

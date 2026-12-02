@@ -160,7 +160,7 @@ void func_020600c4(int *param_1,int param_2,uint *param_3,int param_4)
               return;
             }
             param_1[6] = (param_1 + local_2c)[6] * 3;
-            param_1[7] = local_28 + param_1[7] * 3;
+            param_1[7] = (param_1 + local_28)[7] * 3;
             param_1[8] = local_24 + param_1[8] * 3;
             func_02002c10(param_1 + 6,param_1 + 6);
             return;

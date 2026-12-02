@@ -156,7 +156,7 @@ int func_02059e18(uint *param_1,uint param_2,uint param_3,int param_4,int param_
     uVar4 = uVar6;
   }
   if (uVar5 < param_2 && uVar4 < uVar3) {
-    iVar8 = func_02059e18(param_1,param_2 - uVar5,param_3 - uVar6,param_4 + uVar5 * 8,
+    iVar8 = func_02059e18(param_1,param_2 - uVar5,param_3 - uVar6,(uVar5 + param_4) * 8,
                          param_5 + uVar6 * 8,param_6,param_7,param_8);
     local_3c = local_3c + iVar8;
   }
