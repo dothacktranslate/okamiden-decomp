@@ -93,27 +93,27 @@ extern int func_02041758();
 void func_02039e80(int param_1,int param_2)
 
 {
-  longlong lVar1;
-  uint iVar2;
-  longlong *plVar3;
-  int *piVar4;
-  uint *puVar5;
-  int iVar6;
-  int iVar7;
-  int iVar8;
-  longlong lVar9;
-  longlong lVar10;
-  undefined8 uVar11;
-  uint local_4c;
-  uint local_48;
-  int local_44;
-  int local_30;
-  int iStack_2c;
-  int local_28;
-  int local_24;
-  int iStack_20;
-  int local_1c;
   int local_18;
+  int local_1c;
+  int iStack_20;
+  int local_24;
+  int local_28;
+  int iStack_2c;
+  int local_30;
+  int local_44;
+  uint local_48;
+  uint local_4c;
+  undefined8 uVar11;
+  longlong lVar10;
+  longlong lVar9;
+  int iVar8;
+  int iVar7;
+  int iVar6;
+  uint *puVar5;
+  int *piVar4;
+  longlong *plVar3;
+  uint iVar2;
+  longlong lVar1;
 
   iVar2 = ((unsigned int)0x00001f04);
   iVar7 = *(int *)(param_2 + param_1 * 4 + ((unsigned int)0x00001f04));
@@ -133,7 +133,7 @@ void func_02039e80(int param_1,int param_2)
   lVar1 = plVar3[2];
   *plVar3 = lVar9 + lVar1;
   lVar10 = func_0201e9b4((int)plVar3[1],*(undefined4 *)((int)plVar3 + 0xc));
-  local_48 = (uint)((ulonglong)(lVar10 + plVar3[2]) >> 0x33) - 0x1000;
+  local_48 = (uint)((ulonglong)((plVar3 + lVar10)[2]) >> 0x33) - 0x1000;
   local_44 = 0;
   *plVar3 = lVar10 + plVar3[2];
   local_4c = (uint)((ulonglong)(lVar9 + lVar1) >> 0x33) - 0x1000;

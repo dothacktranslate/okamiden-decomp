@@ -194,7 +194,7 @@ void func_02015780(uint *param_1)
     uVar3 = local_68[uVar6 - 0x10 & 0xf] ^ local_68[uVar6 - 0xe & 0xf] ^ local_68[uVar6 - 8 & 0xf] ^
             local_68[uVar6 - 3 & 0xf];
     local_68[uVar6 & 0xf] = uVar3 >> 0x1f | uVar3 << 1;
-    uVar2 = (uVar5 ^ uVar7 ^ uVar9) + ((unsigned int)0x0201577c) + uVar11 + local_68[uVar6 & 0xf] +
+    uVar2 = (uVar5 ^ uVar7 ^ uVar9) + ((unsigned int)0x0201577c) + (local_68 + uVar11)[uVar6 & 0xf] +
             (uVar4 >> 0x1b | uVar4 << 5);
     uVar3 = uVar5 >> 2 | uVar5 << 0x1e;
     uVar6 = uVar6 + 1;

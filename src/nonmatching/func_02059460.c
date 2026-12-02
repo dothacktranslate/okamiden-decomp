@@ -93,14 +93,14 @@ void func_02059460(int *param_1,undefined4 param_2,uint param_3,uint param_4,int
 {
   int iVar4;
   int iVar2;
-  int local_3c;
+  uint local_2c;
   int iVar6;
   int iVar7;
   int iVar9;
   uint uVar8;
   uint uVar3;
   uint uVar5;
-  uint local_2c;
+  int local_3c;
   int iVar1;
 
   local_2c = param_4 & 0xfffffff8;

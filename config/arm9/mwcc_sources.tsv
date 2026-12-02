@@ -653,3 +653,17 @@ src/main/func_020513c8.c	-O2 -interworking
 src/main/func_020560e4.c	-O1,p -interworking
 src/main/func_02056900.c	-O2 -interworking
 src/main/func_02057c50.c	-O2 -interworking
+src/main/func_02007270.c	-O2 -interworking
+src/main/func_0200cafc.c	-O2 -interworking
+src/main/func_02013020.c	-O2 -interworking
+src/main/func_02013cc0.c	-O1 -interworking
+src/main/func_02014460.c	-O1 -interworking
+src/main/func_02014d20.c	-O2 -interworking
+src/main/func_0202013c.c	-O2 -interworking
+src/main/func_020304e8.c	-O1 -interworking
+src/main/func_020320e8.c	-O1 -interworking
+src/main/func_02035450.c	-O1 -interworking
+src/main/func_02057274.c	-O2 -interworking
+src/main/func_02065ea8.c	-O2 -interworking
+src/main/func_02068474.c	-O2 -interworking
+src/main/func_020684bc.c	-O2 -interworking

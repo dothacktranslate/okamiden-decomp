@@ -131,8 +131,8 @@ void func_02020744(int param_1,int param_2,byte *param_3)
   int local_a8;
   int local_ac;
   int local_b0;
-  int local_b8;
   int local_b4;
+  int local_b8;
   int local_bc;
   int local_c0;
   undefined1 auStack_c4 [4];

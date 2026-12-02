@@ -137,13 +137,15 @@ void func_0205fd70(uint *param_1,int param_2,uint *param_3,int param_4)
               param_1[1] = uVar9 + uVar5 >> 2 |
                            (((int)uVar14 >> 0x1f) * 3 + (int)((ulonglong)lVar4 >> 0x20) +
                             ((int)uVar5 >> 0x1f) + (uint)CARRY4(uVar9,uVar5)) * 0x40000000;
-              *param_1 = uVar10 + uVar8 >> 2 |
+              *param_1 = (uVar8 + uVar10) >> 2 |
                          (((int)uVar11 >> 0x1f) * 3 + (int)((ulonglong)lVar3 >> 0x20) +
                           ((int)uVar8 >> 0x1f) + (uint)CARRY4(uVar10,uVar8)) * 0x40000000;
               return;
             }
             sVar1 = *(short *)(param_4 + (uVar9 * 4 + 2));
-            sVar2 = *(short *)(param_4 + (uVar5 * 4 + 2));
+            {
+                sVar2 = *(short *)(param_4 + (uVar5 * 4 + 2));
+            }
             *param_1 = (int)*(short *)(uVar5 + param_4 * 4) + *(short *)(uVar9 + param_4 * 4) * 3 >>
                        2;
             param_1[1] = (int)sVar2 + sVar1 * 3 >> 2;

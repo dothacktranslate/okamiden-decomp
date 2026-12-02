@@ -156,8 +156,8 @@ int func_020223d8(undefined4 param_1,int param_2)
   int iVar9;
   int iVar11;
   int iVar13;
-  int iVar15;
   int iVar17;
+  int iVar15;
   int iVar19;
   int iVar21;
   int iVar23;

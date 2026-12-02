@@ -96,7 +96,7 @@ extern int func_02033e40();
 extern int func_020359a4();
 
 undefined4
-func_02033e6c(undefined4 *param_1,int param_2,undefined4 *param_3,undefined4 *param_4,char param_5)
+func_02033e6c(undefined4 *param_1,int param_2,undefined4 *param_3,undefined4 *param_4,register char param_5)
 
 {
   int iVar2;
@@ -129,8 +129,8 @@ func_02033e6c(undefined4 *param_1,int param_2,undefined4 *param_3,undefined4 *pa
   undefined1 auStack_e0 [12];
   undefined1 auStack_c8 [12];
   undefined1 auStack_b0 [12];
-  int local_98;
   int local_90;
+  int local_98;
   undefined1 auStack_80 [12];
   undefined1 auStack_68 [12];
   undefined4 local_58;
@@ -190,7 +190,7 @@ func_02033e6c(undefined4 *param_1,int param_2,undefined4 *param_3,undefined4 *pa
     func_02002e50(param_1[2],auStack_110,param_1[1],auStack_14c);
   }
   local_150 = -1;
-  if (!(param_5 == '\0')) {
+  { int okm_condition = !!(!(param_5 == '\0')); if (((okm_condition) != 0)) { {
     iVar3 = 0;
     iVar2 = ((unsigned int)0x7fffffff);
     do {
@@ -206,7 +206,7 @@ func_02033e6c(undefined4 *param_1,int param_2,undefined4 *param_3,undefined4 *pa
       }
       iVar3 = iVar3 + 1;
     } while (iVar3 < 4);
-  } else {
+  } } else { {
     iVar3 = 0;
     iVar2 = ((unsigned int)0x7fffffff);
     do {
@@ -220,8 +220,8 @@ func_02033e6c(undefined4 *param_1,int param_2,undefined4 *param_3,undefined4 *pa
       }
       iVar3 = iVar3 + 1;
     } while (iVar3 < 4);
-  }
-  if (local_150 == -1) {
+  } } }
+  if (!(local_150 == -1)) {} else {
     return 0;
   }
   param_3[6] = param_1[2];

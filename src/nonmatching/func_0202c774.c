@@ -93,9 +93,9 @@ int func_0202c774(int param_1,int param_2)
 
   piVar1 = *(int **)(param_1 + 0x20);
   while( true ) {
-    if (piVar1 == (int *)(param_1 + 0x20)) {
+    { int okm_condition = !!(piVar1 == (int *)(param_1 + 0x20)); { int okm_condition_x = !!(((okm_condition) != 0)); if (okm_condition_x) { { {
       return 0;
-    }
+    } } } } }
     if (param_2 == piVar1[-4]) break;
     piVar1 = (int *)*piVar1;
   }

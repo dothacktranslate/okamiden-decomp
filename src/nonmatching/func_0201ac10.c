@@ -125,11 +125,11 @@ void func_0201ac10(undefined1 *param_1,int param_2,int param_3,undefined4 param_
       }
       pbVar2 = (byte *)(param_3 + (5 + iVar11));
       pbVar1 = (byte *)(param_2 + 5 + iVar6);
-      for (; 0 < iVar4; iVar4 = iVar4 + -1) {
+      { { if (0 < iVar4) { do { {
         uVar5 = (uint)*pbVar1 * (uint)*(uVar5 + pbVar2);
         pbVar2 = pbVar2 + -1;
         pbVar1 = pbVar1 + 1;
-      }
+      } iVar4 = iVar4 + -1; } while (0 < iVar4); } } }
       iVar7 = iVar7 + -1;
       pbVar9 = pbVar9 + -1;
       *pbVar9 = (char)uVar5 + (char)(uint)((ulonglong)((unsigned int)0xcccccccd) * (ulonglong)uVar5 >> 0x23) * -10
@@ -153,9 +153,9 @@ void func_0201ac10(undefined1 *param_1,int param_2,int param_3,undefined4 param_
     iVar6 = iVar6 + 1;
   }
   param_1[4] = (char)iVar6;
-  if (pbVar9 >= pbVar8) {
+  { if (!(pbVar9 >= pbVar8)) {} else { {
     return;
-  }
+  } } }
   if (*pbVar9 < 5) {
     return;
   }
