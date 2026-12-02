@@ -96,9 +96,9 @@ void func_0203d1f0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   int *piVar1;
   int *piVar2;
   uint uVar3;
-  int *piVar4;
-  undefined1 auStack_64 [20];
   undefined1 auStack_50 [56];
+  undefined1 auStack_64 [20];
+  int *piVar4;
   undefined4 uStack_18;
 
   if ((*(uint *)(param_1 + 0x1c) & 1) == 0) {
@@ -106,7 +106,7 @@ void func_0203d1f0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
     if ((*(uint *)(param_1 + 0x1c) & 4) != 0) {
       piVar1 = *(int **)(param_1 + 0x10);
       piVar4 = (int *)(param_1 + 0x10);
-      if (piVar1 != piVar4) {
+      if (piVar4 != piVar1) {
         do {
           piVar2 = (int *)*piVar1;
           if (piVar2 == piVar4) break;

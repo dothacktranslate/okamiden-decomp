@@ -163,9 +163,9 @@ void func_020009fc(void)
 {
   undefined4 *puVar8;
   int *piVar2;
-  uint uVar6;
   undefined4 *puVar5;
   undefined4 *puVar4;
+  uint uVar6;
   undefined4 *puVar3;
   undefined4 *puVar1;
   int iVar9;
@@ -178,13 +178,13 @@ void func_020009fc(void)
     puVar7 = (undefined4 *)*puVar1;
     piVar2 = puVar1 + 2;
     iVar9 = puVar1[1];
-    for (puVar5 = puVar7; (int)puVar5 - ((int)puVar7 + iVar9) < 0; puVar5 = puVar5 + 1) {
+    { puVar5 = puVar7; for (;;) { if (!((int)puVar5 - ((int)puVar7 + iVar9) < 0)) break; { {
       *puVar5 = *puVar4;
       puVar4 = puVar4 + 1;
-    }
+    } puVar5 = puVar5 + 1; } } }
     puVar1 = puVar1 + 3;
     puVar8 = (undefined4 *)((int)puVar5 + *piVar2);
-    { for (;;) { if (!(puVar5 < puVar8)) break; { {
+    { for (;;) { { if (!(!(puVar5 < puVar8))) {} else { break; } } { {
       *puVar5 = 0;
     } puVar5 = puVar5 + 1; } } }
     uVar6 = (uint)puVar7 & 0xffffffe0;

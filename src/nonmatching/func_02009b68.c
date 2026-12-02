@@ -99,21 +99,20 @@ void func_02009b68(ushort *param_1,ushort *param_2,uint param_3)
     return;
   }
   if (((uint)param_2 & 1) != 0) {
-    if (((uint)param_1 & 1) == 0) {
-      uVar1 = *param_1;
-    }
-    else {
+    { int okm_condition = !!(!(((uint)param_1 & 1) == 0)); if (okm_condition) { {
       uVar1 = *(ushort *)((int)param_1 + -1) >> 8;
-    }
+    } } else { {
+      uVar1 = *param_1;
+    } } }
     *(ushort *)((int)param_2 + -1) = *(ushort *)((int)param_2 + -1) & 0xff | uVar1 << 8;
     {
         param_1 = (ushort *)((int)param_1 + 1);
     }
     param_2 = (ushort *)((int)param_2 + 1);
     param_3 = param_3 - 1;
-    if (param_3 == 0) {
+    { if (!(param_3 == 0)) {} else { {
       return;
-    }
+    } } }
   }
   if ((((uint)param_2 ^ (uint)param_1) & 1) == 0) {
     puVar3 = param_2;
@@ -155,7 +154,7 @@ void func_02009b68(ushort *param_1,ushort *param_2,uint param_3)
         param_1 = puVar4;
         puVar3 = puVar6;
         if ((param_3 & 2) != 0) {
-          param_1 = puVar4 + 1;
+          param_1 = (1 + puVar4);
           puVar3 = puVar6 + 1;
           *puVar6 = *puVar4;
         }
@@ -169,7 +168,7 @@ void func_02009b68(ushort *param_1,ushort *param_2,uint param_3)
   }
   param_1 = (ushort *)((uint)param_1 & 0xfffffffe);
   uVar1 = *param_1;
-  while( true ) {
+  while(true != 0) {
     uVar2 = uVar1 >> 8;
     if (param_3 < 2) break;
     param_1 = param_1 + 1;

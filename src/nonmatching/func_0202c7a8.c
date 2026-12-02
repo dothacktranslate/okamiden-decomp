@@ -130,7 +130,7 @@ undefined4 func_0202c7a8(int param_1)
     iVar12 = ((unsigned int)0x0202ca28) + 0x42;
     do {
       iVar8 = param_1 + iVar10 * 2;
-      func_0202cad8(param_1,*(undefined2 *)(iVar8 + iVar3),*(undefined2 *)(iVar8 + iVar4));
+      func_0202cad8(param_1,*(undefined2 *)(iVar8 + iVar3),*(undefined2 *)((iVar4 + iVar8)));
       func_0202d288(param_1,*(undefined2 *)(iVar8 + iVar5),*(undefined2 *)(iVar8 + iVar12));
       iVar10 = iVar10 + -1;
     } while (-1 < iVar10);

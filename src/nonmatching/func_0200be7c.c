@@ -95,11 +95,11 @@ extern int func_0200bdf8();
 bool func_0200be7c(undefined4 *param_1,int param_2,int param_3)
 
 {
-  undefined4 *puVar1;
+  uint uVar5;
   undefined4 *puVar2;
   undefined4 *puVar3;
   uint uVar4;
-  uint uVar5;
+  undefined4 *puVar1;
   int iVar7;
   undefined4 uVar6;
   undefined4 uVar8;
@@ -122,7 +122,7 @@ bool func_0200be7c(undefined4 *param_1,int param_2,int param_3)
   }
   param_1[5] = 2;
   *param_1 = 0;
-  if (param_3 != 0) {
+  if (!(param_3 != 0)) {} else {
     param_1[3] = uVar5;
   }
   uVar6 = func_02008b6c();
@@ -131,10 +131,10 @@ bool func_0200be7c(undefined4 *param_1,int param_2,int param_3)
   } else {
     puVar3 = *(undefined4 **)(iVar7 + 8);
     puVar2 = (undefined4 *)(iVar7 + 8);
-    while (puVar1 = puVar3, puVar1 != (undefined4 *)0x0) {
+    { if (puVar1 = puVar3, puVar1 != (undefined4 *)0x0) { do {
       puVar2 = puVar1;
       puVar3 = (undefined4 *)*puVar1;
-    }
+    } while (puVar1 = puVar3, puVar1 != (undefined4 *)0x0); } }
     *puVar2 = param_1;
   }
   uVar8 = 0;

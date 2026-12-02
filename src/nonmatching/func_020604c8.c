@@ -102,11 +102,11 @@ void func_020604c8(int *param_1,uint param_2,uint *param_3,int param_4)
   int local_70;
   int local_60;
   int local_38;
-  int local_40;
+  int local_48;
   int local_30;
   int iStack_28;
   int local_50;
-  int local_48;
+  int local_40;
   int local_58;
   int local_68;
   int iVar8;
@@ -145,7 +145,9 @@ void func_020604c8(int *param_1,uint param_2,uint *param_3,int param_4)
       param_1[8] = *param_1 * param_1[4] - param_1[1] * param_1[3] >> 0xc;
       return;
     }
-    iVar6 = 0;
+    {
+        iVar6 = 0;
+    }
   }
   else if ((uVar4 & 0xc0000000) == 0) {
     iVar6 = uVar2 + 1;

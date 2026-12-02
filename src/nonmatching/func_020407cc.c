@@ -137,9 +137,9 @@ void func_020407cc(int param_1)
   undefined4 *puVar6;
   int extraout_r1;
   uint uVar7;
-  uint *puVar8;
-  int iVar9;
   uint *puVar10;
+  int iVar9;
+  uint *puVar8;
   undefined4 *puVar11;
   int local_14c;
   undefined4 local_138;

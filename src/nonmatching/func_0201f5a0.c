@@ -144,7 +144,7 @@ uint func_0201f5a0(uint param_1,uint param_2)
         if (uVar6 != 0xff) {
           uVar2 = uVar2 | 0x80000000;
           uVar5 = uVar3 >> 0x17 | 1;
-          uVar6 = uVar6 | uVar3 >> 0x17;
+          uVar6 = (uVar3 | uVar6) >> 0x17;
           goto LAB_0201f5e4;
         }
         goto LAB_0201f720;

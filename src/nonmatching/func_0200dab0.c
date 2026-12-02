@@ -92,26 +92,26 @@ int func_0200dab0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
 {
   undefined4 uStack_18;
   int iStack_20;
-  int iVar2;
   int iStack_1c;
+  int iVar2;
   int iVar1;
   undefined4 uStack_14;
   undefined4 uStack_10;
 
   iVar2 = *(int *)(param_1 + 0x34);
-  iStack_20 = *(int *)(param_1 + 8);
+  iStack_20 = *(int *)((8 + param_1));
   if (*(uint *)(*(int *)(iStack_20 + 0x20) + 8) <= (uint)(iVar2 * 8)) {
     return 0xb;
   }
   iStack_1c = *(int *)(*(int *)(iStack_20 + 0x20) + 4) + iVar2 * 8;
   uStack_10 = param_4;
   iVar1 = func_0200d2cc(&iStack_20,&uStack_18,8);
-  if (iVar1 == 0) {
+  { int okm_condition = !!(!(iVar1 == 0)); if (((okm_condition) != 0)) { {} } else { {
     *(undefined4 *)(param_1 + 0x30) = uStack_18;
     *(undefined4 *)(param_1 + 0x34) = uStack_14;
     *(int *)(param_1 + 0x38) = iVar2;
     iVar2 = func_0200dbc4(param_1,7,1);
     return iVar2;
-  }
+  } } }
   return iVar1;
 }

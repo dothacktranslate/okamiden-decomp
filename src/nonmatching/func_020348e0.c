@@ -96,11 +96,11 @@ int func_020348e0(int param_1,undefined4 param_2)
 
   piVar2 = *(int **)(param_1 + 4);
   while( true ) {
-    if (piVar2 == (int *)(param_1 + 4)) {
+    if (!(piVar2 == (int *)(param_1 + 4))) {} else {
       return 0;
     }
     iVar1 = func_02015ce0(piVar2[7],param_2);
-    { int okm_condition = !!(!(iVar1 != 0)); if (okm_condition) { break; } }
+    { int okm_condition = !!(!(iVar1 != 0)); if (okm_condition != 0) { break; } }
     piVar2 = (int *)*piVar2;
   }
   return (int)(piVar2 + -1);

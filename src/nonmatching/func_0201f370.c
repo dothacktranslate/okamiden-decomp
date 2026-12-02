@@ -87,12 +87,12 @@ extern int LZCOUNT();
 uint func_0201f370(uint param_1,uint param_2)
 
 {
-  uint uVar6;
-  int iVar5;
-  uint uVar4;
   uint uVar3;
   uint uVar2;
   uint uVar1;
+  uint uVar6;
+  int iVar5;
+  uint uVar4;
 
   if ((int)(param_1 ^ param_2) < 0) {
     param_2 = param_2 ^ 0x80000000;
@@ -145,7 +145,7 @@ uint func_0201f370(uint param_1,uint param_2)
         if (uVar6 != 0xff) {
           uVar3 = uVar3 | 0x80000000;
           uVar4 = uVar2 >> 0x17 | 1;
-          uVar6 = uVar6 | uVar2 >> 0x17;
+          uVar6 = (uVar2 | uVar6) >> 0x17;
           goto LAB_0201f5e4;
         }
         goto LAB_0201f720;
@@ -278,11 +278,10 @@ LAB_0201f5e4:
     uVar6 = param_2 >> 0x17;
     uVar3 = param_2 << 8 | 0x80000000;
     if ((uVar6 & 0xff) != 0) goto LAB_0201f3b0;
-    if (uVar4 < 0x100) {
-      uVar2 = 0;
-    }
-    else {
+    if (!(uVar4 < 0x100)) {
       uVar2 = 0x80000000;
+    } else {
+      uVar2 = 0;
     }
     uVar4 = uVar4 & 0xff;
     if ((uVar6 & 0xff) == 0) {

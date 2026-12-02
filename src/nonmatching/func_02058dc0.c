@@ -91,10 +91,10 @@ extern int func_0205ab9c();
 void func_02058dc0(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  int iVar3;
+  uint *puVar1;
   uint *puVar2;
   int iVar4;
-  uint *puVar1;
+  int iVar3;
   int iVar5;
   int iVar6;
   uint uVar7;

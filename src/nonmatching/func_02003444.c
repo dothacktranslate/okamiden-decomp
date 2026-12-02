@@ -160,7 +160,7 @@ extern int LZCOUNT();
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-void func_02003444(ushort param_1,uint param_2,int param_3)
+void func_02003444(ushort param_1,uint param_2,register int param_3)
 
 {
   unsigned short sVar1;
@@ -168,11 +168,13 @@ void func_02003444(ushort param_1,uint param_2,int param_3)
   sVar1 = (*(unsigned short *)0x020034a0);
   (*(unsigned int *)0x020034a4) = param_1;
   if (sVar1 == 0) {
-    param_1 = 0;
+    {
+        param_1 = 0;
+    }
   }
   _REG_A_DISPCNT = param_2 | _REG_A_DISPCNT & ((unsigned int)0x020034a8) | (uint)param_1 << 0x10 | param_3 << 3;
-  if ((*(unsigned short *)0x020034a4) == 0) {
+  { int okm_condition = !!(!((*(unsigned short *)0x020034a4) == 0)); if (okm_condition != 0) { {} } else { {
     (*(unsigned short *)0x020034a0) = 0;
-  }
+  } } }
   return;
 }

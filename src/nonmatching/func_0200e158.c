@@ -151,7 +151,7 @@ typedef int code();
 
 
 
-undefined4 func_0200e158(undefined4 param_1,int param_2,int *param_3,int param_4)
+undefined4 func_0200e158(undefined4 param_1,int param_2,int *param_3,register int param_4)
 
 {
   uint iVar1;
@@ -167,10 +167,10 @@ undefined4 func_0200e158(undefined4 param_1,int param_2,int *param_3,int param_4
     iVar1 = *(int *)(iVar2 + 4);
   } } }
   iVar1 = *param_3 + iVar1;
-  if ((*(int *)(iVar2 + 4) <= iVar1) && (iVar1 <= *(int *)(iVar2 + 8))) {
+  { { int okm_condition = !!(!((*(int *)(iVar2 + 4) <= iVar1) && (iVar1 <= *(int *)(iVar2 + 8)))); if (okm_condition) { {} } else { { {
     *(int *)(iVar2 + 0xc) = iVar1;
     *param_3 = iVar1;
     return 0;
-  }
+  } } } } }
   return 6;
 }

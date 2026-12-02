@@ -92,12 +92,12 @@ int func_0202c774(int param_1,int param_2)
   int *piVar1;
 
   piVar1 = *(int **)(param_1 + 0x20);
-  while( true ) {
+  { { int okm_condition_x_x = !!( true ); { int okm_condition_x_x_x = !!(!!okm_condition_x_x); if (okm_condition_x_x_x) { { { do {
     { int okm_condition = !!(piVar1 == (int *)(param_1 + 0x20)); { int okm_condition_x = !!(((okm_condition) != 0)); if (okm_condition_x) { { {
       return 0;
     } } } } }
-    if (param_2 == piVar1[-4]) break;
+    { if (!(param_2 == (*(piVar1 + (-4))))) {} else { break; } }
     piVar1 = (int *)*piVar1;
-  }
+  } while ( true ); } } } } } }
   return (int)(piVar1 + -0x46);
 }

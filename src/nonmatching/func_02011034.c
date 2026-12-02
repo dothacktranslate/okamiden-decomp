@@ -124,7 +124,9 @@ func_02011034(short *param_1,int *param_2,undefined4 param_3,undefined4 param_4,
 
   if (param_5 == (int *)0x0) {
     local_3c = 0;
-    iVar11 = 3;
+    {
+        iVar11 = 3;
+    }
     iVar7 = 5;
   }
   else {
@@ -146,14 +148,14 @@ func_02011034(short *param_1,int *param_2,undefined4 param_3,undefined4 param_4,
           { int okm_condition = !!(!(iVar15 < iVar12)); if (okm_condition) { {} } else { {
             iVar12 = iVar15;
           } } }
-          if (iVar15 > iVar9) {
+          { int okm_condition_x_x = !!(iVar15 > iVar9); if (okm_condition_x_x) { {
             iVar9 = iVar15;
-          }
+          } } }
           iVar15 = (int)psVar3[1];
           if (iVar15 < iVar14) {
             iVar14 = iVar15;
           }
-          if (iVar4 < iVar15) {
+          if (iVar15 > iVar4) {
             iVar4 = iVar15;
           }
         }
@@ -172,13 +174,12 @@ func_02011034(short *param_1,int *param_2,undefined4 param_3,undefined4 param_4,
   iVar12 = *(int *)(param_1 + 0xc);
   iVar9 = 0;
   local_28 = 0;
-  if (iVar11 == 0) {
+  { int okm_condition_x = !!(iVar11 == 0); if (okm_condition_x) { {
     iVar11 = func_02012490(iVar12,&local_28,param_3,param_4,param_2,0,*(undefined4 *)(param_1 + 2));
     if (iVar11 == 0) {
       local_28 = 0;
     }
-  }
-  else {
+  } } else { {
     if ((0 < local_3c) &&
        ((((iVar11 == 1 || (iVar11 == 3)) && (0 < iVar7)) &&
         (iVar7 = func_0201e9d4(iVar7 * local_38,local_3c), iVar7 == 0)))) {
@@ -197,7 +198,7 @@ func_02011034(short *param_1,int *param_2,undefined4 param_3,undefined4 param_4,
     if (iVar9 == 0) {
       local_28 = 0;
     }
-  }
+  } } }
   iVar11 = local_28;
   sVar5 = 0;
   sVar10 = 0;

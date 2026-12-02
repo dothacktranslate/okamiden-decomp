@@ -107,7 +107,7 @@ void func_020420d8(int param_1)
   } else if ((uVar1 = ((unsigned int)0x020421f4), *(unsigned short *)(param_1 + 0x1cc) == 0xd)) {
     *(undefined4 *)(param_1 + 0x3fc) = uVar1;
   }
-  if (*(int *)(param_1 + 0x1cc) != 0) {
+  { int okm_condition_x = !!(!(*(int *)(param_1 + 0x1cc) != 0)); if (okm_condition_x) { {} } else { {
     if (*(short *)(param_1 + 0x1cc) == 0xb) {
       { int okm_condition = !!(*(unsigned short *)(param_1 + 0xdc) == 0); if (okm_condition) { {
         if (!(*(char *)(param_1 + 0x1d0) == '\0')) {
@@ -141,7 +141,7 @@ void func_020420d8(int param_1)
       func_02041680();
     }
     return;
-  }
+  } } }
   func_02042470(param_1);
   return;
 }

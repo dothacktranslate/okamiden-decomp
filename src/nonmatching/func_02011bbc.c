@@ -169,11 +169,11 @@ void func_02011bbc(undefined4 *param_1,int *param_2,int param_3,int param_4,unde
   int iVar3;
   int iVar4;
   short *psVar5;
-  int iVar6;
+  uint uVar10;
   int iVar7;
   int iVar8;
   int *piVar14;
-  uint uVar10;
+  int iVar6;
   int iVar11;
   int iVar9;
   int iVar13;
