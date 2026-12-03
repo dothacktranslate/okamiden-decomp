@@ -122,7 +122,7 @@ void func_0202db38(int param_1,int *param_2,undefined4 param_3)
   int local_34;
   short *local_2c;
   int local_24;
-  int local_20;
+  register int local_20;
 
   func_0200656c(1);
   func_0x020e1510(*(undefined4 *)(*(int *)(*(int *)(*(unsigned int *)0x0202de28) + 0x5c) + 0x60));
@@ -269,7 +269,7 @@ void func_0202db38(int param_1,int *param_2,undefined4 param_3)
     iVar7 = 0;
     if (0 < iVar11) {
       do {
-        if (!(iVar13 < *(short *)(*(int *)(iVar10 + iVar7 * 4) + 2))) {
+        if (!(iVar13 < *(short *)(*(int *)((iVar7 + iVar10) * 4) + 2))) {
           for (iVar6 = iVar7; iVar6 < iVar11 + -1; iVar6 = iVar6 + 1) {
             *(undefined4 *)(iVar10 + iVar6 * 4) = *(undefined4 *)(iVar10 + iVar6 * 4 + 4);
           }
@@ -286,7 +286,7 @@ void func_0202db38(int param_1,int *param_2,undefined4 param_3)
       iVar7 = local_4c + 1;
       if (iVar7 < iVar11) {
         do {
-          uVar14 = *(uint *)(iVar10 + iVar7 * 4);
+          uVar14 = *(uint *)((iVar7 + iVar10) * 4);
           uVar15 = *(uint *)(iVar10 + local_4c * 4);
           if (uVar15 > uVar14) {
             *(uint *)(iVar10 + local_4c * 4) = uVar14;

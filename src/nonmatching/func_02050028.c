@@ -99,7 +99,7 @@ int func_02050028(int param_1,register int param_2,uint param_3,undefined4 param
 
   uVar2 = (param_3 >> 5) + 1;
   uVar4 = param_3;
-  { uVar3 = param_3; { if (uVar2 <= uVar3) { do { {
+  { uVar3 = param_3; { if (uVar3 >= uVar2) { do { {
     {
         uVar4 = uVar4 ^ (uVar4 >> 2) + uVar4 * 0x20 + (uint)*(byte *)(param_2 + uVar3 + -1);
     }

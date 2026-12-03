@@ -45,7 +45,8 @@ void func_0200b440(void)
   ushort uVar8;
 
   uVar3 = func_02008b6c();
-  { int okm_condition = !!(*DAT_0200b524 == 0); if (okm_condition) { {
+  { int okm_condition = !!(*DAT_0200b524 == 0); { int okm_condition_x; { int okm17_tmp_10 = (!!(!(okm_condition))
+); okm_condition_x = okm17_tmp_10; } if (okm_condition_x) { {} } else { { {
     *DAT_0200b524 = 1;
     iVar4 = 0;
     iVar6 = 0;
@@ -78,7 +79,7 @@ void func_0200b440(void)
       } while ((uVar1 & 0xf) == uVar8); } }
       iVar6 = iVar6 + 1;
     }
-  } } }
+  } } } } }
   func_02008b80(uVar3);
-  return;
+  do { return; } while (0);
 }

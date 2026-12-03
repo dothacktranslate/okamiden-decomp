@@ -90,9 +90,9 @@ extern int func_0205f0cc();
 void func_02060bb4(int param_1,int param_2,int param_3)
 
 {
-  byte bVar1;
-  int iVar2;
   uint uVar3;
+  int iVar2;
+  byte bVar1;
   int unaff_r8;
   bool bVar4;
 
@@ -102,7 +102,7 @@ void func_02060bb4(int param_1,int param_2,int param_3)
     iVar2 = *(unsigned short *)(8 + param_3);
   } } }
   if (bVar4 && iVar2 != 0) {
-    unaff_r8 = param_3 + iVar2;
+    unaff_r8 = (iVar2 + param_3);
   }
   uVar3 = 0;
   *(undefined4 *)(param_1 + 0xc) = (*(signed char *)0x02060c7c);
@@ -116,12 +116,11 @@ void func_02060bb4(int param_1,int param_2,int param_3)
     return;
   }
   do {
-    if (!(unaff_r8 != 0)) {
+    { int okm_condition_x_x = !!(!(unaff_r8 != 0)); if (((okm_condition_x_x) != 0)) { {
       iVar2 = -1;
-    }
-    else {
+    } } else { {
       iVar2 = func_0205f0cc(unaff_r8 + 4);
-    }
+    } } }
     if (-2 <= iVar2) {
       *(ushort *)((param_1 + iVar2 * 2) + 0x1a) = (ushort)0x100 | uVar3;
     }

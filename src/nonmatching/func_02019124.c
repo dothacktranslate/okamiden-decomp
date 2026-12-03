@@ -102,10 +102,10 @@ undefined4 func_02019124(int param_1,byte *param_2,undefined4 param_3)
   uint uVar11;
   ushort uVar1;
   byte *pbVar16;
-  byte *pbVar8;
+  int iVar3;
   undefined4 uVar7;
   byte *pbVar12;
-  int iVar3;
+  byte *pbVar8;
   byte *pbVar13;
   byte *pbVar15;
   byte *pbVar17;
