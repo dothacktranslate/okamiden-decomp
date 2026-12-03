@@ -103,7 +103,7 @@ void func_020092bc(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint
   }
   func_020093b8(param_1);
   if (param_5 == (code *)0x0) {
-    if (param_7 != 0) {
+    if (((! ((((! ((param_7) == (0))))) == (0))))) {
       func_0x01ff92c0(param_1,param_2,param_3,param_4 >> 2 | 0x84000000,0);
       return;
     }

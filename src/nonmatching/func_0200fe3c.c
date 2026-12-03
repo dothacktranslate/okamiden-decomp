@@ -148,10 +148,10 @@ undefined4 func_0200fe3c(int param_1,int param_2,int param_3,int param_4)
         } while (iVar3 != 0); } }
       } else {
         iVar3 = func_0200f810(param_2,0,0);
-        { if (iVar3) { do {
+        { { int okm_condition = !!(iVar3); if (okm_condition) { { do {
           func_02008be8(uVar1);
           iVar3 = func_0200f810(param_2,0,0);
-        } while (iVar3 != 0); } }
+        } while (iVar3 != 0); } } } }
       }
     }
   } } }

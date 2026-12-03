@@ -165,11 +165,11 @@ func_0203100c(undefined4 *param_1,undefined4 *param_2,undefined4 *param_3,undefi
 
 {
   undefined4 *puStack_18;
-  undefined1 auStack_30 [12];
-  undefined4 local_40;
-  undefined4 local_48;
-  int local_50;
   undefined1 auStack_60 [12];
+  undefined4 local_40;
+  undefined1 auStack_30 [12];
+  int local_50;
+  undefined4 local_48;
   undefined4 local_68;
   int local_70;
   int local_78;
@@ -195,8 +195,8 @@ func_0203100c(undefined4 *param_1,undefined4 *param_2,undefined4 *param_3,undefi
   int iVar5;
   undefined4 *puVar3;
   bool bVar1;
-  undefined1 auStack_24 [12];
   undefined4 auStack_3c [3];
+  undefined1 auStack_24 [12];
   undefined4 local_44;
   int local_4c;
   int local_54;
@@ -259,9 +259,9 @@ func_0203100c(undefined4 *param_1,undefined4 *param_2,undefined4 *param_3,undefi
     goto LAB_0203128e;
   }
   iVar2 = func_02030af8(param_1,param_2,param_3,&local_84);
-  if (!(iVar2 == 0)) {} else {
+  if (!(!(iVar2 == 0))) {
     return 0;
-  }
+  } else {}
   iVar2 = func_02030cbc(&local_84,param_4,param_6,auStack_60);
   puVar3 = param_5;
   if (iVar2 == 0) {
@@ -299,7 +299,7 @@ LAB_02031190:
   }
   iVar2 = func_02030c8c(param_1,param_2,param_3,&local_84,&local_48);
   if (iVar2 == 0) {
-    if (bVar1) {
+    if (bVar1 != 0) {
       iVar2 = 0;
       func_0x01ff9c94(auStack_3c,&local_48);
       goto LAB_0203128e;

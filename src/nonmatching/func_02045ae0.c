@@ -33,11 +33,11 @@ void func_02045ae0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   *(short *)(param_1 + 0x18) = param_8;
   *(undefined4 *)(param_1 + 0x1c) = param_9;
   *(undefined4 *)(param_1 + 0x24) = 0;
-  if (!(param_10 == 0)) {
+  { int okm_condition = !!(!(param_10 == 0)); if ((okm_condition != 0)) { {
     func_02015ad0(param_1 + 0x28,param_10,0x20,param_4,param_4);
-  } else {
+  } } else { {
     *(undefined1 *)(param_1 + 0x28) = 0;
-  }
+  } } }
   if (!((*(uint *)(param_1 + 0xc) & 1) == 0)) {
     uVar1 = func_020461e8(param_2);
     *(undefined4 *)(param_1 + 0x20) = uVar1;

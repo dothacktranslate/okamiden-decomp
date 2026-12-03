@@ -90,10 +90,10 @@ extern int func_02008b80();
 void func_0200eeac(short *param_1)
 
 {
+  int iVar4;
+  int iVar3;
   short sVar1;
   ushort *puVar2;
-  int iVar3;
-  int iVar4;
 
   iVar3 = ((unsigned int)0x0200ef90);
   if (param_1 != (short *)0x0) {
@@ -120,7 +120,7 @@ void func_0200eeac(short *param_1)
     }
     puVar2 = ((unsigned int)0x04000280);
     iVar4 = (int)param_1[3];
-    if (!(iVar4 == 0)) {
+    { int okm_condition = !!(!(iVar4 == 0)); if (okm_condition) { {
       (*(unsigned int *)0x04000280) = 0;
       puVar2[8] = 0;
       puVar2[9] = 0x1000;
@@ -133,11 +133,11 @@ void func_0200eeac(short *param_1)
       do {
       } while ((*puVar2 & 0x8000) != 0);
       *(undefined4 *)(iVar3 + 0x30) = (*(unsigned int *)0x040002a0);
-    } else {
+    } } else { {
       *(undefined4 *)(iVar3 + 0x28) = 0;
       *(undefined4 *)(iVar3 + 0x2c) = 0;
       *(undefined4 *)(iVar3 + 0x30) = 0;
-    }
+    } } }
     func_02008b80();
     *(undefined2 *)(iVar3 + 0x34) = 1;
     return;

@@ -205,13 +205,13 @@ func_020342f4(undefined4 *param_1,int param_2,int param_3,undefined4 *param_4,un
     iVar6 = ((unsigned int)0x020345bc);
     do {
       iVar2 = func_02033e40(auStack_128,auStack_11c,aiStack_104 + iVar1 * 0xf,&local_110);
-      { if (!((iVar2 != 0) && (iVar2 = func_02002ea8(auStack_128,&local_110), iVar2 < iVar6))) {} else { {
+      { { int okm_condition_x = !!(!(!((iVar2 != 0) && (iVar2 = func_02002ea8(auStack_128,&local_110), iVar2 < iVar6)))); if (okm_condition_x) { { {
         *param_4 = local_110;
         param_4[1] = local_10c;
         param_4[2] = local_108;
         iVar6 = iVar2;
         local_178 = iVar1;
-      } } }
+      } } } else { {} } } }
       iVar1 = iVar1 + 1;
     } while (iVar1 < 4);
   }
