@@ -94,14 +94,14 @@ void func_02002b30(int *param_1,int *param_2,uint *param_3)
   uint uVar9;
   uint uVar15;
   longlong lVar6;
-  uint uVar12;
+  uint uVar10;
   uint uVar7;
   uint uVar8;
   uint uVar11;
   longlong lVar4;
   uint uVar13;
   uint uVar14;
-  uint uVar10;
+  uint uVar12;
 
   {
       lVar1 = (longlong)param_1[1] * (longlong)param_2[2];

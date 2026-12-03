@@ -736,3 +736,9 @@ src/main/func_02064354.c	-O1 -interworking
 src/main/func_020651fc.c	-O2 -interworking
 src/main/func_020656b0.c	-O1 -interworking
 src/main/func_02065b10.c	-O2 -interworking
+src/main/func_02006358.c	-O2 -interworking
+src/main/func_02043a98.c	-O2 -interworking
+src/main/func_02043f50.c	-O2 -interworking
+src/main/func_0204479c.c	-O2 -interworking
+src/main/func_02045a10.c	-O2 -interworking
+src/main/func_02069438.c	-O1 -interworking

@@ -94,11 +94,11 @@ undefined4 func_0205e67c(int *param_1,int *param_2)
 
 {
   uint uVar1;
-  longlong lVar2;
-  longlong lVar3;
-  undefined4 uVar5;
   uint iVar4;
+  longlong lVar3;
+  longlong lVar2;
   ulonglong uVar6;
+  undefined4 uVar5;
   undefined4 local_28;
   undefined4 local_3c;
   int local_2c;
@@ -109,7 +109,9 @@ undefined4 func_0205e67c(int *param_1,int *param_2)
   undefined4 local_40;
   uint local_20;
 
-  local_40 = 0;
+  {
+      local_40 = 0;
+  }
   {
       local_3c = 0;
   }

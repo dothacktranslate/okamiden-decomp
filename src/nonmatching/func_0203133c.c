@@ -97,12 +97,12 @@ void func_0203133c(short *param_1,int param_2)
 {
   undefined1 auStack_20 [12];
   int local_24;
-  undefined8 uVar7;
-  bool bVar6;
+  int iVar4;
   int iVar1;
+  bool bVar6;
   int iVar2;
   int iVar3;
-  int iVar4;
+  undefined8 uVar7;
   int iVar5;
 
   if (*(int *)(param_1 + 8) != 0) {

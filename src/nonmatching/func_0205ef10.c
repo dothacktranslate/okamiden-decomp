@@ -151,7 +151,7 @@ int func_0205ef10(int param_1,int *param_2)
           bVar1 = *pbVar5;
           uVar8 = (uint)pbVar4[(uint)pbVar5[((uint)param_2[iVar6] >> uVar2 & 1) + 1] * 4];
           pbVar5 = pbVar4 + (uint)pbVar5[((uint)param_2[iVar6] >> uVar2 & 1) + 1] * 4;
-        } while (uVar8 < bVar1);
+        } while (bVar1 > uVar8);
       }
       uVar2 = (uint)pbVar5[3];
       if (!((param_1 == 0) || (uVar3 <= uVar2))) {

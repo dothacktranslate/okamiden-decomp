@@ -100,7 +100,7 @@ void func_02009930(undefined4 *param_1,undefined4 *param_2,uint param_3)
 
   iVar9 = (int)param_2 + param_3;
   iVar10 = (int)param_2 + (param_3 & 0xffffffe0);
-  for (; (int)param_2 < iVar10; param_2 = param_2 + 8) {
+  { for (;;) { if (!((int)param_2 < iVar10)) break; { {
     uVar2 = param_1[1];
     uVar1 = *param_1;
     uVar3 = param_1[2];
@@ -118,11 +118,11 @@ void func_02009930(undefined4 *param_1,undefined4 *param_2,uint param_3)
     param_2[5] = uVar6;
     param_2[6] = uVar7;
     param_2[7] = uVar8;
-  }
-  for (; (int)param_2 < iVar9; param_2 = param_2 + 1) {
+  } param_2 = param_2 + 8; } } }
+  { for (;;) { if (!((int)param_2 < iVar9)) break; { {
     uVar1 = *param_1;
     param_1 = param_1 + 1;
     *param_2 = uVar1;
-  }
+  } param_2 = param_2 + 1; } } }
   return;
 }

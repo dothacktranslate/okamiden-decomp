@@ -112,7 +112,7 @@ short func_02002fdc(int param_1,int param_2)
       sVar3 = 1;
     }
   }
-  else if (param_1 < param_2) {
+  else if ((! ((param_1) >= (param_2)))) {
     sVar2 = 0;
     param_1 = param_2;
     iVar4 = param_1;
@@ -151,9 +151,9 @@ short func_02002fdc(int param_1,int param_2)
       }
     }
     else {
-      if (param_2 <= 0) {
+      { int okm_condition_x = !!(param_2 <= 0); if (okm_condition_x) { {
         return -0x4000;
-      }
+      } } }
       if (param_2 < iVar4) {
         sVar2 = -0x4000;
         param_1 = iVar4;

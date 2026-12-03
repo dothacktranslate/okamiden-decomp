@@ -98,17 +98,19 @@ undefined4 func_020531f8(undefined4 param_1,undefined4 param_2,undefined4 param_
   int iVar2;
 
   func_02047928(param_1,1,5,param_4,param_4);
-  iVar1 = func_020466e4(param_1,1);
+  {
+      iVar1 = func_020466e4(param_1,1);
+  }
   iVar2 = func_02047aa8(param_1,2,iVar1);
-  if ((1 <= iVar2) && (iVar2 <= iVar1)) {
+  { { int okm_condition = !!(!((1 <= iVar2) && (iVar2 <= iVar1))); if (((okm_condition) != 0)) { {} } else { { {
     func_02046b84(param_1,1,iVar2);
     { { if (iVar1 > iVar2) { do { {
       func_02046b84(param_1,1,iVar2 + 1);
       func_02046e2c(param_1,1,iVar2);
-    } iVar2 = iVar2 + 1; } while (iVar2 < iVar1); } } }
+    } iVar2 = (1 + iVar2); } while (iVar2 < iVar1); } } }
     func_02046830(param_1);
     func_02046e2c(param_1,1,iVar1);
     return 1;
-  }
+  } } } } }
   return 0;
 }

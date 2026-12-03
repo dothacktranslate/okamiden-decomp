@@ -2937,3 +2937,27 @@ src/main/func_020656b0.c:
 src/main/func_02065b10.c:
     complete
     .text       start:0x02065b10 end:0x02065b30
+
+src/main/func_02006358.c:
+    complete
+    .text       start:0x02006358 end:0x02006370
+
+src/main/func_02043a98.c:
+    complete
+    .text       start:0x02043a98 end:0x02043ac4
+
+src/main/func_02043f50.c:
+    complete
+    .text       start:0x02043f50 end:0x02043f7c
+
+src/main/func_0204479c.c:
+    complete
+    .text       start:0x0204479c end:0x020447c8
+
+src/main/func_02045a10.c:
+    complete
+    .text       start:0x02045a10 end:0x02045a3c
+
+src/main/func_02069438.c:
+    complete
+    .text       start:0x02069438 end:0x02069444

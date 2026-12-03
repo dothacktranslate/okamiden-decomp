@@ -91,16 +91,16 @@ extern int func_02041758();
 void func_0203eca4(int param_1,short *param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  undefined4 *puVar1;
-  int iVar2;
-  int iVar3;
-  short local_48 [14];
-  undefined4 local_2c;
-  undefined4 local_28;
-  undefined4 local_24;
-  undefined4 local_20;
-  undefined4 local_1c;
   undefined4 uStack_18;
+  undefined4 local_20;
+  undefined4 local_24;
+  undefined4 local_28;
+  undefined4 local_2c;
+  short local_48 [14];
+  undefined4 local_1c;
+  int iVar3;
+  int iVar2;
+  undefined4 *puVar1;
 
   iVar3 = 0;
   *(undefined1 *)(param_1 + 0x9c) = 0;
@@ -113,7 +113,7 @@ void func_0203eca4(int param_1,short *param_2,undefined4 param_3,undefined4 para
   local_1c = 0;
   local_2c = *(undefined4 *)(param_1 + 0x44);
   local_28 = *(undefined4 *)(param_1 + 0x40);
-  if (param_2 != (short *)0x0) {
+  { { int okm_condition = !!(!(param_2 != (short *)0x0)); if (((okm_condition) != 0)) { {} } else { { {
     *(undefined1 *)(param_1 + 0x9c) = 1;
     local_48[2] = *param_2;
     local_48[0] = local_48[2];
@@ -136,6 +136,6 @@ void func_0203eca4(int param_1,short *param_2,undefined4 param_3,undefined4 para
       *(undefined4 *)(iVar2 + 0x70) = puVar1[1];
       *(undefined4 *)(iVar2 + 0x74) = puVar1[2];
     } while (iVar3 < 4);
-  }
+  } } } } }
   return;
 }
