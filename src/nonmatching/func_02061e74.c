@@ -109,7 +109,7 @@ void func_02061e74(uint *param_1,uint *param_2,int param_3,uint param_4)
   uVar10 = (uint)bVar1;
   bVar2 = *(byte *)(param_3 + 2);
   uVar7 = (uint)bVar2;
-  if ((param_4 & 4) == 0) {
+  { int okm_condition_x = !!((param_4 & 4) == 0); if (okm_condition_x) { {
     uVar13 = *param_2;
     uVar12 = param_2[1];
     uVar11 = param_2[2];
@@ -147,16 +147,16 @@ void func_02061e74(uint *param_1,uint *param_2,int param_3,uint param_4)
     *(uint *)(((unsigned int)0x02062084) + iVar9) = (uint)lVar3 >> 0xc | (int)((ulonglong)lVar3 >> 0x20) << 0x14;
     func_020098b4(iVar5 + iVar14,param_1 + 4,0x18,iVar9,param_4);
     return;
-  }
+  } } }
   *param_1 = *param_1 | 1;
   iVar5 = ((unsigned int)0x02062070);
   iVar8 = *piVar4;
-  if ((*(uint *)(iVar8 + (uint)(bVar2 >> 5) * 4 + 0xc4) & 1 << (uVar7 & 0x1f)) != 0) {
+  { int okm_condition = !!(!((*(uint *)(iVar8 + (uint)(bVar2 >> 5) * 4 + 0xc4) & 1 << (uVar7 & 0x1f)) != 0)); if (((okm_condition) != 0)) { {} } else { {
     *(uint *)(iVar8 + 0xc4 + (uint)(bVar1 >> 5) * 4) =
          *(uint *)(iVar8 + 0xc4 + (uint)(bVar1 >> 5) * 4) | 1 << (uVar10 & 0x1f);
     *param_1 = *param_1 | 0x18;
     return;
-  }
+  } } }
   func_020098b4(((unsigned int)0x02062070) + uVar7 * 0x18,uVar10 * 0x18 + ((unsigned int)0x02062070),0x18,iVar8,param_4);
   func_020098b4((iVar5 + uVar7) * 0x18,param_1 + 4,0x18);
   return;

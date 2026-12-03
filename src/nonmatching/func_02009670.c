@@ -91,11 +91,11 @@ extern int func_0x01ff92c0();
 void func_02009670(void)
 
 {
-  int iVar1;
-  int iVar2;
   undefined4 in_r3;
   int iVar3;
   uint uVar4;
+  int iVar1;
+  int iVar2;
 
   iVar1 = ((unsigned int)0x02009714);
   uVar4 = *(uint *)(((unsigned int)0x02009714) + 0xc);
@@ -109,12 +109,12 @@ void func_02009670(void)
   iVar2 = *(int *)(((unsigned int)0x02009714) + 0xc) - uVar4;
   *(int *)(((unsigned int)0x02009714) + 0xc) = iVar2;
   *(uint *)(iVar1 + 8) = iVar3 + uVar4;
-  if (iVar2 == 0) {
+  { int okm_condition = !!(iVar2 == 0); if (okm_condition) { {
     func_02006484(*(undefined4 *)(iVar1 + 4),((unsigned int)0x02009718),0,in_r3,in_r3);
     func_0x01ff92c0(*(undefined4 *)(iVar1 + 4),iVar3,((unsigned int)0x0200971c),uVar4 >> 2 | 0xc4400000,0);
     func_0200659c(0x200000);
     return;
-  }
+  } } }
   func_0x01ff92c0(*(undefined4 *)(iVar1 + 4),iVar3,((unsigned int)0x0200971c),((unsigned int)0x02009720) | uVar4 >> 2,0);
   func_0200659c(0x200000);
   return;

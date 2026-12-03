@@ -124,7 +124,7 @@ LAB_020573e0:
   uVar1 = (param_2 & 0x3ffff) >> 2;
   iVar7 = iVar7 + 0x500;
   uVar5 = uVar6 & 0xffff;
-  puVar8 = (ushort *)(iVar7 + uVar1 * 2);
+  puVar8 = (ushort *)((uVar1 + iVar7) * 2);
   do {
     if ((ushort *)(iVar7 + uVar5 * 2) < puVar8) {
       bVar4 = true;

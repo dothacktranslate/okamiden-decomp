@@ -87,14 +87,14 @@ extern int LZCOUNT();
 void func_0205fc1c(int *param_1,uint param_2,uint *param_3,int param_4)
 
 {
-  uint uVar1;
-  int iVar2;
-  uint uVar3;
   int iVar4;
-  int iVar5;
   int *piVar6;
-  int iVar7;
   uint uVar8;
+  uint uVar1;
+  uint uVar3;
+  int iVar2;
+  int iVar7;
+  int iVar5;
 
   uVar8 = (int)param_2 >> 0xc;
   piVar6 = (int *)(param_4 + param_3[1]);

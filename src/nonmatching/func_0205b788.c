@@ -91,10 +91,10 @@ undefined4 func_0205b788(int param_1,int param_2)
 
 {
   uint uVar1;
-  int iVar2;
   int iVar3;
   uint uVar4;
   undefined4 uVar5;
+  int iVar2;
 
   iVar2 = param_2;
   if (param_1 != 0) {

@@ -3401,3 +3401,15 @@ src/main/func_0204201c.c:
 src/main/func_0204fd18.c:
     complete
     .text       start:0x0204fd18 end:0x0204fd54
+
+src/main/func_0201ab0c.c:
+    complete
+    .text       start:0x0201ab0c end:0x0201ab4c
+
+src/main/func_02043f20.c:
+    complete
+    .text       start:0x02043f20 end:0x02043f50
+
+src/main/func_02068b50.c:
+    complete
+    .text       start:0x02068b50 end:0x02068b80
