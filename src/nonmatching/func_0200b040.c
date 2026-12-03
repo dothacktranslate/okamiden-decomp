@@ -98,7 +98,7 @@ void func_0200b040(int param_1,int param_2,int param_3)
   int iVar5;
 
   func_0200a734();
-  iVar4 = param_1 + param_2 * 8;
+  iVar4 = (param_2 + param_1) * 8;
   iVar3 = *(int *)(iVar4 + 0x18);
   if (iVar3 != 0) {
     if (param_3 == iVar3) {

@@ -108,12 +108,11 @@ byte * func_02051ad4(undefined4 param_1,byte *param_2,undefined1 *param_3)
   if (5 < (uint)((int)pbVar7 - (int)param_2)) {
     func_02047714(param_1,((unsigned int)0x02051c1c));
   }
-  if (*pbVar7 < 0x80) {
-    uVar4 = *(ushort *)(puVar1 + (uint)*pbVar7 * 2) & 8;
-  }
-  else {
+  { { int okm_condition = !!(!(*pbVar7 < 0x80)); if (okm_condition) { { {
     uVar4 = 0;
-  }
+  } } } else { { {
+    uVar4 = *(ushort *)(puVar1 + (uint)*pbVar7 * 2) & 8;
+  } } } } }
   if (uVar4 != 0) {
     pbVar7 = pbVar7 + 1;
   }
@@ -123,7 +122,7 @@ byte * func_02051ad4(undefined4 param_1,byte *param_2,undefined1 *param_3)
   else {
     uVar4 = 0;
   }
-  if (uVar4 != 0) {
+  if (!(uVar4 != 0)) {} else {
     pbVar7 = pbVar7 + 1;
   }
   if (*pbVar7 == 0x2e) {

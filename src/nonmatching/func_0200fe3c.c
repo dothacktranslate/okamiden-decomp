@@ -99,7 +99,33 @@ undefined4 func_0200fe3c(int param_1,int param_2,int param_3,int param_4)
   undefined4 uVar1;
 
   uVar1 = ((unsigned int)0x02010028);
-  if (0 == param_1) {
+  { if (!(0 == param_1)) { if (param_1 == 1) {
+    if ((param_3 == 0) && ((uint)((*(unsigned int *)0x0201002c) - *(int *)(((unsigned int)0x02010030) + 4)) < 8)) {
+      return 0;
+    }
+    if (param_2 != 0) {
+      if (!(param_4 == 0)) {
+        iVar3 = func_0200f874(param_2);
+        { if (iVar3 != 0) { do {
+          func_02008be8(uVar1);
+          iVar3 = func_0200f874(param_2);
+        } while (iVar3 != 0); } }
+      } else {
+        iVar3 = func_0200f810(param_2,0,0,0,0);
+        for (;;) { if (!(iVar3 != 0)) break; {
+          func_02008be8(uVar1);
+          iVar3 = func_0200f810(param_2,0,0);
+        } }
+      }
+    }
+    iVar3 = ((unsigned int)0x02010030);
+    (*(unsigned int *)0x02010034) = (*(unsigned int *)0x02010034) | 1;
+    iVar4 = func_0200fa00(*(undefined4 *)(iVar3 + 0x14));
+    for (;;) { if (!(iVar4 != 0)) break; {
+      func_02008be8(uVar1);
+      iVar4 = func_0200fa00(*(undefined4 *)(iVar3 + 0x14));
+    } }
+  } } else { {
     iVar3 = func_0200fa00(0);
     for (;;) { if (!(iVar3 != 0)) break; {
       func_02008be8(uVar1);
@@ -128,33 +154,6 @@ undefined4 func_0200fe3c(int param_1,int param_2,int param_3,int param_4)
         } while (iVar3 != 0); } }
       }
     }
-  }
-  else if (param_1 == 1) {
-    if ((param_3 == 0) && ((uint)((*(unsigned int *)0x0201002c) - *(int *)(((unsigned int)0x02010030) + 4)) < 8)) {
-      return 0;
-    }
-    if (param_2 != 0) {
-      if (!(param_4 == 0)) {
-        iVar3 = func_0200f874(param_2);
-        { if (iVar3 != 0) { do {
-          func_02008be8(uVar1);
-          iVar3 = func_0200f874(param_2);
-        } while (iVar3 != 0); } }
-      } else {
-        iVar3 = func_0200f810(param_2,0,0,0,0);
-        for (;;) { if (!(iVar3 != 0)) break; {
-          func_02008be8(uVar1);
-          iVar3 = func_0200f810(param_2,0,0);
-        } }
-      }
-    }
-    iVar3 = ((unsigned int)0x02010030);
-    (*(unsigned int *)0x02010034) = (*(unsigned int *)0x02010034) | 1;
-    iVar4 = func_0200fa00(*(undefined4 *)(iVar3 + 0x14));
-    for (;;) { if (!(iVar4 != 0)) break; {
-      func_02008be8(uVar1);
-      iVar4 = func_0200fa00(*(undefined4 *)(iVar3 + 0x14));
-    } }
-  }
+  } } }
   return 1;
 }

@@ -95,20 +95,20 @@ void func_0204c54c(int param_1,int param_2)
 
   if (*(char *)(param_1 + 6) == '\0') {
     iVar1 = func_0204c150(param_1,param_2 + -8,0xffffffff);
-    if (iVar1 != 0) {
+    { if (!(iVar1 != 0)) {} else { {
       return;
-    }
+    } } }
   }
   else {
     *(undefined1 *)(param_1 + 6) = 0;
-    if (!(*(char *)(*(unsigned char *)(*(undefined4 **)(param_1 + 0x14))[1] + 6) == '\0')) {
+    { int okm_condition = !!(!(*(char *)(*(unsigned char *)(*(undefined4 **)(param_1 + 0x14))[1] + 6) == '\0')); if (((okm_condition) != 0)) { {
       iVar1 = func_0204c408(param_1);
       if (iVar1 != 0) {
         *(undefined4 *)(param_1 + 8) = *(undefined4 *)(*(int *)(param_1 + 0x14) + 8);
       }
-    } else {
+    } } else { {
       *(undefined4 *)(param_1 + 0xc) = **(undefined4 **)(param_1 + 0x14);
-    }
+    } } }
   }
   iVar1 = *(int *)(param_1 + 0x14) - *(int *)(param_1 + 0x28);
   func_02054f40(param_1,(int)((longlong)((unsigned int)0x2aaaaaab) * (longlong)iVar1 >> 0x22) - (iVar1 >> 0x1f));

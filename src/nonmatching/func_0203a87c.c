@@ -184,7 +184,9 @@ void func_0203a87c(undefined4 param_1,undefined4 param_2,uint *param_3,undefined
   undefined1 auStack_5c [64];
   undefined4 *puStack_1c;
 
-  puStack_1c = param_4;
+  {
+      puStack_1c = param_4;
+  }
   if (param_4 != (undefined4 *)0x0) {
     func_02001c28(auStack_5c);
     func_02001dbc(auStack_5c,*param_4,param_4[1],param_4[2]);
@@ -194,14 +196,14 @@ void func_0203a87c(undefined4 param_1,undefined4 param_2,uint *param_3,undefined
   }
   uVar4 = (*(unsigned int *)0x0203a960);
   bVar6 = (uVar4 & 1) == 0;
-  if (bVar6) {
+  { int okm_condition_x = !!(bVar6); if (okm_condition_x) { {
     uVar4 = uVar4 | 1;
-  }
+  } } }
   local_6c = 0xffffffff;
   local_68 = 0x80000000;
-  if (bVar6) {
+  { { int okm_condition = !!(!(bVar6)); if (okm_condition) { {} } else { { {
     (*(unsigned int *)0x0203a960) = uVar4;
-  }
+  } } } } }
   puVar2 = ((unsigned int)0x0203a964);
   puVar1 = ((unsigned int)0x0203a960);
   local_74 = 0;

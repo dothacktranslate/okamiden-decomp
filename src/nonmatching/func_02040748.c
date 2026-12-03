@@ -100,7 +100,7 @@ undefined4 func_02040748(int param_1,undefined4 param_2,undefined4 param_3,undef
   if ((*(uint *)(param_1 + 0xc) & 0x40000000) != 0) {
     return 1;
   }
-  if (*(int *)(param_1 + 0x30) == 0) {
+  if (!(*(int *)(param_1 + 0x30) == 0)) {} else {
     uVar2 = (*(unsigned int *)0x020407c4);
     iVar1 = func_02036edc(uVar2,param_1 + 0xe6,param_3,param_4,param_4);
     if (iVar1 != 0) {
@@ -108,7 +108,7 @@ undefined4 func_02040748(int param_1,undefined4 param_2,undefined4 param_3,undef
       *(undefined4 *)(param_1 + 0x30) = uVar2;
     }
   }
-  if (*(int *)(param_1 + 0x30) != 0) {
+  { int okm_condition = !!(!(*(int *)(param_1 + 0x30) != 0)); if (((okm_condition) != 0)) { {} } else { {
     func_020426cc(param_1 + 0x30,param_1 + ((unsigned int)0x00000106));
     func_02042650(param_1 + 0x58,*(undefined4 *)(param_1 + 0x34),*(undefined4 *)(param_1 + 0x38),
                  *(undefined4 *)(param_1 + 0x3c));
@@ -117,6 +117,6 @@ undefined4 func_02040748(int param_1,undefined4 param_2,undefined4 param_3,undef
       *(uint *)(param_1 + 0xc) = *(uint *)(param_1 + 0xc) | 0x40000000;
       return 1;
     }
-  }
+  } } }
   return 0;
 }

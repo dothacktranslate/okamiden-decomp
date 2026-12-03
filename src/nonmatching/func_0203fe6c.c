@@ -124,10 +124,10 @@ void func_0203fe6c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   undefined4 local_68;
   int local_64;
   int local_60;
-  undefined4 local_5c;
+  uint local_24 [3];
   ushort local_58 [8];
   int local_48 [9];
-  uint local_24 [3];
+  undefined4 local_5c;
   undefined4 uStack_18;
 
   iVar3 = (*(unsigned int *)0x0204016c);

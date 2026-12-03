@@ -94,13 +94,13 @@ extern int func_02044b5c();
 void func_02023354(undefined4 param_1,uint param_2,uint param_3)
 
 {
-  ushort uVar1;
   ushort uVar3;
   uint uVar5;
   int local_18;
   ushort uVar2;
   ushort *puVar4;
   int iVar6;
+  ushort uVar1;
 
   puVar4 = (ushort *)func_02044b5c(param_1,3);
   uVar1 = *puVar4;
@@ -117,9 +117,9 @@ void func_02023354(undefined4 param_1,uint param_2,uint param_3)
           if (param_2 != 0) {
             uVar3 = uVar3 + (short)(param_2 >> 5);
           }
-          if (param_3 != 0) {
+          { int okm_condition = !!(param_3); { int okm_condition_x = !!(okm_condition != 0); if (okm_condition_x) { { {
             uVar5 = uVar5 + (param_3 >> 5) & 0xffff;
-          }
+          } } } } }
           iVar6 = iVar6 + 1;
           *puVar4 = uVar3 & (ushort)((unsigned int)0x00000fff) | (ushort)(uVar5 << 0xc);
           puVar4 = puVar4 + 1;
