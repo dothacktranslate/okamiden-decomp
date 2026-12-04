@@ -856,3 +856,4 @@ src/main/func_0201ab0c.c	-O2 -interworking
 src/main/func_02043f20.c	-O1 -interworking
 src/main/func_02068b50.c	-O2 -interworking
 src/main/func_02049624.c	-O1 -interworking
+src/main/func_02003aa8.c	-O2 -interworking

@@ -87,7 +87,7 @@ extern int LZCOUNT();
 extern int func_0200986c();
 extern int func_0205f0cc();
 
-void func_020611b4(int param_1,int param_2,int param_3)
+void func_020611b4(register int param_1,int param_2,int param_3)
 
 {
   byte bVar1;
@@ -117,12 +117,7 @@ void func_020611b4(int param_1,int param_2,int param_3)
     return;
   }
   do {
-    if (unaff_r8 == 0) {
-      iVar2 = -1;
-    }
-    else {
-      iVar2 = func_0205f0cc(unaff_r8 + 4);
-    }
+    { int okm_condition = !!(!(unaff_r8 == 0)); if (okm_condition) { { iVar2 = func_0205f0cc(unaff_r8 + 4); } } else { { iVar2 = -1; } } }
     if (-2 <= iVar2) {
       *(ushort *)((param_1 + iVar2 * 2) + 0x1a) = (ushort)0x100 | uVar3;
     }

@@ -102,8 +102,8 @@ undefined4 func_02000f6c(uint *param_1,uint *param_2,undefined4 param_3,undefine
   uint uStack_64;
   uint uVar12;
   longlong lVar4;
-  uint uVar13;
   uint uVar17;
+  uint uVar13;
   int iStack_60;
   int iVar1;
   uint uVar9;

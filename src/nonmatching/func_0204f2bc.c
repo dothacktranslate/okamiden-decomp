@@ -100,8 +100,8 @@ extern int func_0204f2b8();
 undefined4 func_0204f2bc(undefined4 param_1)
 
 {
-  int iVar1;
   int iVar2;
+  int iVar1;
   int iVar3;
 
   func_020477f0(param_1,((unsigned int)0x0204f44c));
@@ -114,8 +114,8 @@ undefined4 func_0204f2bc(undefined4 param_1)
   func_02046bc4(param_1,0,4);
   iVar1 = ((unsigned int)0x0204f468);
   iVar2 = *(int *)(((unsigned int)0x0204f464) + 4);
-  for (;;) { if (!(iVar2 != 0)) break; {
-    func_020469a8(param_1,*(undefined4 *)(iVar3 + iVar1 * 4),0);
+  for (;;) { { if (!(!(iVar2 != 0))) {} else { break; } } {
+    func_020469a8(param_1,*(undefined4 *)((iVar1 + iVar3) * 4),0);
     func_02046e2c(param_1,0xfffffffe,1 + iVar3);
     iVar3 = iVar3 + 1;
     iVar2 = *(int *)(iVar1 + iVar3 * 4);
