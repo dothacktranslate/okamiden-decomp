@@ -101,16 +101,16 @@ undefined4 * func_020647b0(int *param_1,int param_2,int param_3)
   if (*param_1 != 0) {
     func_0206445c(param_1);
   }
-  if (*(uint *)(iVar3 + 0x18) <= (uint)*(ushort *)(iVar3 + 8)) {
+  { { int okm_condition = !!(!(*(uint *)(iVar3 + 0x18) <= (uint)*(ushort *)(iVar3 + 8))); if (((okm_condition) != 0)) { {} } else { { {
     iVar1 = func_02056370(iVar3,0);
-    if (iVar1 == 0) {
+    if (((iVar1 == 0) != 0)) {
       return (undefined4 *)0x0;
     }
     if (param_3 < (int)(uint)*(byte *)(iVar1 + 0x3d)) {
       return (undefined4 *)0x0;
     }
     func_02064a64(iVar1);
-  }
+  } } } } }
   puVar2 = (undefined4 *)func_02064a9c(param_3);
   if (puVar2 != (undefined4 *)0x0) {
     func_020649c0(iVar3,puVar2);

@@ -141,7 +141,7 @@ void func_0205fc1c(int *param_1,uint param_2,uint *param_3,int param_4)
       uVar8 = (uVar8 & 3) + (uVar8 >> 2);
     }
     else {
-      if (uVar8 < uVar1) {
+      if (uVar1 > uVar8) {
         uVar8 = uVar8 >> 1;
         param_2 = param_2 & ((unsigned int)0x1fff0000) >> 0x10;
         iVar5 = 2;

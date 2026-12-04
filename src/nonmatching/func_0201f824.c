@@ -87,14 +87,14 @@ extern int LZCOUNT();
 uint func_0201f824(uint param_1,uint param_2)
 
 {
-  longlong lVar1;
-  uint uVar2;
-  uint uVar3;
-  uint uVar4;
-  uint uVar5;
-  int iVar6;
-  int iVar7;
   uint uVar8;
+  int iVar7;
+  int iVar6;
+  uint uVar5;
+  uint uVar4;
+  uint uVar3;
+  uint uVar2;
+  longlong lVar1;
 
   {
       uVar4 = param_1 >> 0x17 & 0xff;
@@ -172,7 +172,7 @@ LAB_0201fa44:
       param_2 = param_2 | 0x800000;
     }
   }
-  if (uVar3 < uVar8) {
+  if (uVar8 > uVar3) {
     uVar3 = uVar3 << 1;
     uVar4 = uVar4 - 1;
   }

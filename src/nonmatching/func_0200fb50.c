@@ -193,11 +193,11 @@ void func_0200fb50(ushort param_1,ushort param_2,ushort param_3)
   undefined4 uVar9;
   undefined4 uVar10;
   int iVar14;
-  uint uVar12;
+  ushort uVar16;
   int iVar11;
   uint uVar6;
   uint uVar15;
-  ushort uVar16;
+  uint uVar12;
   ushort uVar17;
   int local_2c;
   int local_28;

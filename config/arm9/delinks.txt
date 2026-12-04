@@ -3413,3 +3413,7 @@ src/main/func_02043f20.c:
 src/main/func_02068b50.c:
     complete
     .text       start:0x02068b50 end:0x02068b80
+
+src/main/func_02049624.c:
+    complete
+    .text       start:0x02049624 end:0x02049650

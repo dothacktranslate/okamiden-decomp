@@ -26,9 +26,9 @@ void func_02045238(int param_1,int param_2,int *param_3)
   bool bVar3;
 
   iVar1 = *(int *)(param_2 + 0x1c);
-  if (0 < iVar1) {
+  { int okm_condition = !!(0 < iVar1); if (okm_condition) { {
     iVar1 = *(int *)(param_2 + 0x20);
-  }
+  } } }
   if (0 < iVar1) {
     iVar1 = (int)*(short *)(param_2 + 0x26);
   }
@@ -38,10 +38,11 @@ void func_02045238(int param_1,int param_2,int *param_3)
   iVar2 = 0;
   bVar3 = (*(uint *)(param_2 + 0xc) & 0x100) == 0;
   iVar1 = 1;
-  if (!bVar3) {
+  { int okm_condition_x; { int okm17_tmp_11 = (!!(!bVar3)
+); okm_condition_x = okm17_tmp_11; } if (okm_condition_x) { {
     param_3 = *(int **)(param_2 + 0x2c);
     iVar1 = *param_3;
-  }
+  } } }
   { int okm16_test_4; if ((
 !(bVar3 || iVar1 == 0)
 )) okm16_test_4 = 1; else okm16_test_4 = 0; if (okm16_test_4) {
@@ -63,11 +64,17 @@ void func_02045238(int param_1,int param_2,int *param_3)
   if (!((*(uint *)(param_2 + 0xc) & 4) == 0)) {
     iVar1 = 2;
   } else {
-    if (!((*(uint *)(param_2 + 0xc) & 2) == 0)) {
+    { int okm16_test_9 = !(
+!(!((*(uint *)(param_2 + 0xc) & 2) == 0))
+); if (okm16_test_9) {
+{
       iVar1 = 1;
-    } else {
+    }
+} else {
+{
       iVar1 = 0;
     }
+} }
   }
   *(int *)(*(int *)(param_1 + iVar1 * 4 + 0x458) + (uint)*(ushort *)(iVar1 + param_1 * 2 + 0x18) * 4
           ) = param_2;

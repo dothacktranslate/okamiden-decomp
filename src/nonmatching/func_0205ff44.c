@@ -89,7 +89,6 @@ void func_0205ff44(int *param_1,uint param_2,uint *param_3,int param_4)
 {
   uint uVar3;
   int iVar5;
-  int iVar7;
   int iVar9;
   uint uVar10;
   int iVar8;
@@ -97,6 +96,7 @@ void func_0205ff44(int *param_1,uint param_2,uint *param_3,int param_4)
   int iVar4;
   int *piVar2;
   int iVar11;
+  int iVar7;
   uint uVar1;
 
   uVar10 = (int)param_2 >> 0xc;
@@ -143,7 +143,7 @@ void func_0205ff44(int *param_1,uint param_2,uint *param_3,int param_4)
       iVar5 = uVar10 + 1;
     }
     else {
-      if (uVar10 < uVar1) {
+      if (((uVar10 < uVar1) != 0)) {
         uVar10 = uVar10 >> 1;
         iVar5 = uVar10 + 1;
         iVar6 = 2;
@@ -165,7 +165,7 @@ LAB_02060048:
     iVar8 = (int)*(short *)(iVar9 + iVar5 * 4);
     iVar9 = (int)*(short *)(iVar9 + iVar5 * 4 + 2);
   } else {
-    piVar2 = (int *)(uVar10 + iVar9 * 8);
+    piVar2 = (int *)((iVar9 + uVar10) * 8);
     iVar4 = *piVar2;
     iVar11 = piVar2[1];
     iVar8 = *(int *)(iVar9 + iVar5 * 8);

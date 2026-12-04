@@ -90,14 +90,14 @@ extern int func_02024130();
 extern int func_02024504();
 extern int func_02045d14();
 
-undefined4 func_020241a4(int param_1,undefined4 param_2,int param_3)
+undefined4 func_020241a4(register int param_1,undefined4 param_2,int param_3)
 
 {
-  undefined1 uVar1;
-  undefined2 uVar2;
-  int iVar3;
-  undefined4 uVar4;
   int iVar5;
+  undefined4 uVar4;
+  int iVar3;
+  undefined2 uVar2;
+  undefined1 uVar1;
 
   if (param_3 != 0) {
     if (param_3 == 5) {
@@ -109,9 +109,9 @@ undefined4 func_020241a4(int param_1,undefined4 param_2,int param_3)
   iVar3 = *(int *)(param_1 + 0x1c);
   if (!(iVar3 == 0)) {
     if (iVar3 != 1) {
-      if (iVar3 != 2) {
+      { if (!(iVar3 != 2)) {} else { {
         return 1;
-      }
+      } } }
       iVar3 = (*(unsigned int *)0x020242a8);
       if (((*(uint *)(param_1 + 0x18) & 2) == 0) && (*(int *)(param_1 + 0x20) != 0)) {
         *(undefined1 *)(iVar3 + 0x90) = 0;
@@ -131,12 +131,11 @@ undefined4 func_020241a4(int param_1,undefined4 param_2,int param_3)
       } } }
       return 0;
     }
-    if ((*(uint *)(param_1 + 0x18) & 4) == 0) {
-      iVar3 = param_1 + 0x20;
-    }
-    else {
+    { int okm_condition_x = !!(!((*(uint *)(param_1 + 0x18) & 4) == 0)); if (okm_condition_x) { {
       iVar3 = 0;
-    }
+    } } else { {
+      iVar3 = param_1 + 0x20;
+    } } }
     iVar5 = *(int *)(param_1 + 0x30);
     func_02045d14((*(unsigned int *)0x020242a4),*(undefined4 *)(iVar5 + 0x10),*(undefined4 *)(iVar5 + 0x14),
                  *(undefined4 *)(iVar5 + 0x20),*(undefined4 *)(param_1 + 0x24),
