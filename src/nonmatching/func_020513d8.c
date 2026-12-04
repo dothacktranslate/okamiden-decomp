@@ -94,10 +94,10 @@ extern int func_0205117c();
 undefined4 func_020513d8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  int iVar1;
+  uint uVar4;
   undefined4 uVar2;
   int iVar3;
-  uint uVar4;
+  int iVar1;
   uint uVar5;
   undefined4 uStack_24;
   undefined4 local_128;

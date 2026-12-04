@@ -199,8 +199,8 @@ void func_0200fb50(ushort param_1,ushort param_2,ushort param_3)
   uint uVar15;
   uint uVar12;
   ushort uVar17;
-  int local_2c;
   int local_28;
+  int local_2c;
   undefined2 uVar1;
 
   bVar3 = false;
@@ -265,12 +265,11 @@ void func_0200fb50(ushort param_1,ushort param_2,ushort param_3)
     iVar14 = *(int *)(iVar13 + 0xc);
   } while (!iVar14); } }
   iVar13 = func_0200830c();
-  if (!iVar13) {
-    uVar15 = 0;
-  }
-  else {
+  { if (!(!iVar13)) { {
     uVar15 = 8;
-  }
+  } } else { {
+    uVar15 = 0;
+  } } }
   func_02006510(uVar15 | 0x40000);
   if (((param_1 & 8) != 0) && (((*(unsigned int *)0x0200fe38) & 0x100000) != 0)) {
     bVar3 = true;

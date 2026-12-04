@@ -111,12 +111,12 @@ void func_02002560(undefined4 param_1,undefined4 param_2,undefined4 param_3,int 
   iVar7 = 0;
   puVar3[3] = 0;
   bVar8 = param_6 != 0x1000;
-  if (bVar8) {
+  if (bVar8 != 0) {
     iVar7 = uVar4 * param_6;
   }
   param_7[1] = 0;
   uVar5 = uVar4;
-  if (bVar8) {
+  if ((bVar8 != 0)) {
     uVar5 = iVar7 >> 0xb;
   }
   param_7[2] = 0;
@@ -124,9 +124,9 @@ void func_02002560(undefined4 param_1,undefined4 param_2,undefined4 param_3,int 
     uVar5 = iVar7 + (uVar5 >> 0x14);
   }
   param_7[3] = 0;
-  if (bVar8) {
+  { int okm_condition = !!(bVar8); if (okm_condition != 0) { {
     uVar4 = (int)uVar5 >> 0xc;
-  }
+  } } }
   param_7[4] = 0;
   param_7[5] = uVar4;
   param_7[6] = 0;

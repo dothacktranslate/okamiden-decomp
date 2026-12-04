@@ -276,7 +276,7 @@ switchD_020207ac_default:
       iVar12 = *(int *)(param_1 + local_70 * 4 + 0x1c);
     }
     puVar9 = puVar9 + 1;
-    iVar12 = local_68 * local_64 + iVar12 + local_6c;
+    iVar12 = local_68 * (iVar12 + local_64) + local_6c;
     for (iVar8 = local_68; iVar8 != 0; iVar8 = iVar8 + -1) {
       iVar12 = iVar12 - local_64;
       (*pcVar11)(iVar12,0xffffffff);
