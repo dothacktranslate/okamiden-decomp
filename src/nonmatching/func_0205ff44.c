@@ -165,7 +165,7 @@ LAB_02060048:
     iVar8 = (int)*(short *)(iVar9 + iVar5 * 4);
     iVar9 = (int)*(short *)(iVar9 + iVar5 * 4 + 2);
   } else {
-    piVar2 = (int *)((iVar9 + uVar10) * 8);
+    piVar2 = (int *)(((uVar10 + iVar9)) * 8);
     iVar4 = *piVar2;
     iVar11 = piVar2[1];
     iVar8 = *(int *)(iVar9 + iVar5 * 8);

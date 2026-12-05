@@ -115,10 +115,10 @@ func_02011034(short *param_1,int *param_2,undefined4 param_3,undefined4 param_4,
   int unaff_r11;
   uint uVar17;
   bool bVar18;
-  int local_3c;
+  short local_2c;
   int local_38;
   int local_30;
-  short local_2c;
+  int local_3c;
   short local_2a;
   int local_28;
 

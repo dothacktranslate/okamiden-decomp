@@ -154,13 +154,12 @@ LAB_020167a4:
     } else {
       iVar6 = *(int *)(param_2 + 0x28);
       *(int *)(param_2 + 0x28) = iVar6 + -1;
-      if (iVar6 == 0) {
-        uVar7 = func_0201651c(uVar7,param_2);
-      }
-      else {
+      if (!(iVar6 == 0)) {
         pbVar8 = *(byte **)(param_2 + 0x24);
         *(byte **)(param_2 + 0x24) = pbVar8 + 1;
         *pbVar8 = bVar1;
+      } else {
+        uVar7 = func_0201651c(uVar7,param_2);
       }
     }
     if (uVar7 == 0xffffffff) {

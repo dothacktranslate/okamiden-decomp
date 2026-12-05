@@ -90,21 +90,23 @@ uint func_02057df8(int param_1,uint param_2,ushort *param_3,int *param_4,int *pa
 {
   int local_30;
   uint local_48;
-  int local_2c;
+  int iVar1;
   uint uVar7;
   longlong lVar2;
   uint uVar4;
   int iVar8;
   uint *puVar5;
   longlong lVar3;
-  int iVar1;
+  int local_2c;
   int iVar6;
 
   if (*param_3 <= param_2) {
     param_2 = (uint)*param_3;
   }
   {
-      local_48 = 0;
+      {
+          local_48 = 0;
+      }
   }
   if (param_2 != 0) {
     do {

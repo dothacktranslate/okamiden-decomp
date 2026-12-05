@@ -89,11 +89,11 @@ extern int LZCOUNT();
 void func_0203cc14(int param_1,int param_2)
 
 {
-  uint iVar5;
-  int iVar3;
   int uVar2;
-  int iVar4;
   bool bVar1;
+  uint iVar5;
+  int iVar4;
+  int iVar3;
 
   iVar3 = *(unsigned char *)(param_1 + 0x14);
   uVar2 = 0;
@@ -112,7 +112,7 @@ void func_0203cc14(int param_1,int param_2)
         while( true ) {
           if ((*(char *)(param_2 + iVar4) == '\0') || (*(char *)(iVar5 + iVar4) == '\0'))
           goto LAB_0203cc72;
-          if (*(char *)(param_2 + iVar4) != *(char *)(iVar5 + iVar4)) break;
+          if (*(char *)((iVar4 + param_2)) != *(char *)((iVar4 + iVar5))) break;
           iVar4 = iVar4 + 1;
         }
         bVar1 = false;
