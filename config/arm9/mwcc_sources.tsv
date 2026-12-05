@@ -913,3 +913,12 @@ src/main/func_02053e74.c	-O2 -interworking
 src/main/func_0205bdf4.c	-O1 -interworking
 src/main/func_0205c030.c	-O1 -interworking
 src/main/func_0206909c.c	-O2 -interworking
+src/main/func_02056a28.c	-O2 -interworking
+src/main/func_02056a74.c	-O2 -interworking
+src/main/func_02056ac0.c	-O2 -interworking
+src/main/func_0200b7f0.c	-O2 -interworking
+src/main/func_0200d2cc.c	-O2 -interworking
+src/main/func_0200e7a0.c	-O2
+src/main/func_020130d0.c	-O2 -interworking
+src/main/func_02021ed4.c	-O2 -interworking
+src/main/func_0206521c.c	-O2 -interworking

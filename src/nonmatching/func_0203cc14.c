@@ -90,9 +90,9 @@ void func_0203cc14(int param_1,int param_2)
 
 {
   int uVar2;
-  bool bVar1;
-  uint iVar5;
   int iVar4;
+  uint iVar5;
+  bool bVar1;
   int iVar3;
 
   iVar3 = *(unsigned char *)(param_1 + 0x14);
@@ -106,10 +106,10 @@ void func_0203cc14(int param_1,int param_2)
       } else {
         iVar5 = 0;
       }
-      if (iVar5 != 0) {
+      if (((iVar5 != 0) != 0)) {
         bVar1 = true;
         iVar4 = 0;
-        while( true ) {
+        for (; true; ) {
           if ((*(char *)(param_2 + iVar4) == '\0') || (*(char *)(iVar5 + iVar4) == '\0'))
           goto LAB_0203cc72;
           if (*(char *)((iVar4 + param_2)) != *(char *)((iVar4 + iVar5))) break;

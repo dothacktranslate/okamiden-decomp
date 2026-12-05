@@ -109,9 +109,9 @@ uint func_02016a4c(int param_1,short *param_2,uint param_3,undefined4 param_4)
     if (uVar2 > iVar1 + param_3) break;
     func_02018e80(uVar2 + param_1,&uStack_20,iVar1);
     uVar2 = uVar2 + iVar1;
-    if (uVar2 > param_3) {
+    { int okm_condition = !!(!(uVar2 > param_3)); if (((okm_condition) != 0)) { {} } else { {
       return uVar2;
-    }
+    } } }
   }
   return uVar2;
 }
