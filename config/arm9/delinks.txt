@@ -6,6 +6,85 @@
     .data       start:0x02070d60 end:0x020754a0 kind:data align:32
     .bss        start:0x020754a0 end:0x0207f560 kind:bss align:32
 
+src/main/CpuFastSet.s:
+    complete
+    .text       start:0x0200006a end:0x0200006e
+
+src/main/SoftReset.s:
+    complete
+    .text       start:0x020000d8 end:0x020000dc
+
+src/main/WaitByLoop.s:
+    complete
+    .text       start:0x02000148 end:0x0200014c
+
+src/main/LZ77UnCompReadByCallbackWrite16bit.s:
+    complete
+    .text       start:0x020001bc end:0x020001c0
+
+src/main/BitUnPack.s:
+    complete
+    .text       start:0x02000220 end:0x02000224
+
+src/main/VBlankIntrWait.s:
+    complete
+    .text       start:0x0200027c end:0x02000282
+
+src/main/IsDebugger.s:
+    complete
+    .text       start:0x020002ec end:0x020002f0
+
+src/main/CpuSet.s:
+    complete
+    .text       start:0x02000352 end:0x02000356
+
+src/main/Div.s:
+    complete
+    .text       start:0x020003b8 end:0x020003bc
+
+src/main/Halt.s:
+    complete
+    .text       start:0x02000410 end:0x02000414
+
+src/main/LZ77UnCompReadNormalWrite8bit.s:
+    complete
+    .text       start:0x0200048a end:0x0200048e
+
+src/main/Mod.s:
+    complete
+    .text       start:0x020004f8 end:0x020004fe
+
+src/main/GetCRC16.s:
+    complete
+    .text       start:0x02000564 end:0x02000568
+
+src/main/HuffUnCompReadByCallback.s:
+    complete
+    .text       start:0x020005d6 end:0x020005da
+
+src/main/IntrWait.s:
+    complete
+    .text       start:0x02000650 end:0x02000654
+
+src/main/Sqrt.s:
+    complete
+    .text       start:0x020006b6 end:0x020006ba
+
+src/main/RLUnCompReadNormalWrite8bit.s:
+    complete
+    .text       start:0x02000718 end:0x0200071c
+
+src/main/RLUnCompReadByCallbackWrite16bit.s:
+    complete
+    .text       start:0x02000790 end:0x02000794
+
+src/main/Entry.s:
+    complete
+    .text       start:0x02000800 end:0x0200093c
+
+src/main/func_02026540.c:
+    .text       start:0x02026540 end:0x02027220
+
 src/main/func_0203a228.c:
     complete
     .text       start:0x0203a228 end:0x0203a28c

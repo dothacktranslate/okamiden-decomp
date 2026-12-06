@@ -931,3 +931,22 @@ src/main/func_02004d00.c	-O1 -interworking
 src/main/func_02006fa4.c	-O2 -interworking
 src/main/func_02013188.c	-O2 -interworking
 src/main/func_0204eaa0.c	-O2 -interworking
+src/main/CpuFastSet.s
+src/main/SoftReset.s
+src/main/WaitByLoop.s
+src/main/LZ77UnCompReadByCallbackWrite16bit.s
+src/main/BitUnPack.s
+src/main/VBlankIntrWait.s
+src/main/IsDebugger.s
+src/main/CpuSet.s
+src/main/Div.s
+src/main/Halt.s
+src/main/LZ77UnCompReadNormalWrite8bit.s
+src/main/Mod.s
+src/main/GetCRC16.s
+src/main/HuffUnCompReadByCallback.s
+src/main/IntrWait.s
+src/main/Sqrt.s
+src/main/RLUnCompReadNormalWrite8bit.s
+src/main/RLUnCompReadByCallbackWrite16bit.s
+src/main/Entry.s
