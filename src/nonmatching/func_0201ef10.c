@@ -167,7 +167,7 @@ undefined8 func_0201ef10(uint param_1,uint param_2)
     do {
       uVar9 = (uVar5 + iVar8);
       bVar11 = uVar3 <= uVar7;
-      if (uVar7 == uVar3) {
+      if (uVar3 == uVar7) {
         bVar11 = uVar6 <= uVar9;
       }
       if (!bVar11 || uVar7 == uVar3 && uVar9 == uVar6) {

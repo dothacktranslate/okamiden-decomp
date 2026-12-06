@@ -922,3 +922,8 @@ src/main/func_0200e7a0.c	-O2
 src/main/func_020130d0.c	-O2 -interworking
 src/main/func_02021ed4.c	-O2 -interworking
 src/main/func_0206521c.c	-O2 -interworking
+src/main/func_0200f978.c	-O1,p -interworking
+src/main/func_02056744.c	-O2 -interworking
+src/main/func_02056910.c	-O2 -interworking
+src/main/func_02056afc.c	-O2 -interworking
+src/main/func_02065eb8.c	-O2 -interworking

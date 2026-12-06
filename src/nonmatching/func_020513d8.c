@@ -95,9 +95,9 @@ undefined4 func_020513d8(undefined4 param_1,undefined4 param_2,undefined4 param_
 
 {
   uint uVar4;
-  undefined4 uVar2;
-  uint local_130;
   int iVar1;
+  uint local_130;
+  undefined4 uVar2;
   uint uVar5;
   undefined4 uStack_24;
   undefined4 local_128;
@@ -115,7 +115,7 @@ undefined4 func_020513d8(undefined4 param_1,undefined4 param_2,undefined4 param_
   local_12c = param_1;
   iVar3 = func_020465d8(param_1,iVar3 + -2);
   uVar4 = iVar1 + iVar3;
-  { int okm_condition = !!(uVar4 <= local_130); if (okm_condition) { {
+  { int okm_condition = !!(uVar4 <= local_130); if (okm_condition != 0) { {
     do {
       local_128 = 0;
       uVar5 = func_02050d78(&local_134,uVar4,uVar2);

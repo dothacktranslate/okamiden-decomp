@@ -87,20 +87,20 @@ extern int LZCOUNT();
 ulonglong func_0201dbfc(uint param_1,uint param_2,uint param_3,uint param_4)
 
 {
-  uint uVar7;
-  uint uVar6;
-  uint uVar5;
-  longlong lVar3;
-  uint uVar4;
-  longlong lVar2;
+  uint uVar8;
+  uint uVar9;
+  int iVar10;
+  int iVar11;
+  uint uVar12;
   longlong lVar1;
   bool bVar14;
   uint uVar13;
-  uint uVar12;
-  int iVar11;
-  int iVar10;
-  uint uVar9;
-  uint uVar8;
+  longlong lVar2;
+  uint uVar4;
+  longlong lVar3;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
 
   uVar12 = param_2 ^ param_4;
   uVar13 = uVar12 & 0x80000000;
@@ -142,7 +142,9 @@ ulonglong func_0201dbfc(uint param_1,uint param_2,uint param_3,uint param_4)
     }
     uVar9 = 1;
     if (0 == uVar5) {
-      uVar9 = 0xffffffe1;
+      {
+          uVar9 = 0xffffffe1;
+      }
       uVar6 = 0;
       uVar5 = param_1;
       if (-1 < (int)param_1) goto LAB_0201dd84;

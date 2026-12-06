@@ -97,7 +97,7 @@ int func_0205246c(int param_1,undefined4 param_2,int *param_3)
   iVar4 = 1 << *(sbyte *)(param_1 + 7);
   iVar2 = 0;
   iVar3 = 0;
-  { if (iVar4 != 0) { do {
+  { if ((((! ((iVar4) == (0)))) != 0)) { do {
     iVar4 = iVar4 + -1;
     iVar1 = iVar4 * 0x14 + *(int *)(param_1 + 0x10);
     if (*(int *)(iVar1 + 4) != 0) {
