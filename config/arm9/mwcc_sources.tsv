@@ -927,3 +927,7 @@ src/main/func_02056744.c	-O2 -interworking
 src/main/func_02056910.c	-O2 -interworking
 src/main/func_02056afc.c	-O2 -interworking
 src/main/func_02065eb8.c	-O2 -interworking
+src/main/func_02004d00.c	-O1 -interworking
+src/main/func_02006fa4.c	-O2 -interworking
+src/main/func_02013188.c	-O2 -interworking
+src/main/func_0204eaa0.c	-O2 -interworking

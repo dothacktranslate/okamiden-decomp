@@ -89,8 +89,8 @@ ulonglong func_0201dbfc(uint param_1,uint param_2,uint param_3,uint param_4)
 {
   uint uVar8;
   uint uVar9;
-  int iVar10;
   int iVar11;
+  int iVar10;
   uint uVar12;
   longlong lVar1;
   bool bVar14;
@@ -98,17 +98,21 @@ ulonglong func_0201dbfc(uint param_1,uint param_2,uint param_3,uint param_4)
   longlong lVar2;
   uint uVar4;
   longlong lVar3;
-  uint uVar5;
   uint uVar6;
+  uint uVar5;
   uint uVar7;
 
   uVar12 = param_2 ^ param_4;
   uVar13 = uVar12 & 0x80000000;
   uVar9 = param_2 >> 0x14;
-  param_2 = param_2 << 0xb;
+  {
+      param_2 = param_2 << 0xb;
+  }
   uVar4 = param_1 >> 0x15;
   uVar5 = ((param_2 | uVar4));
-  param_1 = param_1 << 0xb;
+  {
+      param_1 = param_1 << 0xb;
+  }
   uVar6 = param_1;
   if (uVar9 * 0x200000 == 0 || uVar9 * 0x200000 == -0x200000) {
     if ((uVar9 & 0xfffff7ff) != 0) {
@@ -117,15 +121,14 @@ ulonglong func_0201dbfc(uint param_1,uint param_2,uint param_3,uint param_4)
       }
       iVar10 = (param_4 >> 0x14) * 0x200000;
       if (iVar10 == 0) {
-        if (!((param_4 << 0xb == 0 && param_3 >> 0x15 == 0) && param_3 << 0xb == 0)) {} else {
+        if (!(!((param_4 << 0xb == 0 && param_3 >> 0x15 == 0) && param_3 << 0xb == 0))) {
           return 0x7fffffffffffffff;
-        }
+        } else {}
       }
-      else if ((iVar10 == -0x200000) &&
-              (param_3 << 0xb != 0 || ((param_4 << 0xb & 0x7fffffff) != 0 || param_3 >> 0x15 != 0)))
-      {
+      else if (!(!((iVar10 == -0x200000) &&
+              (param_3 << 0xb != 0 || ((param_4 << 0xb & 0x7fffffff) != 0 || param_3 >> 0x15 != 0))))) {
         return 0x7fffffffffffffff;
-      }
+      } else {}
       goto LAB_0201ded8;
     }
     if (param_1 == 0 && ((param_2 & 0x7fffffff) == 0 && uVar4 == 0)) {

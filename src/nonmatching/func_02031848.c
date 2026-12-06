@@ -124,8 +124,8 @@ func_02031848(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined
   uVar4 = func_0x01ff9a30(auStack_2c);
   iVar2 = (int)((ulonglong)uVar4 >> 0x20);
   bVar3 = (uint)uVar4 < param_5;
-  if ((int)((iVar2 - param_6) - (uint)bVar3) < 0 ==
-      (SBORROW4(iVar2,param_6) != SBORROW4(iVar2 - param_6,(uint)bVar3))) {
+  { if (!((int)((iVar2 - param_6) - (uint)bVar3) < 0 ==
+      (SBORROW4(iVar2,param_6) != SBORROW4(iVar2 - param_6,(uint)bVar3)))) {} else { {
     uVar1 = func_0203011c(auStack_2c);
     uVar4 = func_0x01ff9bc4(param_3,uVar1);
     iVar2 = (int)((ulonglong)uVar4 >> 0x20);
@@ -133,7 +133,7 @@ func_02031848(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined
     if ((int)(-(uint)bVar3 - iVar2) < 0 == (SBORROW4(0,iVar2) != SBORROW4(-iVar2,(uint)bVar3))) {
       return 0;
     }
-  }
+  } } }
   func_0x01ff9d2c(auStack_50,param_4,param_2);
   func_02030144(auStack_2c,auStack_50);
   uVar4 = func_0x01ff9a30(auStack_2c);
@@ -143,9 +143,9 @@ func_02031848(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined
       (SBORROW4(iVar2,param_6) != SBORROW4(iVar2 - param_6,(uint)bVar3))) {
     uVar1 = func_0203011c(auStack_2c);
     func_0x01ff9bc4(param_3,uVar1);
-    if (-1 < extraout_r1) {
+    { int okm_condition = !!(!(-1 < extraout_r1)); if (((okm_condition) != 0)) { {} } else { {
       return 0;
-    }
+    } } }
   }
   return 1;
 }

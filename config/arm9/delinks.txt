@@ -3701,3 +3701,19 @@ src/main/func_02056afc.c:
 src/main/func_02065eb8.c:
     complete
     .text       start:0x02065eb8 end:0x02065eec
+
+src/main/func_02004d00.c:
+    complete
+    .text       start:0x02004d00 end:0x02004d18
+
+src/main/func_02006fa4.c:
+    complete
+    .text       start:0x02006fa4 end:0x02007000
+
+src/main/func_02013188.c:
+    complete
+    .text       start:0x02013188 end:0x020131a4
+
+src/main/func_0204eaa0.c:
+    complete
+    .text       start:0x0204eaa0 end:0x0204eb10

@@ -100,9 +100,9 @@ void func_02061e74(uint *param_1,uint *param_2,int param_3,uint param_4)
   int iVar9;
   uint uVar10;
   uint uVar11;
-  uint uVar12;
-  uint uVar13;
   int iVar14;
+  uint uVar13;
+  uint uVar12;
 
   piVar4 = ((unsigned int)0x0206206c);
   bVar1 = *(byte *)(param_3 + 1);
@@ -117,13 +117,13 @@ void func_02061e74(uint *param_1,uint *param_2,int param_3,uint param_4)
     param_1[2] = uVar12;
     param_1[3] = uVar11;
     iVar5 = ((unsigned int)0x02062070);
-    if ((*(uint *)(*piVar4 + (uint)(bVar2 >> 5) * 4 + 0xc4) & 1 << (uVar7 & 0x1f)) != 0) {
+    { int okm_condition_x_x = !!(!((*(uint *)(*piVar4 + (uint)(bVar2 >> 5) * 4 + 0xc4) & 1 << (uVar7 & 0x1f)) != 0)); if (((okm_condition_x_x) != 0)) { {} } else { {
       func_020098b4(param_2,uVar10 * 0x18 + ((unsigned int)0x02062070),0x18,((unsigned int)0x02062070),param_4);
       *(uint *)(*piVar4 + 0xc4 + (uint)(bVar1 >> 5) * 4) =
            *(uint *)(*piVar4 + 0xc4 + (uint)(bVar1 >> 5) * 4) & ~(1 << (uVar10 & 0x1f));
       *param_1 = *param_1 | 0x18;
       return;
-    }
+    } } }
     iVar14 = uVar7 * 0x18;
     iVar8 = *piVar4 + 0xc4;
     *(uint *)(iVar8 + (uint)(bVar1 >> 5) * 4) =

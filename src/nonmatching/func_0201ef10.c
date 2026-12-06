@@ -88,14 +88,14 @@ undefined8 func_0201ef10(uint param_1,uint param_2)
 
 {
   uint uVar2;
-  int iVar8;
+  uint uVar7;
   uint uVar4;
   uint uVar6;
   int iVar10;
   byte bVar12;
   uint uVar3;
   uint uVar5;
-  uint uVar7;
+  int iVar8;
   uint uVar9;
   int iVar1;
   bool bVar11;
@@ -170,13 +170,13 @@ undefined8 func_0201ef10(uint param_1,uint param_2)
       if (uVar3 == uVar7) {
         bVar11 = uVar6 <= uVar9;
       }
-      if (!bVar11 || uVar7 == uVar3 && uVar9 == uVar6) {
+      { int okm_condition = !!(!bVar11 || uVar7 == uVar3 && uVar9 == uVar6); { int okm_condition_x = !!(okm_condition); if (okm_condition_x) { { {
         iVar8 = uVar9 + uVar5;
         bVar11 = uVar6 < uVar9;
         uVar6 = uVar6 - uVar9;
         uVar3 = uVar3 - (uVar7 + bVar11);
         uVar2 = uVar2 + uVar5;
-      }
+      } } } } }
       iVar1 = (int)uVar6 >> 0x1f;
       uVar6 = uVar6 << 1;
       uVar3 = uVar3 * 2 - iVar1;
