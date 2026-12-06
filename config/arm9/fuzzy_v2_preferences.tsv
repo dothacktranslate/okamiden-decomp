@@ -2238,3 +2238,4 @@ src/nonmatching/func_02044938.c	O1_iw	76.000000000	missing_source_recovery_v1			
 src/nonmatching/func_0204497c.c	O1_iw	76.000000000	missing_source_recovery_v1			arg16_0	21f3d4f2ba3b92255610c08775bb6c98d47b26f99fcb178bf64f6121260912ca
 src/nonmatching/func_020429b0.c	O2p_iw	94.964461454	corpus_marathon_v8_paired			commute_+_3	0504af7ea6ad40d1d4a642dbc817793cb69978a0fc4555ccf59f23ea7aba4d64
 src/nonmatching/func_02050258.c	O2p_iw	88.536585365	corpus_marathon_v15_paired			pass9_s0_v15_loop_guarded_do_0	4e96d020b816caceaa5c4520a486f76e6a1dc1807c71f3be3b9186be65657bec
+src/nonmatching/func_02026540.c	O3_iw	61.354234553	v38b4_structural_recovery	0.000000000	0.000000000	seed0_shared_exit	43a7a9b923ae6a8f2bbc7fea1aec254a531c075f70fc0efb494cecf032d2f094
