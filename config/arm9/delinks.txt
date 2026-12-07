@@ -3802,3 +3802,6 @@ src/main/func_0202b594.c:
 
 src/main/func_02016b50.c:
     .text start:0x02016b50 end:0x0201705c
+
+src/main/func_0202f144.c:
+    .text start:0x0202f144 end:0x0202f554
