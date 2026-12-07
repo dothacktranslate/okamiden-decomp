@@ -109,7 +109,7 @@ void func_02061e74(uint *param_1,uint *param_2,int param_3,uint param_4)
   uVar10 = (uint)bVar1;
   bVar2 = *(byte *)(param_3 + 2);
   uVar7 = (uint)bVar2;
-  { int okm_condition_x = !!((param_4 & 4) == 0); if (okm_condition_x) { {
+  { int okm_condition_x = !!((param_4 & 4) == 0); if (okm_condition_x != 0) { {
     uVar13 = *param_2;
     uVar12 = param_2[1];
     uVar11 = param_2[2];

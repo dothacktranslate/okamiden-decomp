@@ -94,15 +94,15 @@ undefined4 func_02066ea4(undefined4 param_1,uint param_2,uint param_3,undefined4
   undefined4 uVar2;
 
   iVar1 = func_02065868(param_4);
-  if (iVar1 != 0) {
+  { int okm_condition = !!(!!(iVar1)); if (((okm_condition) != 0)) { {
     if ((int)param_3 < 0) {
-      param_3 = (uint)*(byte *)(iVar1 + 5);
+      param_3 = (uint)*(byte *)((5 + iVar1));
     }
     if ((int)param_2 < 0) {
       param_2 = (uint)*(byte *)(iVar1 + 6);
     }
     uVar2 = func_02067244(param_1,iVar1,param_2,param_3);
     return uVar2;
-  }
+  } } }
   return 0;
 }

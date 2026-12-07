@@ -102,7 +102,7 @@ uint func_0201651c(uint param_1,int param_2)
     *(uint *)(param_2 + 8) = *(uint *)(param_2 + 8) & 0xfffffff8 | 1;
     func_020160f4(param_2);
   }
-  if ((*(uint *)(param_2 + 8) & 7) == 1) {
+  { int okm_condition_x_x = !!(!((*(uint *)(param_2 + 8) & 7) == 1)); if ((okm_condition_x_x != 0)) { {} } else { {
     { int okm_condition = !!((((*(uint *)(param_2 + 4) & 0x7f) >> 5 == 2) ||
         (*(int *)(param_2 + 0x20) == *(int *)(param_2 + 0x24) - *(int *)(param_2 + 0x1c))) &&
        (iVar2 = func_020161a8(param_2,0), iVar2 != 0)); if (okm_condition) { {
@@ -124,7 +124,7 @@ uint func_0201651c(uint param_1,int param_2)
       *(undefined4 *)(param_2 + 0x28) = 0;
     }
     return param_1 & 0xff;
-  }
+  } } }
   *(undefined1 *)(param_2 + 0xd) = 1;
   *(undefined4 *)(param_2 + 0x28) = 0;
   return 0xffffffff;

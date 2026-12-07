@@ -93,10 +93,10 @@ void func_0205fd70(uint *param_1,int param_2,uint *param_3,int param_4)
   uint *puVar6;
   uint uVar10;
   uint uVar8;
-  int iVar12;
+  uint uVar5;
   short sVar1;
   uint uVar9;
-  uint uVar5;
+  int iVar12;
   int iVar7;
   longlong lVar3;
   uint uVar11;
@@ -119,7 +119,9 @@ void func_0205fd70(uint *param_1,int param_2,uint *param_3,int param_4)
               uVar9 = uVar5 + 1;
             } else {
               uVar9 = uVar5 >> 2;
-              uVar5 = uVar9 + 1;
+              {
+                  uVar5 = uVar9 + 1;
+              }
             }
             if ((uVar11 & 0x20000000) == 0) {
               puVar6 = (uint *)(param_4 + uVar9 * 8);
@@ -174,7 +176,7 @@ LAB_0205fed8:
         }
         iVar12 = param_4 + uVar5 * 4;
         sVar1 = *(short *)(iVar12 + 2);
-        sVar2 = *(short *)(iVar12 + 6);
+        sVar2 = *(short *)((6 + iVar12));
         *param_1 = (int)*(short *)(param_4 + uVar5 * 4) + (int)*(short *)(iVar12 + 4) >> 1;
         param_1[1] = (int)sVar1 + (int)sVar2 >> 1;
         return;
@@ -188,7 +190,7 @@ LAB_0205fed8:
     uVar5 = puVar6[1];
   }
   else {
-    uVar11 = (uint)*(short *)((uVar5 + param_4) * 4);
+    uVar11 = (uint)*(short *)(((param_4 + uVar5)) * 4);
     uVar5 = (uint)*(short *)(param_4 + uVar5 * 4 + 2);
   }
   *param_1 = uVar11;
