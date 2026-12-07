@@ -950,3 +950,38 @@ src/main/Sqrt.s
 src/main/RLUnCompReadNormalWrite8bit.s
 src/main/RLUnCompReadByCallbackWrite16bit.s
 src/main/Entry.s
+src/main/func_0203b690.c	-O1 -interworking
+src/main/func_0203b6c8.c	-O1 -interworking
+src/main/func_0203b6d0.c	-O1 -interworking
+src/main/func_0200cc9c.c	-O1 -interworking
+src/main/func_02021580.c	-O1 -interworking
+src/main/func_02038bf8.c	-O1 -interworking
+src/main/func_020633c4.c	-O1 -interworking
+src/main/func_020633d0.c	-O1 -interworking
+src/main/func_020633dc.c	-O1 -interworking
+src/main/func_020633e8.c	-O1 -interworking
+src/main/func_020633f4.c	-O1 -interworking
+src/main/func_02063400.c	-O1 -interworking
+src/main/func_0206340c.c	-O1 -interworking
+src/main/func_02063418.c	-O1 -interworking
+src/main/func_02063424.c	-O1 -interworking
+src/main/func_02063430.c	-O1 -interworking
+src/main/func_0206343c.c	-O1 -interworking
+src/main/func_02063448.c	-O1 -interworking
+src/main/func_020634ac.c	-O1 -interworking
+src/main/func_020634b8.c	-O1 -interworking
+src/main/func_020634c4.c	-O1 -interworking
+src/main/func_020634d0.c	-O1 -interworking
+src/main/func_020634dc.c	-O1 -interworking
+src/main/func_020634e8.c	-O1 -interworking
+src/main/func_020634f4.c	-O1 -interworking
+src/main/func_02063500.c	-O1 -interworking
+src/main/func_0206350c.c	-O1 -interworking
+src/main/func_02063518.c	-O1 -interworking
+src/main/func_02063524.c	-O1 -interworking
+src/main/func_02063530.c	-O1 -interworking
+src/main/func_0206353c.c	-O1 -interworking
+src/main/func_02063548.c	-O1 -interworking
+src/main/func_020635ac.c	-O1 -interworking
+src/main/func_020635b8.c	-O1 -interworking
+src/main/func_02064218.c	-O1 -interworking
