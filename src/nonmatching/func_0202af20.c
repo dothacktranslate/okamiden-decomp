@@ -1,3 +1,4 @@
+#pragma thumb on
 
 typedef unsigned char byte;
 typedef unsigned char uchar;

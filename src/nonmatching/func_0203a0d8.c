@@ -1,3 +1,4 @@
+#pragma thumb on
 /* Locally recovered Ghidra pseudocode; not behaviorally verified. */
 typedef unsigned char byte;
 typedef signed char sbyte;

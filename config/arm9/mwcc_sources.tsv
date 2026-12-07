@@ -1018,3 +1018,7 @@ src/main/func_02040b50.c	-O1 -interworking
 src/main/func_0203fe40.c	-O1 -interworking
 src/main/func_0203e3f4.c	-O1 -interworking
 src/main/func_0203ea48.c	-O1 -interworking
+src/main/func_020248d8.c	-O1 -interworking
+src/main/func_0203e79c.c	-O1 -interworking
+src/main/func_0203e25c.c	-O1,p -interworking
+src/main/func_0202ae3c.c	-O2 -interworking
