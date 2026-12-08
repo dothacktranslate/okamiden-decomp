@@ -4147,3 +4147,13 @@ src/main/func_0203ef70.c:
 
 src/main/func_02015290.c:
     .text start:0x02015290 end:0x02015440
+
+src/main/func_0200f9c4.c:
+    complete
+    .text       start:0x0200f9c4 end:0x0200fa00
+
+src/main/func_02030e38.c:
+    .text start:0x02030e38 end:0x02030f00
+
+src/main/func_0203f0c8.c:
+    .text start:0x0203f0c8 end:0x0203f2c4

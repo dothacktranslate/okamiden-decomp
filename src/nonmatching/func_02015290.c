@@ -28,7 +28,7 @@ void func_02015290(B *out,const B *msg,U len,const B *key,U klen,Hash *h)
     h->update(h->context,inner,h->block_size);
     h->update(h->context,msg,len);
     h->finish(h->context,h->digest);
-    for(i=0;i<klen;i++) outer[i]=key[i]^0x5c;
+    { B *p=outer; for(i=0;i<klen;i++) *p++=key[i]^0x5c; }
     for(;i<h->block_size;i++) outer[i]=0x5c;
     h->init(h->context);
     h->update(h->context,outer,h->block_size);
