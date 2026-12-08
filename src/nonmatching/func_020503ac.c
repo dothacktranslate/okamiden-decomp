@@ -11,10 +11,9 @@ extern void func_02048094(Work *);
 extern B data_0206df00[];
 U func_020503ac(U a)
 {
-    U count;
+    U i; U count;
     Work w;
     B *p=func_02047988(a,1,&count);
-    U i;
     func_0204815c(a,&w);
     for(i=0;i<count;i++) {
         int ch;

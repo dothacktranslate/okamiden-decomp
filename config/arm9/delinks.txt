@@ -4121,3 +4121,29 @@ src/main/func_020503ac.c:
 
 src/main/func_02042248.c:
     .text start:0x02042248 end:0x02042324
+
+src/main/func_0202046c.c:
+    complete
+    .text       start:0x0202046c end:0x02020488
+
+src/main/func_020242ac.c:
+    complete
+    .text       start:0x020242ac end:0x020242b6
+
+src/main/func_0202f738.c:
+    complete
+    .text       start:0x0202f738 end:0x0202f742
+
+src/main/func_0203b680.c:
+    complete
+    .text       start:0x0203b680 end:0x0203b68a
+
+src/main/func_0203b6d8.c:
+    complete
+    .text       start:0x0203b6d8 end:0x0203b6e4
+
+src/main/func_0203ef70.c:
+    .text start:0x0203ef70 end:0x0203f094
+
+src/main/func_02015290.c:
+    .text start:0x02015290 end:0x02015440

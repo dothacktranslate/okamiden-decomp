@@ -13,7 +13,7 @@ extern unsigned char data_020733c0[];
 void func_02042248(U a)
 {
     if(FIELD(a,0x124)&0x1000) {
-        HREG(0x04000304) &= 0x7fff;
+        HREG(0x04000304) &= 0xffff7fffU;
         W(0x04000000)=(W(0x04000000)&0xffcfffef)|0x10;
         func_02005ba0(256);
         func_02005b04(128);
