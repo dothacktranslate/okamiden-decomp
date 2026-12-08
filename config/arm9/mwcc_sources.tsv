@@ -1022,3 +1022,7 @@ src/main/func_020248d8.c	-O1 -interworking
 src/main/func_0203e79c.c	-O1 -interworking
 src/main/func_0203e25c.c	-O1,p -interworking
 src/main/func_0202ae3c.c	-O2 -interworking
+src/main/func_020406b0.c	-O1,p -interworking
+src/main/func_0203f094.c	-O1 -interworking
+src/main/func_02041694.c	-O1 -interworking
+src/main/func_02042860.c	-O2,p -interworking
