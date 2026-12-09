@@ -1,3 +1,4 @@
+#pragma thumb off
 typedef unsigned char undefined;
 typedef unsigned char undefined1;
 typedef unsigned short undefined2;
@@ -99,7 +100,7 @@ void func_0204cb40(int param_1,int param_2,undefined4 param_3,undefined4 param_4
   { { int okm_condition_x = !!(!(*(int *)(param_2 + 0xc) == 0)); if (okm_condition_x) { { {
     uVar1 = 0;
   } } } else { { {
-    uVar1 = *(undefined4 *)(param_1 + 0x30);
+    uVar1 = *(volatile undefined4 *)(param_1 + 0x30);
   } } } } }
   func_0204c9c8(*(undefined4 *)(param_1 + 0x14),uVar1,4,param_2,param_4);
   iVar4 = 0;
