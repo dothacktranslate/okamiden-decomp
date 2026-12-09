@@ -1,292 +1,58 @@
-typedef unsigned char undefined;
-typedef unsigned char undefined1;
-typedef unsigned short undefined2;
-typedef unsigned int undefined4;
-typedef unsigned long long undefined8;
-
-typedef unsigned int uint;
-typedef unsigned short ushort;
-typedef unsigned char uchar;
-typedef signed char sbyte;
-typedef unsigned char byte;
-
-typedef long long longlong;
-typedef unsigned long long ulonglong;
-
-typedef int bool;
-
-#ifndef true
-#define true 1
-#endif
-
-#ifndef false
-#define false 0
-#endif
-
-typedef int code();
-
-extern int LZCOUNT();
-
-#define CONCAT11(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT12(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 16) | \
-     ((unsigned int)(b) & 0xffffU))
-
-#define CONCAT13(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 24) | \
-     ((unsigned int)(b) & 0xffffffU))
-
-#define CONCAT14(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 32) | \
-     ((unsigned long long)(b) & 0xffffffffULL))
-
-#define CONCAT15(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 40) | \
-     ((unsigned long long)(b) & 0xffffffffffULL))
-
-#define CONCAT16(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 48) | \
-     ((unsigned long long)(b) & 0xffffffffffffULL))
-
-#define CONCAT17(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 56) | \
-     ((unsigned long long)(b) & 0xffffffffffffffULL))
-
-#define CONCAT21(a,b) \
-    ((((unsigned int)(a) & 0xffffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT22(a,b) \
-    ((((unsigned int)(a) & 0xffffU) << 16) | \
-     ((unsigned int)(b) & 0xffffU))
-
-#define CONCAT31(a,b) \
-    ((((unsigned int)(a) & 0xffffffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT44(a,b) \
-    ((((unsigned long long)(a)) << 32) | \
-     ((unsigned int)(b)))
-
-#define CARRY4(a,b) \
-    ((uint)(a) > (uint)(0xffffffffU - (uint)(b)))
-
-#define SCARRY4(a,b) \
-    ((((int)(a) < 0) == ((int)(b) < 0)) && \
-     (((int)((uint)(a) + (uint)(b)) < 0) != \
-      ((int)(a) < 0)))
-
-#define SBORROW4(a,b) \
-    ((((int)(a) < 0) != ((int)(b) < 0)) && \
-     (((int)((uint)(a) - (uint)(b)) < 0) != \
-      ((int)(a) < 0)))
-
-extern int func_0200b724();
-extern int func_0200b74c();
-extern int func_0200b7f0();
-
-int func_0200b848(int param_1,uint param_2)
-
+#pragma thumb off
+/* ARM command dispatcher: reconstructed from all 35 jump-table entries. */
+typedef unsigned int U;
+typedef U (*Call)();
+extern U func_0200b724(U);
+extern U func_0200b7f0(U,U);
+extern void func_0200b74c(U,U);
+#define W(a,o) (*(U *)((a)+(o)))
+U func_0200b848(U ctx,U cmd)
 {
-  int iVar5;
-  undefined4 uVar6;
-  int *piVar7;
-  undefined4 *puVar8;
-  code *pcVar9;
-  int iVar1;
-  int iVar2;
-  undefined4 *puVar3;
-  int *piVar4;
-
-  iVar1 = *(int *)(param_1 + 8);
-  puVar8 = *(undefined4 **)(iVar1 + 0x24);
-  if (0x22 < param_2) {
-    iVar1 = 4;
-    goto LAB_0200bb78;
-  }
-  if (puVar8[param_2] == 0) {
-    iVar1 = 4;
-    goto LAB_0200bb78;
-  }
-  iVar2 = param_1;
-  switch(param_2) {
-  case 0:
-    piVar7 = *(int **)(param_1 + 0x10);
-    pcVar9 = (code *)*puVar8;
-    goto LAB_0200b91c;
-  case 1:
-    piVar7 = *(int **)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[1];
-LAB_0200b91c:
-    piVar4 = piVar7 + 1;
-    iVar5 = *piVar7;
-    break;
-  case 2:
-    pcVar9 = (code *)puVar8[2];
-    piVar4 = *(int **)(param_1 + 0x10);
-    goto LAB_0200b93c;
-  case 3:
-    puVar3 = *(undefined4 **)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[3];
-    goto LAB_0200b954;
-  case 4:
-    piVar7 = *(int **)(param_1 + 0x10);
-    piVar4 = piVar7 + 2;
-    iVar5 = piVar7[1];
-    pcVar9 = (code *)puVar8[4];
-    iVar2 = *piVar7;
-    break;
-  case 5:
-    iVar5 = **(int **)(param_1 + 0x10);
-    piVar4 = (int *)(*(int **)(param_1 + 0x10))[1];
-    pcVar9 = (code *)puVar8[5];
-    break;
-  case 6:
-    piVar4 = *(int **)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[6];
-    goto LAB_0200b93c;
-  case 7:
-    iVar5 = *(int *)(*(int *)(param_1 + 0x10) + 4);
-    piVar4 = *(int **)(*(int *)(param_1 + 0x10) + 8);
-    pcVar9 = (code *)puVar8[7];
-    break;
-  case 8:
-    pcVar9 = (code *)puVar8[8];
-    goto LAB_0200ba94;
-  case 9:
-    (*(code *)puVar8[9])();
-    return 0;
-  case 10:
-    (*(code *)puVar8[10])();
-    return 0;
-  case 0xb:
-    (*(code *)puVar8[0xb])();
-    return 0;
-  case 0xc:
-    (*(code *)puVar8[0xc])();
-    return 0;
-  case 0xd:
-    iVar5 = **(int **)(param_1 + 0x10);
-    piVar4 = (int *)(*(int **)(param_1 + 0x10))[1];
-    pcVar9 = (code *)puVar8[0xd];
-    break;
-  case 0xe:
-    iVar5 = *(int *)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[0xe];
-    piVar4 = *(int **)(iVar5 + 4);
-    break;
-  case 0xf:
-    uVar6 = *(undefined4 *)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[0xf];
-    goto LAB_0200b958;
-  case 0x10:
-    uVar6 = *(undefined4 *)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[0x10];
-    goto LAB_0200b958;
-  case 0x11:
-    (*(code *)puVar8[0x11])();
-    return 0;
-  case 0x12:
-    (*(code *)puVar8[0x12])();
-    return 0;
-  case 0x13:
-    pcVar9 = (code *)puVar8[0x13];
-    iVar2 = *(int *)(param_1 + 0x10);
-    goto LAB_0200ba94;
-  case 0x14:
-    piVar7 = *(int **)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[0x14];
-    goto LAB_0200baf4;
-  case 0x15:
-    puVar3 = *(undefined4 **)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[0x15];
-    goto LAB_0200bab0;
-  case 0x16:
-    piVar7 = *(int **)(param_1 + 0x10);
-    iVar5 = piVar7[1];
-    piVar4 = (int *)piVar7[2];
-    pcVar9 = (code *)puVar8[0x16];
-    iVar2 = *piVar7;
-    break;
-  case 0x17:
-    piVar7 = *(int **)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[0x17];
-    goto LAB_0200baf4;
-  case 0x18:
-    piVar7 = *(int **)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[0x18];
-    goto LAB_0200baf4;
-  case 0x19:
-    piVar7 = *(int **)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[0x19];
-LAB_0200baf4:
-    iVar5 = piVar7[1];
-    piVar4 = (int *)piVar7[2];
-    iVar2 = *piVar7;
-    break;
-  case 0x1a:
-    puVar3 = *(undefined4 **)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[0x1a];
-LAB_0200bab0:
-    iVar1 = (*pcVar9)(iVar1,*puVar3,puVar3[1]);
-    goto LAB_0200bb78;
-  case 0x1b:
-    piVar7 = *(int **)(param_1 + 0x10);
-    iVar5 = piVar7[1];
-    piVar4 = (int *)piVar7[2];
-    pcVar9 = (code *)puVar8[0x1b];
-    iVar2 = *piVar7;
-    break;
-  case 0x1c:
-    pcVar9 = (code *)puVar8[0x1c];
-    iVar2 = **(int **)(param_1 + 0x10);
-    goto LAB_0200ba94;
-  case 0x1d:
-  default:
-    iVar1 = 4;
-    goto LAB_0200bb78;
-  case 0x1e:
-    pcVar9 = (code *)puVar8[0x1e];
-    goto LAB_0200ba94;
-  case 0x1f:
-    puVar3 = *(undefined4 **)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[0x1f];
-LAB_0200b954:
-    uVar6 = *puVar3;
-LAB_0200b958:
-    iVar1 = (*pcVar9)(iVar1,param_1,uVar6);
-    goto LAB_0200bb78;
-  case 0x20:
-    iVar5 = **(int **)(param_1 + 0x10);
-    piVar4 = (int *)(*(int **)(param_1 + 0x10))[1];
-    pcVar9 = (code *)puVar8[0x20];
-    break;
-  case 0x21:
-    pcVar9 = (code *)puVar8[0x21];
-LAB_0200ba94:
-    iVar1 = (*pcVar9)(iVar1,iVar2);
-    goto LAB_0200bb78;
-  case 0x22:
-    piVar4 = *(int **)(param_1 + 0x10);
-    pcVar9 = (code *)puVar8[0x22];
-LAB_0200b93c:
-    iVar5 = *piVar4;
-    piVar4 = (int *)piVar4[1];
-  }
-  iVar1 = (*pcVar9)(iVar1,iVar2,iVar5,piVar4);
-LAB_0200bb78:
-  iVar2 = func_0200b724(param_2);
-  if (iVar2 == 0) {
-    if (!((*(uint *)(param_1 + 0xc) & 4) == 0)) {
-      iVar1 = func_0200b7f0(param_1,iVar1);
-    } else {
-      if (iVar1 != 0x100) {
-        func_0200b74c(param_1,iVar1);
-      }
+    U object=W(ctx,8),result;
+    Call *table=(Call *)W(object,36);
+    U *args;
+    if(cmd>=35) result=4;
+    else if(!table[cmd]) result=4;
+    else switch(cmd) {
+    case 0: args=(U *)W(ctx,16); result=table[0](object,ctx,args[0],args+1); break;
+    case 1: args=(U *)W(ctx,16); result=table[1](object,ctx,args[0],args+1); break;
+    case 2: args=(U *)W(ctx,16); result=table[2](object,ctx,args[0],args[1]); break;
+    case 3: args=(U *)W(ctx,16); result=table[3](object,ctx,args[0]); break;
+    case 4: args=(U *)W(ctx,16); result=table[4](object,args[0],args[1],args+2,args[3]); break;
+    case 5: args=(U *)W(ctx,16); result=table[5](object,ctx,args[0],args[1],args+2); break;
+    case 6: args=(U *)W(ctx,16); result=table[6](object,ctx,args[0],args[1]); break;
+    case 7: args=(U *)W(ctx,16); result=table[7](object,ctx,args[1],args[2],args); break;
+    case 8: result=table[8](object,ctx); break;
+    case 9: table[9](object); return 0;
+    case 10: table[10](object); return 0;
+    case 11: table[11](object); return 0;
+    case 12: table[12](object); return 0;
+    case 13: args=(U *)W(ctx,16); result=table[13](object,ctx,args[0],args[1],args[2]); break;
+    case 14: args=(U *)W(ctx,16); result=table[14](object,ctx,args,args[1]); break;
+    case 15: args=(U *)W(ctx,16); result=table[15](object,ctx,args); break;
+    case 16: args=(U *)W(ctx,16); result=table[16](object,ctx,args); break;
+    case 17: table[17](object); return 0;
+    case 18: table[18](object); return 0;
+    case 19: args=(U *)W(ctx,16); result=table[19](object,args); break;
+    case 20: args=(U *)W(ctx,16); result=table[20](object,args[0],args[1],args[2]); break;
+    case 21: args=(U *)W(ctx,16); result=table[21](object,args[0],args[1]); break;
+    case 22: args=(U *)W(ctx,16); result=table[22](object,args[0],args[1],args[2],args[3]); break;
+    case 23: args=(U *)W(ctx,16); result=table[23](object,args[0],args[1],args[2]); break;
+    case 24: args=(U *)W(ctx,16); result=table[24](object,args[0],args[1],args[2]); break;
+    case 25: args=(U *)W(ctx,16); result=table[25](object,args[0],args[1],args[2]); break;
+    case 26: args=(U *)W(ctx,16); result=table[26](object,args[0],args[1]); break;
+    case 27: args=(U *)W(ctx,16); result=table[27](object,args[0],args[1],args[2],args[3]); break;
+    case 28: args=(U *)W(ctx,16); result=table[28](object,args[0]); break;
+    case 30: result=table[30](object,ctx); break;
+    case 31: args=(U *)W(ctx,16); result=table[31](object,ctx,args[0]); break;
+    case 32: args=(U *)W(ctx,16); result=table[32](object,ctx,args[0],args[1],args[2]); break;
+    case 33: result=table[33](object,ctx); break;
+    case 34: args=(U *)W(ctx,16); result=table[34](object,ctx,args[0],args[1]); break;
+    default: result=4; break;
     }
-  }
-  return iVar1;
+    if(!func_0200b724(cmd)) {
+        if(W(ctx,12)&4) result=func_0200b7f0(ctx,result);
+        else if(result!=256) func_0200b74c(ctx,result);
+    }
+    return result;
 }

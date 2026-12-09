@@ -1,237 +1,48 @@
-typedef unsigned char undefined;
-typedef unsigned char undefined1;
-typedef unsigned short undefined2;
-typedef unsigned int undefined4;
-typedef unsigned long long undefined8;
-
-typedef unsigned int uint;
-typedef unsigned short ushort;
-typedef unsigned char uchar;
-typedef signed char sbyte;
-typedef unsigned char byte;
-
-typedef long long longlong;
-typedef unsigned long long ulonglong;
-
-typedef int bool;
-
-#ifndef true
-#define true 1
-#endif
-
-#ifndef false
-#define false 0
-#endif
-
-typedef int code();
-
-extern int LZCOUNT();
-
-#define CONCAT11(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT12(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 16) | \
-     ((unsigned int)(b) & 0xffffU))
-
-#define CONCAT13(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 24) | \
-     ((unsigned int)(b) & 0xffffffU))
-
-#define CONCAT14(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 32) | \
-     ((unsigned long long)(b) & 0xffffffffULL))
-
-#define CONCAT15(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 40) | \
-     ((unsigned long long)(b) & 0xffffffffffULL))
-
-#define CONCAT16(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 48) | \
-     ((unsigned long long)(b) & 0xffffffffffffULL))
-
-#define CONCAT17(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 56) | \
-     ((unsigned long long)(b) & 0xffffffffffffffULL))
-
-#define CONCAT21(a,b) \
-    ((((unsigned int)(a) & 0xffffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT22(a,b) \
-    ((((unsigned int)(a) & 0xffffU) << 16) | \
-     ((unsigned int)(b) & 0xffffU))
-
-#define CONCAT31(a,b) \
-    ((((unsigned int)(a) & 0xffffffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT44(a,b) \
-    ((((unsigned long long)(a)) << 32) | \
-     ((unsigned int)(b)))
-
-#define CARRY4(a,b) \
-    ((uint)(a) > (uint)(0xffffffffU - (uint)(b)))
-
-#define SCARRY4(a,b) \
-    ((((int)(a) < 0) == ((int)(b) < 0)) && \
-     (((int)((uint)(a) + (uint)(b)) < 0) != \
-      ((int)(a) < 0)))
-
-#define SBORROW4(a,b) \
-    ((((int)(a) < 0) != ((int)(b) < 0)) && \
-     (((int)((uint)(a) - (uint)(b)) < 0) != \
-      ((int)(a) < 0)))
-
-extern int func_020099f0();
-
-void func_020137dc(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
-
+#pragma thumb off
+/* Packed configuration word decoder. Constant pool verified separately. */
+typedef unsigned int U;
+extern U *data_020778a0;
+extern void func_020099f0(void *,int,U);
+#define W(o) (*(U *)((unsigned char *)state+(o)))
+#define H(o) (*(unsigned char *)((unsigned char *)state+(o)))
+void func_020137dc(U packed)
 {
-  undefined4 uVar1;
-  uint uVar2;
-  undefined4 uVar3;
-  uint uVar4;
-  uint uVar5;
-  int iVar6;
-
-  iVar6 = (*(short *)0x02013b00);
-  func_020099f0(iVar6 + 0x18,0,0x48,param_4,param_4);
-  uVar3 = ((unsigned int)0x0000203f);
-  *(uint *)(iVar6 + 4) = param_1;
-  *(undefined4 *)(iVar6 + 0x58) = uVar3;
-  if (param_1 == 0) {
-    return;
-  }
-  uVar4 = 1 << ((int)param_1 >> 8 & 0xffU);
-  uVar5 = param_1 & 0xff;
-  *(uint *)(iVar6 + 0x18) = uVar4;
-  *(undefined1 *)(iVar6 + 0x54) = 0xff;
-  uVar2 = (int)param_1 >> 0x10 & 0xff;
-  if (uVar5 != 1) {
-    if (uVar5 != 2) {
-      if ((uVar5 == 3) && (uVar4 == 0x2000 || uVar4 == 0x8000)) {
-        *(uint *)(iVar6 + 0x24) = uVar4;
-        *(uint *)(iVar6 + 0x1c) = uVar4;
-        *(undefined4 *)(iVar6 + 0x28) = 2;
-        *(undefined1 *)(iVar6 + 0x54) = 0;
-        *(uint *)(iVar6 + 0x58) = *(uint *)(iVar6 + 0x58) | 0x4340;
-        return;
-      }
-      goto LAB_02013ae0;
-    }
-    if (uVar4 <= 0x100000) {
-      if (uVar4 < 0x100000) {
-        if (uVar4 <= 0x40000) {
-          if (uVar4 != 0x40000) goto LAB_02013ae0;
+    U *state=data_020778a0;
+    U zero=0,kind,bit,sub,mask;
+    func_020099f0((unsigned char *)state+24,0,72);
+    W(4)=packed; W(88)=8255;
+    if(!packed) return;
+    bit=(packed>>8)&255; mask=(1U<<(bit&31)) & (0U-(bit<32));
+    kind=packed&255; sub=(packed>>16)&255;
+    W(24)=mask; H(84)=255;
+    if(kind==1) {
+        switch(mask) {
+        case 512: W(36)=16; W(40)=1; W(44)=5; H(84)=240; break;
+        case 8192: W(36)=32; W(40)=2; W(44)=5; H(84)=zero; break;
+        case 65536: W(36)=128; W(40)=2; W(44)=10; H(84)=zero; break;
+        case 131072: W(36)=256; W(40)=3; W(44)=5; H(84)=zero; break;
+        default: goto invalid;
         }
-        else if (uVar4 != 0x80000) goto LAB_02013ae0;
-      }
-      *(undefined4 *)(iVar6 + 0x30) = 0x19;
-      *(undefined4 *)(iVar6 + 0x34) = 300;
-      uVar3 = ((unsigned int)0x02013b08);
-      *(undefined4 *)(iVar6 + 0x50) = 300;
-      *(undefined4 *)(iVar6 + 0x40) = uVar3;
-      uVar4 = *(uint *)(iVar6 + 0x58) | 0x480;
+        W(28)=W(36); W(88)|=0x4340; return;
     }
-    else if (uVar4 <= 0x400000) {
-      if (uVar4 < 0x400000) {
-        if (uVar4 != 0x200000) goto LAB_02013ae0;
-        *(undefined4 *)(iVar6 + 0x30) = 0x17;
-        *(undefined4 *)(iVar6 + 0x34) = 300;
-        *(undefined4 *)(iVar6 + 0x40) = 500;
-        uVar3 = ((unsigned int)0x00002710);
-        *(undefined4 *)(iVar6 + 0x44) = 5000;
-        uVar1 = ((unsigned int)0x02013b10);
-        *(undefined4 *)(iVar6 + 0x38) = uVar3;
-        *(undefined4 *)(iVar6 + 0x3c) = uVar1;
-        *(undefined1 *)(iVar6 + 0x54) = 0;
-        uVar4 = *(uint *)(iVar6 + 0x58) | 0x5480;
-      }
-      else {
-        *(undefined4 *)(iVar6 + 0x40) = 600;
-        *(undefined4 *)(iVar6 + 0x44) = 3000;
-        *(undefined4 *)(iVar6 + 0x48) = 0x46;
-        uVar3 = ((unsigned int)0x000059d8);
-        *(undefined4 *)(iVar6 + 0x4c) = 0x96;
-        uVar1 = ((unsigned int)0x02013b18);
-        *(undefined4 *)(iVar6 + 0x38) = uVar3;
-        *(undefined4 *)(iVar6 + 0x3c) = uVar1;
-        *(undefined1 *)(iVar6 + 0x54) = 0;
-        *(undefined4 *)(iVar6 + 0x20) = 0x1000;
-        uVar4 = *(uint *)(iVar6 + 0x58) | 0xd000;
-      }
+    if(kind==2) {
+        switch(mask) {
+        case 262144: case 524288: case 1048576:
+            W(48)=25; W(52)=300; W(80)=300; W(64)=5000; W(88)|=0x480; break;
+        case 2097152:
+            W(48)=23; W(52)=300; W(64)=500; W(68)=5000; W(56)=10000; W(60)=60000; H(84)=zero; W(88)|=0x480; W(88)|=0x5000; break;
+        case 4194304:
+            W(64)=600; W(68)=3000; W(72)=70; W(76)=150; W(56)=23000; W(60)=800000; H(84)=zero; W(32)=4096; W(88)|=0xd000; break;
+        case 8388608:
+            if(sub==0 || sub==1) { W(64)=1000; W(68)=3000; W(56)=68000; W(60)=160000; H(84)=sub?132:zero; W(88)|=0x5000; }
+            break;
+        default: goto invalid;
+        }
+        W(28)=65536; W(36)=256; W(40)=3; W(44)=5; W(88)|=0xb40; return;
     }
-    else {
-      if (uVar4 != 0x800000) goto LAB_02013ae0;
-      if (uVar2 == 0) {
-        *(undefined4 *)(iVar6 + 0x40) = 1000;
-        uVar3 = ((unsigned int)0x000109a0);
-        *(undefined4 *)(iVar6 + 0x44) = 3000;
-        uVar1 = ((unsigned int)0x02013b20);
-        *(undefined4 *)(iVar6 + 0x38) = uVar3;
-        *(undefined4 *)(iVar6 + 0x3c) = uVar1;
-        *(undefined1 *)(iVar6 + 0x54) = 0;
-      }
-      else {
-        if (uVar2 != 1) goto LAB_02013a70;
-        *(undefined4 *)(iVar6 + 0x40) = 1000;
-        uVar3 = ((unsigned int)0x000109a0);
-        *(undefined4 *)(iVar6 + 0x44) = 3000;
-        uVar1 = ((unsigned int)0x02013b20);
-        *(undefined4 *)(iVar6 + 0x38) = uVar3;
-        *(undefined4 *)(iVar6 + 0x3c) = uVar1;
-        *(undefined1 *)(iVar6 + 0x54) = 0x84;
-      }
-      uVar4 = *(uint *)(iVar6 + 0x58) | 0x5000;
+    if(kind==3 && (mask==8192 || mask==32768)) {
+        W(36)=mask; W(28)=mask; W(40)=2; H(84)=zero; W(88)|=0x4340; return;
     }
-    *(uint *)(iVar6 + 0x58) = uVar4;
-LAB_02013a70:
-    *(undefined4 *)(iVar6 + 0x1c) = 0x10000;
-    *(undefined4 *)(iVar6 + 0x24) = 0x100;
-    *(undefined4 *)(iVar6 + 0x28) = 3;
-    *(undefined4 *)(iVar6 + 0x2c) = 5;
-    *(uint *)(iVar6 + 0x58) = *(uint *)(iVar6 + 0x58) | 0xb40;
-    return;
-  }
-  if (uVar4 <= 0x2000) {
-    if (uVar4 < 0x2000) {
-      if (uVar4 != 0x200) goto LAB_02013ae0;
-      *(undefined4 *)(iVar6 + 0x24) = 0x10;
-      *(undefined4 *)(iVar6 + 0x28) = 1;
-      *(undefined4 *)(iVar6 + 0x2c) = 5;
-      *(undefined1 *)(iVar6 + 0x54) = 0xf0;
-      goto LAB_020138e0;
-    }
-    *(undefined4 *)(iVar6 + 0x24) = 0x20;
-    uVar3 = 2;
-LAB_020138d0:
-    *(undefined4 *)(iVar6 + 0x28) = uVar3;
-    uVar3 = 5;
-  }
-  else {
-    if (0x10000 < uVar4) {
-      if (uVar4 != 0x20000) goto LAB_02013ae0;
-      *(undefined4 *)(iVar6 + 0x24) = 0x100;
-      uVar3 = 3;
-      goto LAB_020138d0;
-    }
-    if (uVar4 != 0x10000) {
-LAB_02013ae0:
-      *(undefined4 *)(iVar6 + 4) = 0;
-      *(undefined4 *)(iVar6 + 0x18) = 0;
-      *(undefined4 *)(*(unsigned int *)0x02013b00) = 3;
-      return;
-    }
-    *(undefined4 *)(iVar6 + 0x24) = 0x80;
-    *(undefined4 *)(iVar6 + 0x28) = 2;
-    uVar3 = 10;
-  }
-  *(undefined4 *)(iVar6 + 0x2c) = uVar3;
-  *(undefined1 *)(iVar6 + 0x54) = 0;
-LAB_020138e0:
-  *(undefined4 *)(iVar6 + 0x1c) = *(undefined4 *)(iVar6 + 0x24);
-  *(uint *)(iVar6 + 0x58) = *(uint *)(iVar6 + 0x58) | 0x4340;
-  return;
+invalid:
+    W(4)=0; W(24)=0; *data_020778a0=3;
 }

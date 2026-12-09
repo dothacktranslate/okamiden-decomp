@@ -3,14 +3,14 @@
 <!-- OKAMIDEN_PROGRESS_BEGIN -->
 ## Decompilation progress
 
-![Exact functions: 31.73%](https://img.shields.io/badge/Exact%20functions-31.73%25-2878bc) ![Exact bytes: 8.02%](https://img.shields.io/badge/Exact%20bytes-8.02%25-2878bc) ![Fuzzy functions: 70.95%](https://img.shields.io/badge/Fuzzy%20functions-70.95%25-298b57) ![Fuzzy bytes: 56.37%](https://img.shields.io/badge/Fuzzy%20bytes-56.37%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: V44](https://img.shields.io/badge/Version-V44-8655b5)
+![Exact functions: 31.73%](https://img.shields.io/badge/Exact%20functions-31.73%25-2878bc) ![Exact bytes: 8.02%](https://img.shields.io/badge/Exact%20bytes-8.02%25-2878bc) ![Fuzzy functions: 71.01%](https://img.shields.io/badge/Fuzzy%20functions-71.01%25-298b57) ![Fuzzy bytes: 56.62%](https://img.shields.io/badge/Fuzzy%20bytes-56.62%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: V45](https://img.shields.io/badge/Version-V45-8655b5)
 
 | Metric | Recovered / total | Progress |
 |---|---:|---:|
 | Exact functions | 1,029 / 3,243 | 31.73% |
 | Exact bytes | 34,624 / 431,680 | 8.02% |
-| Fuzzy function matching | — | 70.95% |
-| Fuzzy byte matching | — | 56.37% |
+| Fuzzy function matching | — | 71.01% |
+| Fuzzy byte matching | — | 56.62% |
 
 Exact matching is verified machine-code recovery. Fuzzy matching is a similarity estimate, not a measure of playable recompilation or proven behavioral equivalence.
 
@@ -23,7 +23,7 @@ Exact matching is verified machine-code recovery. Fuzzy matching is a similarity
 | 1,000 exact functions | ✅ Achieved |
 | 30% exact function matching | ✅ Achieved |
 | 70% fuzzy function matching | ✅ Achieved |
-| 71% fuzzy function matching | Approaching |
+| 71% fuzzy function matching | ✅ Achieved |
 | 8% exact byte matching | ✅ Achieved |
 | 56% fuzzy byte matching | ✅ Achieved |
 | 57% fuzzy byte matching | Approaching |
@@ -35,7 +35,7 @@ Exact matching is verified machine-code recovery. Fuzzy matching is a similarity
 | 100% exact byte matching | Upcoming |
 | Native recompilation | Long-term goal |
 
-*Last validated: 2026-12-09 — V44.*
+*Last validated: 2026-12-09 — V45.*
 
 <!-- OKAMIDEN_PROGRESS_END -->
 
