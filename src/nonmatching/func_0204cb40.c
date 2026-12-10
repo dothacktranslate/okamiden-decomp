@@ -102,7 +102,7 @@ void func_0204cb40(int param_1,int param_2,undefined4 param_3,undefined4 param_4
   } } } else { { {
     uVar1 = *(volatile undefined4 *)(param_1 + 0x30);
   } } } } }
-  func_0204c9c8(*(undefined4 *)(param_1 + 0x14),uVar1,4,param_2,param_4);
+  func_0204c9c8(*(undefined4 *)(param_1 + 0x14),uVar1,4,param_2);
   iVar4 = 0;
   if (*(int *)(param_2 + 0xc) == 0) {
     iVar4 = *(int *)(param_1 + 0x38);

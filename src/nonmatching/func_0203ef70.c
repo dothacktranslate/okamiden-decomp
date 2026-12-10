@@ -13,8 +13,7 @@ void func_0203ef70(U dst,U src,U unused2,U unused3,const U *words,const U *vec)
     U obj=*func_020433d4(W(src,12));
     U i,off,a,b,p;
     for(i=0;i<8;i++) {
-        a=*words++; b=*words++;
-        W(dst,100+8*i)=a; W(dst,104+8*i)=b;
+        a=*words++; W(dst,100+8*i)=a; b=*words++; W(dst,104+8*i)=b;
     }
     W(dst,164)=vec[0]; W(dst,168)=vec[1]; W(dst,172)=vec[2];
     H16(dst,276)=(H)W(obj,36);

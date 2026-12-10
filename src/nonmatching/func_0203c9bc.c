@@ -87,17 +87,17 @@ extern int LZCOUNT();
       ((int)(a) < 0)))
 
 extern int func_0205f0cc();
-extern int func_0x01ffbee4();
+extern int func_01ffbee4();
 
 undefined2 func_0203c9bc(int param_1)
 
 {
   undefined2 uVar1;
-  int iVar2;
+  uint iVar2;
   undefined1 auStack_18 [16];
 
-  iVar2 = *(int *)(param_1 + 0x14);
-  func_0x01ffbee4(auStack_18);
+  iVar2 = *(uint *)(param_1 + 0x14);
+  func_01ffbee4(auStack_18);
   if (!(iVar2 == 0)) {
     iVar2 = iVar2 + 0x40;
   } else {
@@ -109,5 +109,5 @@ undefined2 func_0203c9bc(int param_1)
   else {
     uVar1 = func_0205f0cc(iVar2,auStack_18);
   }
-  return uVar1;
+  { unsigned int v42_result = (unsigned int)(uVar1); return v42_result; }
 }

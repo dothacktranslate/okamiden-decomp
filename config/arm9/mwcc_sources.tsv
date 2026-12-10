@@ -1033,3 +1033,7 @@ src/main/func_0203b6d8.c	-O1 -interworking
 src/main/func_0202046c.c	-O2 -interworking
 src/main/func_0200f9c4.c	-O2 -interworking
 src/main/func_02003804.c	-O2 -interworking
+src/main/func_0200dc94.c	-O2 -interworking
+src/main/func_0200dcd8.c	-O2 -interworking
+src/main/func_0200bdf8.c	-O2 -interworking
+src/main/func_0204cc28.c	-O2 -interworking
