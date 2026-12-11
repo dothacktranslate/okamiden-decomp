@@ -3,14 +3,14 @@
 <!-- OKAMIDEN_PROGRESS_BEGIN -->
 ## Decompilation progress
 
-![Exact functions: 32.22%](https://img.shields.io/badge/Exact%20functions-32.22%25-2878bc) ![Exact bytes: 8.41%](https://img.shields.io/badge/Exact%20bytes-8.41%25-2878bc) ![Fuzzy functions: 71.06%](https://img.shields.io/badge/Fuzzy%20functions-71.06%25-298b57) ![Fuzzy bytes: 56.74%](https://img.shields.io/badge/Fuzzy%20bytes-56.74%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: V49](https://img.shields.io/badge/Version-V49-8655b5)
+![Exact functions: 32.47%](https://img.shields.io/badge/Exact%20functions-32.47%25-2878bc) ![Exact bytes: 8.58%](https://img.shields.io/badge/Exact%20bytes-8.58%25-2878bc) ![Fuzzy functions: 71.08%](https://img.shields.io/badge/Fuzzy%20functions-71.08%25-298b57) ![Fuzzy bytes: 56.75%](https://img.shields.io/badge/Fuzzy%20bytes-56.75%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: V50](https://img.shields.io/badge/Version-V50-8655b5)
 
 | Metric | Recovered / total | Progress |
 |---|---:|---:|
-| Exact functions | 1,045 / 3,243 | 32.22% |
-| Exact bytes | 36,322 / 431,680 | 8.41% |
-| Fuzzy function matching | — | 71.06% |
-| Fuzzy byte matching | — | 56.74% |
+| Exact functions | 1,053 / 3,243 | 32.47% |
+| Exact bytes | 37,046 / 431,680 | 8.58% |
+| Fuzzy function matching | — | 71.08% |
+| Fuzzy byte matching | — | 56.75% |
 
 Exact matching is verified machine-code recovery. Fuzzy matching is a similarity estimate, not a measure of playable recompilation or proven behavioral equivalence.
 
@@ -27,7 +27,7 @@ Exact matching is verified machine-code recovery. Fuzzy matching is a similarity
 | 8% exact byte matching | ✅ Achieved |
 | 56% fuzzy byte matching | ✅ Achieved |
 | 57% fuzzy byte matching | Approaching |
-| One-third exact function matching | Upcoming |
+| One-third exact function matching | Approaching |
 | 1,100 exact functions | Upcoming |
 | 75% fuzzy function matching | Upcoming |
 | 60% fuzzy byte matching | Upcoming |
@@ -35,7 +35,7 @@ Exact matching is verified machine-code recovery. Fuzzy matching is a similarity
 | 100% exact byte matching | Upcoming |
 | Native recompilation | Long-term goal |
 
-*Last validated: 2026-12-11 — V49.*
+*Last validated: 2026-12-11 — V50.*
 
 <!-- OKAMIDEN_PROGRESS_END -->
 
