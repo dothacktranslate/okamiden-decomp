@@ -1041,3 +1041,10 @@ src/main/func_020446f0.c	-O2 -interworking
 src/main/func_020233f0.c	-O2 -interworking
 src/main/func_0204fca0.c	-O2 -interworking
 src/main/func_0204cb40.c	-O2 -interworking
+src/main/func_02014874.c	-O2,p -interworking
+src/main/func_02045708.c	-O2 -interworking
+src/main/func_02044e80.c	-O2 -interworking
+src/main/func_02043a14.c	-O2 -interworking
+src/main/func_02038854.c	-O2 -interworking
+src/main/func_02065eec.c	-O2 -interworking
+src/main/func_020145c8.c	-O2,p -interworking
