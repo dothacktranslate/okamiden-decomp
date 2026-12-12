@@ -4,12 +4,12 @@ OKAMIDEN DECOMPILATION PROGRESS
 Primary Stable V2 progress
 --------------------------
 Fuzzy-equivalent code:
-  245378.556765 / 431680
-  56.842698%
+  245411.079718 / 431680
+  56.850232%
 
 Fuzzy-equivalent functions:
-  2309.653145 / 3243
-  71.219647%
+  2309.722474 / 3243
+  71.221785%
 
 Strict exact progress
 ---------------------
