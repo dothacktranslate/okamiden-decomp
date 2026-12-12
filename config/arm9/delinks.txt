@@ -4407,3 +4407,15 @@ src/main/func_020436ec.c:
 src/main/func_02048bd8.c:
     complete
     .text       start:0x02048bd8 end:0x02048c28
+
+src/main/func_020248e4.c:
+    complete
+    .text       start:0x020248e4 end:0x02024910
+
+src/main/func_0204654c.c:
+    complete
+    .text       start:0x0204654c end:0x02046598
+
+src/main/func_02050d28.c:
+    complete
+    .text       start:0x02050d28 end:0x02050d78

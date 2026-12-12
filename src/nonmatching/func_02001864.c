@@ -16,17 +16,6 @@ void func_02001864(const S *a,const S *b,S *out) {
     d[10]=(S)(U)((P(a[9],b[1]) + P(a[10],b[4]) + P(a[11],b[7])) >> 12) + (U)b[10];
     d[9]=(S)(U)((P(a[9],b[0]) + P(a[10],b[3]) + P(a[11],b[6])) >> 12) + (U)b[9];
     if(out==b) {
-        out[0]=tmp[0];
-        out[1]=tmp[1];
-        out[2]=tmp[2];
-        out[3]=tmp[3];
-        out[4]=tmp[4];
-        out[5]=tmp[5];
-        out[6]=tmp[6];
-        out[7]=tmp[7];
-        out[8]=tmp[8];
-        out[9]=tmp[9];
-        out[10]=tmp[10];
-        out[11]=tmp[11];
+        unsigned int i; for(i=0;i<12;i++)out[i]=tmp[i];
     }
 }
