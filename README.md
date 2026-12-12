@@ -3,14 +3,14 @@
 <!-- OKAMIDEN_PROGRESS_BEGIN -->
 ## Decompilation progress
 
-![Exact functions: 32.69%](https://img.shields.io/badge/Exact%20functions-32.69%25-2878bc) ![Exact bytes: 8.72%](https://img.shields.io/badge/Exact%20bytes-8.72%25-2878bc) ![Fuzzy functions: 71.10%](https://img.shields.io/badge/Fuzzy%20functions-71.10%25-298b57) ![Fuzzy bytes: 56.76%](https://img.shields.io/badge/Fuzzy%20bytes-56.76%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: V51](https://img.shields.io/badge/Version-V51-8655b5)
+![Exact functions: 32.96%](https://img.shields.io/badge/Exact%20functions-32.96%25-2878bc) ![Exact bytes: 8.91%](https://img.shields.io/badge/Exact%20bytes-8.91%25-2878bc) ![Fuzzy functions: 71.13%](https://img.shields.io/badge/Fuzzy%20functions-71.13%25-298b57) ![Fuzzy bytes: 56.78%](https://img.shields.io/badge/Fuzzy%20bytes-56.78%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: V52](https://img.shields.io/badge/Version-V52-8655b5)
 
 | Metric | Recovered / total | Progress |
 |---|---:|---:|
-| Exact functions | 1,060 / 3,243 | 32.69% |
-| Exact bytes | 37,630 / 431,680 | 8.72% |
-| Fuzzy function matching | — | 71.10% |
-| Fuzzy byte matching | — | 56.76% |
+| Exact functions | 1,069 / 3,243 | 32.96% |
+| Exact bytes | 38,474 / 431,680 | 8.91% |
+| Fuzzy function matching | — | 71.13% |
+| Fuzzy byte matching | — | 56.78% |
 
 Exact matching is verified machine-code recovery. Fuzzy matching is a similarity estimate, not a measure of playable recompilation or proven behavioral equivalence.
 
@@ -25,17 +25,18 @@ Exact matching is verified machine-code recovery. Fuzzy matching is a similarity
 | 70% fuzzy function matching | ✅ Achieved |
 | 71% fuzzy function matching | ✅ Achieved |
 | 8% exact byte matching | ✅ Achieved |
+| 9% exact byte matching | Approaching |
 | 56% fuzzy byte matching | ✅ Achieved |
 | 57% fuzzy byte matching | Approaching |
 | One-third exact function matching | Approaching |
-| 1,100 exact functions | Upcoming |
+| 1,100 exact functions | Approaching |
 | 75% fuzzy function matching | Upcoming |
 | 60% fuzzy byte matching | Upcoming |
 | 50% exact function matching | Upcoming |
 | 100% exact byte matching | Upcoming |
 | Native recompilation | Long-term goal |
 
-*Last validated: 2026-12-11 — V51.*
+*Last validated: 2026-12-11 — V52.*
 
 <!-- OKAMIDEN_PROGRESS_END -->
 

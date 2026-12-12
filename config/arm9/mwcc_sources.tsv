@@ -1063,3 +1063,12 @@ src/main/func_0204484c.c	-O2,p -interworking
 src/main/func_020546b0.c	-O2 -interworking
 src/main/func_02047f68.c	-O2 -interworking
 src/main/func_020143e8.c	-O2 -interworking
+src/main/func_020449a4.c	-O2 -interworking
+src/main/func_02040b60.c	-O1,p -interworking
+src/main/func_0203c8e0.c	-O2 -interworking
+src/main/func_02012e20.c	-O2 -interworking
+src/main/func_02064cac.c	-O3 -interworking
+src/main/func_02036a08.c	-O2 -interworking
+src/main/func_02006818.c	-O2 -interworking
+src/main/func_0204aa44.c	-O2 -interworking
+src/main/func_02010210.c	-O2 -interworking
