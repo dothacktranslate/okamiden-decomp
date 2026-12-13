@@ -1101,3 +1101,4 @@ src/main/func_02036570.c	-O1 -interworking
 src/main/func_0200f3ac.c	-O1 -interworking
 src/main/func_02056974.c	-O2 -interworking
 src/main/func_0204ce68.c	-O2 -interworking
+src/main/func_0200b3c4.c	-O2 -interworking
