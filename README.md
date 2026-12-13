@@ -3,14 +3,14 @@
 <!-- OKAMIDEN_PROGRESS_BEGIN -->
 ## Decompilation progress
 
-![Exact functions: 33.86%](https://img.shields.io/badge/Exact%20functions-33.86%25-2878bc) ![Exact bytes: 9.35%](https://img.shields.io/badge/Exact%20bytes-9.35%25-2878bc) ![Fuzzy functions: 71.26%](https://img.shields.io/badge/Fuzzy%20functions-71.26%25-298b57) ![Fuzzy bytes: 56.89%](https://img.shields.io/badge/Fuzzy%20bytes-56.89%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: V60](https://img.shields.io/badge/Version-V60-8655b5)
+![Exact functions: 33.86%](https://img.shields.io/badge/Exact%20functions-33.86%25-2878bc) ![Exact bytes: 9.35%](https://img.shields.io/badge/Exact%20bytes-9.35%25-2878bc) ![Fuzzy functions: 71.27%](https://img.shields.io/badge/Fuzzy%20functions-71.27%25-298b57) ![Fuzzy bytes: 56.91%](https://img.shields.io/badge/Fuzzy%20bytes-56.91%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: V61](https://img.shields.io/badge/Version-V61-8655b5)
 
 | Metric | Recovered / total | Progress |
 |---|---:|---:|
 | Exact functions | 1,098 / 3,243 | 33.86% |
 | Exact bytes | 40,354 / 431,680 | 9.35% |
-| Fuzzy function matching | — | 71.26% |
-| Fuzzy byte matching | — | 56.89% |
+| Fuzzy function matching | — | 71.27% |
+| Fuzzy byte matching | — | 56.91% |
 
 Exact matching is verified machine-code recovery. Fuzzy matching is a similarity estimate, not a measure of playable recompilation or proven behavioral equivalence.
 
@@ -31,7 +31,7 @@ Exact matching is verified machine-code recovery. Fuzzy matching is a similarity
 | 90% | — | — | — | — |
 | 100% | — | — | — | — |
 
-*Last validated: 2026-12-12 — V60.*
+*Last validated: 2026-12-12 — V61.*
 
 <!-- OKAMIDEN_PROGRESS_END -->
 
