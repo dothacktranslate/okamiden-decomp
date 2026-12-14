@@ -1,224 +1,125 @@
-typedef unsigned char undefined;
-typedef unsigned char undefined1;
-typedef unsigned short undefined2;
-typedef unsigned int undefined4;
-typedef unsigned long long undefined8;
-
-typedef unsigned int uint;
-typedef unsigned short ushort;
-typedef unsigned char uchar;
-typedef signed char sbyte;
-typedef unsigned char byte;
-
-typedef long long longlong;
-typedef unsigned long long ulonglong;
-
-typedef int bool;
-
-#ifndef true
-#define true 1
-#endif
-
-#ifndef false
-#define false 0
-#endif
-
-typedef int code();
-
-extern int LZCOUNT();
-
-#define CONCAT11(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT12(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 16) | \
-     ((unsigned int)(b) & 0xffffU))
-
-#define CONCAT13(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 24) | \
-     ((unsigned int)(b) & 0xffffffU))
-
-#define CONCAT14(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 32) | \
-     ((unsigned long long)(b) & 0xffffffffULL))
-
-#define CONCAT15(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 40) | \
-     ((unsigned long long)(b) & 0xffffffffffULL))
-
-#define CONCAT16(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 48) | \
-     ((unsigned long long)(b) & 0xffffffffffffULL))
-
-#define CONCAT17(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 56) | \
-     ((unsigned long long)(b) & 0xffffffffffffffULL))
-
-#define CONCAT21(a,b) \
-    ((((unsigned int)(a) & 0xffffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT22(a,b) \
-    ((((unsigned int)(a) & 0xffffU) << 16) | \
-     ((unsigned int)(b) & 0xffffU))
-
-#define CONCAT31(a,b) \
-    ((((unsigned int)(a) & 0xffffffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT44(a,b) \
-    ((((unsigned long long)(a)) << 32) | \
-     ((unsigned int)(b)))
-
-#define CARRY4(a,b) \
-    ((uint)(a) > (uint)(0xffffffffU - (uint)(b)))
-
-#define SCARRY4(a,b) \
-    ((((int)(a) < 0) == ((int)(b) < 0)) && \
-     (((int)((uint)(a) + (uint)(b)) < 0) != \
-      ((int)(a) < 0)))
-
-#define SBORROW4(a,b) \
-    ((((int)(a) < 0) != ((int)(b) < 0)) && \
-     (((int)((uint)(a) - (uint)(b)) < 0) != \
-      ((int)(a) < 0)))
-
-uint func_0201f190(uint param_1,uint param_2)
-
-{
-  bool bVar11;
-  int iVar10;
-  int iVar9;
-  uint uVar8;
-  uint uVar7;
-  uint uVar6;
-  bool bVar2;
-  uint uVar4;
-  uint uVar3;
-  int iVar5;
-  longlong lVar1;
-
-  uVar6 = (param_1 ^ param_2) & 0x80000000;
-  uVar7 = param_1 >> 0x17 & 0xff;
-  if (uVar7 == 0 || uVar7 == 0xff) {
-    if (uVar7 == 0) {
-      if ((param_1 & 0x7fffff) == 0) {
-        uVar7 = param_2 >> 0x17 & 0xff;
-        if (uVar7 == 0) {
-          return uVar6;
-        }
-        if (!(uVar7 < 0xff)) {} else {
-          return uVar6;
-        }
-        if ((param_2 & 0x7fffff) != 0) {
-          return 0x7fffffff;
-        }
-        return 0x7fffffff;
-      }
-      iVar5 = (param_1 & 0x7fffff) << 8;
-      iVar9 = LZCOUNT(iVar5);
-      uVar3 = iVar5 << iVar9;
-      uVar7 = 1 - iVar9;
-      uVar8 = param_2 >> 0x17 & 0xff;
-      if (uVar8 == 0) goto LAB_0201f2bc;
-      if (uVar8 != 0xff) {
-        uVar4 = param_2 << 8 | 0x80000000;
-        goto LAB_0201f1c4;
-      }
-      goto LAB_0201f254;
-    }
-    if ((param_1 & 0x7fffff) != 0) {
-      return 0x7fffffff;
-    }
-    uVar7 = param_2 * 0x200;
-    uVar3 = param_2 >> 0x17 & 0xff;
-    if (uVar3 == 0) {
-      if (!(uVar7 != 0)) {
-        return 0x7fffffff;
-      }
-      goto LAB_0201f328;
-    }
-    if (uVar3 < 0xff) goto LAB_0201f328;
-  }
-  else {
-    uVar3 = param_1 << 8 | 0x80000000;
-    uVar8 = param_2 >> 0x17 & 0xff;
-    if (uVar8 != 0 && uVar8 != 0xff) {
-      uVar4 = param_2 << 8 | 0x80000000;
-      goto LAB_0201f1c4;
-    }
-    if (uVar8 == 0) {
-LAB_0201f2bc:
-      if ((param_2 << 8 & 0x7fffffff) == 0) {
-        return uVar6;
-      }
-      uVar4 = param_2 << 8 & 0x7fffffff;
-      iVar5 = LZCOUNT(uVar4);
-      uVar4 = uVar4 << iVar5;
-      uVar8 = 1 - iVar5;
-LAB_0201f1c4:
-      iVar9 = uVar7 + uVar8;
-      lVar1 = (ulonglong)uVar4 * (ulonglong)uVar3;
-      iVar5 = (int)lVar1;
-      uVar7 = (uint)((ulonglong)lVar1 >> 0x20);
-      if (-1 < lVar1) {
-        uVar7 = uVar7 * 2;
-        iVar9 = iVar9 + -1;
-      }
-      iVar10 = iVar9 + -0x7f;
-      if (iVar10 < 0) {
-        if (iVar10 == -0x18) {
-          if ((uVar7 & 0x7fffffff) != 0) {
-            uVar6 = uVar6 + 1;
-          }
-          return uVar6;
-        }
-        if (iVar9 + -0x67 < 0) {
-          return uVar6;
-        }
-        if (iVar5 != 0) {
-          uVar7 = uVar7 | 1;
-        }
-        uVar3 = (uVar7 >> 8) >> (-iVar10 & 0xffU);
-        uVar6 = uVar6 | uVar3;
-        uVar7 = uVar7 << (iVar9 - 0x67U & 0xff);
-        if (uVar7 != 0) {
-          if ((uVar7 & 0x80000000) != 0) {
-            if ((uVar7 & 0x7fffffff) != 0) {
-              uVar6 = uVar6 + 1;
-            } else if ((uVar3 & 1) != 0) {
-              uVar6 = uVar6 + 1;
-            }
-            return uVar6;
-          }
-          return uVar6;
-        }
-        return uVar6;
-      }
-      if (0xfd < iVar10) {
-        return uVar6 | 0x7f800000;
-      }
-      uVar6 = (uVar6 | uVar7 >> 8) + iVar10 * 0x800000;
-      if ((uVar7 & 0x80) != 0) {
-        bVar2 = (uVar7 & 0x7f) == 0;
-        bVar11 = iVar5 == 0 && bVar2;
-        if (iVar5 == 0 && bVar2) {
-          bVar11 = (uVar6 & 1) == 0;
-        }
-        if (!bVar11) {
-          uVar6 = uVar6 + 1;
-        }
-        return uVar6;
-      }
-      return uVar6;
-    }
-LAB_0201f254:
-    uVar7 = param_2 & 0x7fffff;
-  }
-  if (uVar7 != 0) {
-    return 0x7fffffff;
-  }
-LAB_0201f328:
-  return uVar6 | 0x7f800000;
+#pragma thumb off
+ typedef unsigned int U; typedef unsigned long long Q;
+ #define SHIFT(T,I) do { if((I)&&!k&&((T)==1||(T)==2))k=32; if(!k){if((I)&&(T)==3){t=b;b=(C<<31)|(b>>1);sc=t&1U;}}else if((T)==0){sc=k<=32?((b>>(32-k))&1U):0;b=k<32?b<<k:0;}else if((T)==1){sc=k<=32?((b>>(k-1))&1U):0;b=k<32?b>>k:0;}else if((T)==2){sc=(b>>(k<32?k-1:31))&1U;b=(U)((int)b>>(k<32?k:31));}else{k&=31U;b=k?((b>>k)|(b<<(32-k))):b;sc=b>>31;} }while(0)
+U func_0201f190(U r0,U r1){U r2=0, r3=0, r4=0, r5=0, r6=0, r7=0, r8=0, r9=0, r10=0, r11=0, r12=0, r14=0; U a,b,z,t,k,sc,N=0,Z=0,C=0,V=0; Q q; goto L0;
+L0: a=r0;b=r1;k=0U;sc=C;SHIFT(0,1);z=a^b;r2=z;goto L4;
+L4: a=r2;b=2147483648U;sc=b>>31;z=a&b;r2=z;goto L8;
+L8: a=0U;b=255U;sc=C;z=b;r12=z;goto L12;
+L12: a=r12;b=r0;k=23U;sc=C;SHIFT(1,1);z=a&b;C=sc;N=z>>31;Z=(z==0);r3=z;goto L16;
+L16: a=0U;b=r0;k=8U;sc=C;SHIFT(0,1);z=b;r0=z;goto L20;
+L20: if(!Z){a=r3;b=255U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);}goto L24;
+L24: if(Z){goto L124;}goto L28;
+L28: a=r0;b=2147483648U;sc=b>>31;z=a|b;r0=z;goto L32;
+L32: a=r12;b=r1;k=23U;sc=C;SHIFT(1,1);z=a&b;C=sc;N=z>>31;Z=(z==0);r12=z;goto L36;
+L36: a=0U;b=r1;k=8U;sc=C;SHIFT(0,1);z=b;r1=z;goto L40;
+L40: if(!Z){a=r12;b=255U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);}goto L44;
+L44: if(Z){goto L188;}goto L48;
+L48: a=r1;b=2147483648U;sc=b>>31;z=a|b;r1=z;goto L52;
+L52: a=r3;b=r12;k=0U;sc=C;SHIFT(0,1);t=0U;z=a+b+t;r12=z;goto L56;
+L56: q=(Q)r0*(Q)r1;r1=(U)q;r3=(U)(q>>32);goto L60;
+L60: a=0U;b=r3;k=0U;sc=C;SHIFT(0,1);z=b;C=sc;N=z>>31;Z=(z==0);r0=z;goto L64;
+L64: if(!N){a=r0;b=r0;k=0U;sc=C;SHIFT(0,1);t=0U;z=a+b+t;r0=z;}goto L68;
+L68: if(!N){a=r12;b=1U;sc=C;t=1U-(1U);z=a-b-t;r12=z;}goto L72;
+L72: a=r12;b=127U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);r12=z;goto L76;
+L76: if(N){goto L328;}goto L80;
+L80: a=r12;b=254U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);goto L84;
+L84: if(N==V){goto L436;}goto L88;
+L88: a=r0;b=255U;sc=C;z=a&b;C=sc;N=z>>31;Z=(z==0);r3=z;goto L92;
+L92: a=r2;b=r0;k=8U;sc=C;SHIFT(1,1);z=a|b;r0=z;goto L96;
+L96: a=r0;b=r12;k=23U;sc=C;SHIFT(0,1);t=0U;z=a+b+t;r0=z;goto L100;
+L100: a=r3;b=128U;sc=C;z=a&b;C=sc;N=z>>31;Z=(z==0);goto L104;
+L104: if(Z){return r0;}goto L108;
+L108: a=r1;b=r3;k=25U;sc=C;SHIFT(0,1);z=a|b;C=sc;N=z>>31;Z=(z==0);r1=z;goto L112;
+L112: if(Z){a=r0;b=1U;sc=C;z=a&b;C=sc;N=z>>31;Z=(z==0);r3=z;}goto L116;
+L116: if(!Z){a=r0;b=1U;sc=C;t=0U;z=a+b+t;r0=z;}goto L120;
+L120: return r0;
+L124: a=r3;b=0U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);goto L128;
+L128: if(Z){goto L208;}goto L132;
+L132: a=0U;b=r0;k=1U;sc=C;SHIFT(0,1);z=b;C=sc;N=z>>31;Z=(z==0);r0=z;goto L136;
+L136: if(!Z){goto L420;}goto L140;
+L140: a=0U;b=r1;k=23U;sc=C;SHIFT(1,1);z=b;r12=z;goto L144;
+L144: a=0U;b=r1;k=9U;sc=C;SHIFT(0,1);z=b;r1=z;goto L148;
+L148: a=r12;b=255U;sc=C;z=a&b;C=sc;N=z>>31;Z=(z==0);r12=z;goto L152;
+L152: if(Z){goto L176;}goto L156;
+L156: a=r12;b=255U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);goto L160;
+L160: if(N!=V){goto L408;}goto L164;
+L164: a=r1;b=0U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);goto L168;
+L168: if(Z){goto L408;}goto L172;
+L172: goto L420;
+L176: a=r1;b=0U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);goto L180;
+L180: if(Z){goto L428;}goto L184;
+L184: goto L408;
+L188: a=r12;b=0U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);goto L192;
+L192: if(Z){goto L300;}goto L196;
+L196: a=0U;b=r1;k=1U;sc=C;SHIFT(0,1);z=b;C=sc;N=z>>31;Z=(z==0);r1=z;goto L200;
+L200: if(!Z){goto L420;}goto L204;
+L204: goto L408;
+L208: a=0U;b=r0;k=1U;sc=C;SHIFT(0,1);z=b;C=sc;N=z>>31;Z=(z==0);r0=z;goto L212;
+L212: if(Z){goto L264;}goto L216;
+L216: a=0U;b=r0;k=1U;sc=C;SHIFT(1,1);z=b;r0=z;goto L220;
+L220: t=r0;r3=0;if(!t){r3=32;}else{while(!(t&0x80000000U)){r3++;t<<=1;}}goto L224;
+L224: a=0U;b=r0;k=(r3&255U);sc=C;SHIFT(0,0);z=b;C=sc;N=z>>31;Z=(z==0);r0=z;goto L228;
+L228: a=r3;b=1U;sc=C;t=a;a=b;b=t;t=1U-(1U);z=a-b-t;r3=z;goto L232;
+L232: a=0U;b=r1;k=23U;sc=C;SHIFT(1,1);z=b;r12=z;goto L236;
+L236: a=0U;b=r1;k=8U;sc=C;SHIFT(0,1);z=b;r1=z;goto L240;
+L240: a=r12;b=255U;sc=C;z=a&b;C=sc;N=z>>31;Z=(z==0);r12=z;goto L244;
+L244: if(Z){goto L300;}goto L248;
+L248: a=r12;b=255U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);goto L252;
+L252: if(Z){goto L196;}goto L256;
+L256: a=r1;b=2147483648U;sc=b>>31;z=a|b;r1=z;goto L260;
+L260: goto L52;
+L264: a=0U;b=r1;k=23U;sc=C;SHIFT(1,1);z=b;r12=z;goto L268;
+L268: a=0U;b=r1;k=9U;sc=C;SHIFT(0,1);z=b;r1=z;goto L272;
+L272: a=r12;b=255U;sc=C;z=a&b;C=sc;N=z>>31;Z=(z==0);r12=z;goto L276;
+L276: if(Z){goto L472;}goto L280;
+L280: a=r12;b=255U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);goto L284;
+L284: if(N!=V){goto L472;}goto L288;
+L288: a=r1;b=0U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);goto L292;
+L292: if(Z){goto L428;}goto L296;
+L296: goto L420;
+L300: a=0U;b=r1;k=1U;sc=C;SHIFT(0,1);z=b;C=sc;N=z>>31;Z=(z==0);r1=z;goto L304;
+L304: if(Z){goto L472;}goto L308;
+L308: a=0U;b=r1;k=1U;sc=C;SHIFT(1,1);z=b;r1=z;goto L312;
+L312: t=r1;r12=0;if(!t){r12=32;}else{while(!(t&0x80000000U)){r12++;t<<=1;}}goto L316;
+L316: a=0U;b=r1;k=(r12&255U);sc=C;SHIFT(0,0);z=b;C=sc;N=z>>31;Z=(z==0);r1=z;goto L320;
+L320: a=r12;b=1U;sc=C;t=a;a=b;b=t;t=1U-(1U);z=a-b-t;r12=z;goto L324;
+L324: goto L52;
+L328: a=r12;b=24U;sc=C;t=0U;z=a+b+t;C=(z<a)||(t&&z==a);V=(~(a^b)&(a^z))>>31;N=z>>31;Z=(z==0);goto L332;
+L332: if(Z){goto L400;}goto L336;
+L336: if(N){goto L464;}goto L340;
+L340: a=r1;b=0U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);goto L344;
+L344: if(!Z){a=r0;b=1U;sc=C;z=a|b;r0=z;}goto L348;
+L348: a=0U;b=r0;k=0U;sc=C;SHIFT(0,1);z=b;r3=z;goto L352;
+L352: a=0U;b=r0;k=8U;sc=C;SHIFT(1,1);z=b;r0=z;goto L356;
+L356: a=r12;b=0U;sc=C;t=a;a=b;b=t;t=1U-(1U);z=a-b-t;r12=z;goto L360;
+L360: a=r2;b=r0;k=(r12&255U);sc=C;SHIFT(1,0);z=a|b;r0=z;goto L364;
+L364: a=r12;b=24U;sc=C;t=a;a=b;b=t;t=1U-(1U);z=a-b-t;r12=z;goto L368;
+L368: a=0U;b=r3;k=(r12&255U);sc=C;SHIFT(0,0);z=b;C=sc;N=z>>31;Z=(z==0);r1=z;goto L372;
+L372: if(Z){return r0;}goto L376;
+L376: a=r1;b=2147483648U;sc=b>>31;z=a&b;C=sc;N=z>>31;Z=(z==0);goto L380;
+L380: if(Z){return r0;}goto L384;
+L384: a=0U;b=r1;k=1U;sc=C;SHIFT(0,1);z=b;C=sc;N=z>>31;Z=(z==0);r1=z;goto L388;
+L388: if(Z){a=r0;b=1U;sc=C;z=a&b;C=sc;N=z>>31;Z=(z==0);r1=z;}goto L392;
+L392: if(!Z){a=r0;b=1U;sc=C;t=0U;z=a+b+t;r0=z;}goto L396;
+L396: return r0;
+L400: a=0U;b=r0;k=1U;sc=C;SHIFT(0,1);z=b;r0=z;goto L404;
+L404: goto L448;
+L408: a=0U;b=4278190080U;sc=b>>31;z=b;r0=z;goto L412;
+L412: a=r2;b=r0;k=1U;sc=C;SHIFT(1,1);z=a|b;r0=z;goto L416;
+L416: return r0;
+L420: a=0U;b=2147483648U;sc=b>>31;z=~b;r0=z;goto L424;
+L424: return r0;
+L428: a=0U;b=2147483648U;sc=b>>31;z=~b;r0=z;goto L432;
+L432: return r0;
+L436: a=0U;b=4278190080U;sc=b>>31;z=b;r0=z;goto L440;
+L440: a=r2;b=r0;k=1U;sc=C;SHIFT(1,1);z=a|b;r0=z;goto L444;
+L444: return r0;
+L448: a=0U;b=r0;k=0U;sc=C;SHIFT(0,1);z=b;C=sc;N=z>>31;Z=(z==0);r1=z;goto L452;
+L452: a=0U;b=r2;k=0U;sc=C;SHIFT(0,1);z=b;r0=z;goto L456;
+L456: if(!Z){a=r0;b=1U;sc=C;t=0U;z=a+b+t;r0=z;}goto L460;
+L460: return r0;
+L464: a=0U;b=r2;k=0U;sc=C;SHIFT(0,1);z=b;r0=z;goto L468;
+L468: return r0;
+L472: a=0U;b=r2;k=0U;sc=C;SHIFT(0,1);z=b;r0=z;goto L476;
+L476: return r0;
 }
