@@ -1,0 +1,2 @@
+#pragma thumb off
+void func_0205ad48(unsigned int a0,unsigned int a1){unsigned int v0,v1,v2,v3,v4,v5,v6,v7;if((int)a1<(int)0U){return;}else{v0=*(unsigned char *)(a0+25U);if((int)a1>=(int)v0){return;}else{v1=(a0 + ((unsigned int)(a1<<1)));v2=*(unsigned short *)(v1+26U);v3=(a1 << 1U);v4=(v2 & 256U);if(v4!=0U){v5=(a0 + 26U);v6=*(unsigned short *)(v5+v3);v7=(v6 & ~ 512U);*(unsigned short *)(v5+v3)=v7;return;}else{return;}}}}
