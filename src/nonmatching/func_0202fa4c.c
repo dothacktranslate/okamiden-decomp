@@ -100,7 +100,7 @@ void func_0202fa4c(int param_1,uint param_2)
   }
   iVar3 = 0;
   do {
-    if ((iVar3 == 0) && (iVar2 = *(int *)(param_1 + 0x6c), iVar2 != 0)) {
+    if ((iVar3 == 0) && (iVar2 = ((struct { unsigned char pad[108]; int field; } *)(param_1))->field, iVar2 != 0)) {
       *(uint *)(iVar2 + 0xc) = *(uint *)(iVar2 + 0xc) | uVar1;
     }
     iVar3 = iVar3 + 1;

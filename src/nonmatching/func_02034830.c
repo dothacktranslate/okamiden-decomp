@@ -89,7 +89,7 @@ extern int LZCOUNT();
 undefined4 func_02034830(int param_1,undefined4 param_2)
 
 {
-  if (*(int *)(param_1 + 0x10) == 0) {
+  if (((struct { unsigned char pad[16]; int field; } *)(param_1))->field == 0) {
     *(undefined4 *)(param_1 + 0x10) = param_2;
     *(uint *)(param_1 + 0xc) = *(uint *)(param_1 + 0xc) | 2;
     return 1;
