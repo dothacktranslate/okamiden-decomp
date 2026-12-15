@@ -1,3 +1,4 @@
+#pragma thumb off
 typedef unsigned char undefined;
 typedef unsigned char undefined1;
 typedef unsigned short undefined2;
@@ -94,9 +95,9 @@ void func_0204a904(int param_1,int param_2,int param_3,undefined4 param_4)
   int iVar3;
   int iVar4;
 
-  iVar2 = *(int *)(param_2 + 0x60) * 0x18;
+  iVar2 = ((volatile struct { unsigned char pad[96]; int field; } *)(param_2))->field * 0x18;
   iVar3 = *(int *)(param_1 + 0x28);
-  iVar1 = func_0204a838(param_1,iVar3 + iVar2,param_3,*(int *)(param_2 + 0x60),param_4);
+  iVar1 = func_0204a838(param_1,iVar3 + iVar2,param_3,((volatile struct { unsigned char pad[96]; int field; } *)(param_2))->field,param_4);
   if (iVar1 != 0) {
     iVar1 = *(int *)(iVar3 + iVar2);
     iVar4 = *(int *)(param_1 + 8);
