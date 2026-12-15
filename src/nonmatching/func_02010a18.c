@@ -1,115 +1,49 @@
-typedef unsigned char undefined;
-typedef unsigned char undefined1;
-typedef unsigned short undefined2;
-typedef unsigned int undefined4;
-typedef unsigned long long undefined8;
-
-typedef unsigned int uint;
-typedef unsigned short ushort;
-typedef unsigned char uchar;
-typedef signed char sbyte;
-typedef unsigned char byte;
-
-typedef long long longlong;
-typedef unsigned long long ulonglong;
-
-typedef int bool;
-
-#ifndef true
-#define true 1
-#endif
-
-#ifndef false
-#define false 0
-#endif
-
-typedef int code();
-
-extern int LZCOUNT();
-
-#define CONCAT11(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT12(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 16) | \
-     ((unsigned int)(b) & 0xffffU))
-
-#define CONCAT13(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 24) | \
-     ((unsigned int)(b) & 0xffffffU))
-
-#define CONCAT14(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 32) | \
-     ((unsigned long long)(b) & 0xffffffffULL))
-
-#define CONCAT15(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 40) | \
-     ((unsigned long long)(b) & 0xffffffffffULL))
-
-#define CONCAT16(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 48) | \
-     ((unsigned long long)(b) & 0xffffffffffffULL))
-
-#define CONCAT17(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 56) | \
-     ((unsigned long long)(b) & 0xffffffffffffffULL))
-
-#define CONCAT21(a,b) \
-    ((((unsigned int)(a) & 0xffffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT22(a,b) \
-    ((((unsigned int)(a) & 0xffffU) << 16) | \
-     ((unsigned int)(b) & 0xffffU))
-
-#define CONCAT31(a,b) \
-    ((((unsigned int)(a) & 0xffffffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT44(a,b) \
-    ((((unsigned long long)(a)) << 32) | \
-     ((unsigned int)(b)))
-
-#define CARRY4(a,b) \
-    ((uint)(a) > (uint)(0xffffffffU - (uint)(b)))
-
-#define SCARRY4(a,b) \
-    ((((int)(a) < 0) == ((int)(b) < 0)) && \
-     (((int)((uint)(a) + (uint)(b)) < 0) != \
-      ((int)(a) < 0)))
-
-#define SBORROW4(a,b) \
-    ((((int)(a) < 0) != ((int)(b) < 0)) && \
-     (((int)((uint)(a) - (uint)(b)) < 0) != \
-      ((int)(a) < 0)))
-
-undefined8 func_02010a18(int *param_1)
-
-{
-  uint iVar2;
-  int iVar4;
-  int iVar3;
-  longlong lVar1;
-
-  iVar4 = *(2000 + param_1);
-  iVar2 = param_1[1] + -2;
-  if (iVar2 < 1) {
-    iVar4 = *param_1 + 1999;
-  }
-  iVar3 = -(iVar4 >> 0x1f) + (int)((longlong)((unsigned int)0x51eb851f) * (longlong)iVar4 >> 0x25);
-  iVar4 = iVar4 + (-(iVar4 >> 0x1f) + (int)((longlong)((unsigned int)0x51eb851f) * (longlong)iVar4 >> 0x25)) *
-                  -100;
-  if (1 > iVar2) {
-    iVar2 = param_1[1] + 10;
-  }
-  iVar2 = iVar2 * 0x1a + -2;
-  iVar2 = iVar4 + param_1[2] +
-                  ((int)((longlong)((unsigned int)0x66666667) * (longlong)iVar2 >> 0x22) - (iVar2 >> 0x1f)) +
-          ((int)(iVar4 + ((uint)(iVar4 >> 1) >> 0x1e)) >> 2) +
-          ((int)(iVar3 + ((uint)(iVar3 >> 1) >> 0x1e)) >> 2) + iVar3 * 5;
-  lVar1 = (longlong)
-          ((iVar2 + (int)((ulonglong)((longlong)((unsigned int)0x92492493) * (longlong)iVar2) >> 0x20) >> 2) -
-          (iVar2 >> 0x1f)) * 7;
-  return CONCAT44((int)((ulonglong)lVar1 >> 0x20),iVar2 - (int)lVar1);
+#pragma thumb off
+ typedef unsigned int U; typedef unsigned long long Q;
+ #define SHIFT(T,I) do { if((I)&&!k&&((T)==1||(T)==2))k=32; if(!k){if((I)&&(T)==3){t=b;b=(C<<31)|(b>>1);sc=t&1U;}}else if((T)==0){sc=k<=32?((b>>(32-k))&1U):0;b=k<32?b<<k:0;}else if((T)==1){sc=k<=32?((b>>(k-1))&1U):0;b=k<32?b>>k:0;}else if((T)==2){sc=(b>>(k<32?k-1:31))&1U;b=(U)((int)b>>(k<32?k:31));}else{k&=31U;b=k?((b>>k)|(b<<(32-k))):b;sc=b>>31;} }while(0)
+Q func_02010a18(U r0){U r1=0, r2=0, r3=0, r4=0, r5=0, r6=0, r7=0, r8=0, r9=0, r10=0, r11=0, r12=0, r14=0; U a,b,z,t,k,sc,N=0,Z=0,C=0,V=0; Q q; goto L0;
+L0: goto L4;
+L4: b=4U;r1=*(volatile U *)(r0+b);goto L8;
+L8: b=0U;r2=*(volatile U *)(r0+b);goto L12;
+L12: a=r1;b=2U;sc=C;t=1U-(1U);z=a-b-t;r1=z;goto L16;
+L16: a=r1;b=1U;sc=C;t=1U-(1U);z=a-b-t;C=(a>b)||(a==b&&!t);V=((a^b)&(a^z))>>31;N=z>>31;Z=(z==0);goto L20;
+L20: a=r2;b=2000U;sc=b>>31;t=0U;z=a+b+t;r12=z;goto L24;
+L24: if(N!=V){a=r12;b=1U;sc=C;t=1U-(1U);z=a-b-t;r12=z;}goto L28;
+L28: r6=1374389535U;goto L32;
+L32: b=8U;r14=*(volatile U *)(r0+b);goto L36;
+L36: q=(Q)(long long)(int)r6*(Q)(long long)(int)r12;r3=(U)q;r2=(U)(q>>32);goto L40;
+L40: q=(Q)(long long)(int)r6*(Q)(long long)(int)r12;r4=(U)q;r3=(U)(q>>32);goto L44;
+L44: a=0U;b=r12;k=31U;sc=C;SHIFT(1,1);z=b;r5=z;goto L48;
+L48: a=r5;b=r3;k=5U;sc=C;SHIFT(2,1);t=0U;z=a+b+t;r3=z;goto L52;
+L52: a=r5;b=r2;k=5U;sc=C;SHIFT(2,1);t=0U;z=a+b+t;r2=z;goto L56;
+L56: a=0U;b=100U;sc=C;z=b;r5=z;goto L60;
+L60: q=(Q)(long long)(int)r5*(Q)(long long)(int)r2;r2=(U)q;r4=(U)(q>>32);goto L64;
+L64: a=r12;b=r2;k=0U;sc=C;SHIFT(0,1);t=1U-(1U);z=a-b-t;r2=z;goto L68;
+L68: if(N!=V){a=r1;b=12U;sc=C;t=0U;z=a+b+t;r1=z;}goto L72;
+L72: a=0U;b=26U;sc=C;z=b;r0=z;goto L76;
+L76: r0=r1*r0;goto L80;
+L80: a=r0;b=2U;sc=C;t=1U-(1U);z=a-b-t;r1=z;goto L84;
+L84: r0=1717986919U;goto L88;
+L88: a=0U;b=r1;k=31U;sc=C;SHIFT(1,1);z=b;r5=z;goto L92;
+L92: q=(Q)(long long)(int)r0*(Q)(long long)(int)r1;r1=(U)q;r12=(U)(q>>32);goto L96;
+L96: a=r5;b=r12;k=2U;sc=C;SHIFT(2,1);t=0U;z=a+b+t;r12=z;goto L100;
+L100: a=0U;b=r2;k=1U;sc=C;SHIFT(2,1);z=b;r4=z;goto L104;
+L104: a=r14;b=r12;k=0U;sc=C;SHIFT(0,1);t=0U;z=a+b+t;r0=z;goto L108;
+L108: a=r2;b=r4;k=30U;sc=C;SHIFT(1,1);t=0U;z=a+b+t;r1=z;goto L112;
+L112: a=r2;b=r0;k=0U;sc=C;SHIFT(0,1);t=0U;z=a+b+t;r2=z;goto L116;
+L116: a=0U;b=r3;k=1U;sc=C;SHIFT(2,1);z=b;r6=z;goto L120;
+L120: a=r3;b=r6;k=30U;sc=C;SHIFT(1,1);t=0U;z=a+b+t;r0=z;goto L124;
+L124: a=r2;b=r1;k=2U;sc=C;SHIFT(2,1);t=0U;z=a+b+t;r1=z;goto L128;
+L128: a=r1;b=r0;k=2U;sc=C;SHIFT(2,1);t=0U;z=a+b+t;r1=z;goto L132;
+L132: a=r3;b=r3;k=2U;sc=C;SHIFT(0,1);t=0U;z=a+b+t;r0=z;goto L136;
+L136: a=r1;b=r0;k=0U;sc=C;SHIFT(0,1);t=0U;z=a+b+t;r4=z;goto L140;
+L140: r3=2454267027U;goto L144;
+L144: a=0U;b=r4;k=31U;sc=C;SHIFT(1,1);z=b;r1=z;goto L148;
+L148: q=(Q)(long long)(int)r3*(Q)(long long)(int)r4;r2=(U)q;r0=(U)(q>>32);goto L152;
+L152: a=r4;b=r0;k=0U;sc=C;SHIFT(0,1);t=0U;z=a+b+t;r0=z;goto L156;
+L156: a=r1;b=r0;k=2U;sc=C;SHIFT(2,1);t=0U;z=a+b+t;r0=z;goto L160;
+L160: a=0U;b=7U;sc=C;z=b;r2=z;goto L164;
+L164: q=(Q)(long long)(int)r2*(Q)(long long)(int)r0;r0=(U)q;r1=(U)(q>>32);goto L168;
+L168: a=r4;b=r0;k=0U;sc=C;SHIFT(0,1);t=1U-(1U);z=a-b-t;r0=z;goto L172;
+L172: return (((Q)r1<<32)|r0);
 }
