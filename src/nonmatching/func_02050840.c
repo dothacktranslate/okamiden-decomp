@@ -1,3 +1,6 @@
+#pragma thumb off
+extern unsigned char data_0206de80[];
+extern unsigned char data_0206df80[];
 typedef unsigned char undefined;
 typedef unsigned char undefined1;
 typedef unsigned short undefined2;
@@ -93,14 +96,14 @@ ushort func_02050840(uint param_1,uint param_2)
 
   uVar3 = param_2;
   if (param_2 < 0x80) {
-    uVar3 = (uint)*(byte *)(((unsigned int)0x020509ec) + param_2);
+    uVar3 = (uint)*(byte *)(((unsigned int)(unsigned long)(&data_0206de80)) + param_2);
   }
   if ((int)uVar3 <= 0x6c) {
     if ((int)uVar3 < 0x6c) {
       if ((100 < (int)uVar3) || ((int)uVar3 < 0x61)) goto switchD_020508a0_default;
       if (uVar3 == 0x61) {
         if (param_1 < 0x80) {
-          uVar1 = *(ushort *)(((unsigned int)0x020509f0) + param_1 * 2) & 1;
+          uVar1 = *(ushort *)(((unsigned int)(unsigned long)(&data_0206df80)) + param_1 * 2) & 1;
         }
         else {
           uVar1 = 0;
@@ -108,7 +111,7 @@ ushort func_02050840(uint param_1,uint param_2)
       }
       else if (uVar3 == 99) {
         if (param_1 < 0x80) {
-          uVar1 = *(ushort *)(((unsigned int)0x020509f0) + param_1 * 2) & 4;
+          uVar1 = *(ushort *)(((unsigned int)(unsigned long)(&data_0206df80)) + param_1 * 2) & 4;
         }
         else {
           uVar1 = 0;
@@ -117,7 +120,7 @@ ushort func_02050840(uint param_1,uint param_2)
       else {
         if (uVar3 != 100) goto switchD_020508a0_default;
         if (param_1 < 0x80) {
-          uVar1 = *(ushort *)(((unsigned int)0x020509f0) + param_1 * 2) & 8;
+          uVar1 = *(ushort *)(((unsigned int)(unsigned long)(&data_0206df80)) + param_1 * 2) & 8;
         }
         else {
           uVar1 = 0;
@@ -125,7 +128,7 @@ ushort func_02050840(uint param_1,uint param_2)
       }
     }
     else if (param_1 < 0x80) {
-      uVar1 = *(ushort *)(((unsigned int)0x020509f0) + param_1 * 2) & 0x20;
+      uVar1 = *(ushort *)(((unsigned int)(unsigned long)(&data_0206df80)) + param_1 * 2) & 0x20;
     }
     else {
       uVar1 = 0;
@@ -135,7 +138,7 @@ ushort func_02050840(uint param_1,uint param_2)
   if ((int)uVar3 < 0x71) {
     if (uVar3 != 0x70) goto switchD_020508a0_default;
     if (param_1 < 0x80) {
-      uVar1 = *(ushort *)(((unsigned int)0x020509f0) + param_1 * 2) & 0x80;
+      uVar1 = *(ushort *)(((unsigned int)(unsigned long)(&data_0206df80)) + param_1 * 2) & 0x80;
     }
     else {
       uVar1 = 0;
@@ -145,7 +148,7 @@ ushort func_02050840(uint param_1,uint param_2)
   switch(uVar3) {
   case 0x73:
     if (param_1 < 0x80) {
-      uVar1 = *(ushort *)(((unsigned int)0x020509f0) + param_1 * 2) & 0x100;
+      uVar1 = *(ushort *)(((unsigned int)(unsigned long)(&data_0206df80)) + param_1 * 2) & 0x100;
     }
     else {
       uVar1 = 0;
@@ -157,7 +160,7 @@ switchD_020508a0_default:
     return (ushort)(param_2 == param_1);
   case 0x75:
     if (param_1 < 0x80) {
-      uVar1 = *(ushort *)(((unsigned int)0x020509f0) + param_1 * 2) & 0x200;
+      uVar1 = *(ushort *)(((unsigned int)(unsigned long)(&data_0206df80)) + param_1 * 2) & 0x200;
     }
     else {
       uVar1 = 0;
@@ -166,11 +169,11 @@ switchD_020508a0_default:
   case 0x76:
     goto switchD_020508a0_default;
   case 0x77:
-    if (!(param_1 < 0x80)) { uVar1 = 0; } else { uVar1 = *(ushort *)(((unsigned int)0x020509f0) + param_1 * 2) & 9; }
+    if (!(param_1 < 0x80)) { uVar1 = 0; } else { uVar1 = *(ushort *)(((unsigned int)(unsigned long)(&data_0206df80)) + param_1 * 2) & 9; }
     break;
   case 0x78:
     if (param_1 < 0x80) {
-      uVar1 = *(ushort *)(((unsigned int)0x020509f0) + param_1 * 2) & 0x400;
+      uVar1 = *(ushort *)(((unsigned int)(unsigned long)(&data_0206df80)) + param_1 * 2) & 0x400;
     }
     else {
       uVar1 = 0;
@@ -183,7 +186,7 @@ switchD_020508a0_default:
   }
 LAB_020509c0:
   if (param_2 < 0x80) {
-    uVar2 = *(ushort *)(((unsigned int)0x020509f0) + param_2 * 2) & 0x20;
+    uVar2 = *(ushort *)(((unsigned int)(unsigned long)(&data_0206df80)) + param_2 * 2) & 0x20;
   }
   else {
     uVar2 = 0;

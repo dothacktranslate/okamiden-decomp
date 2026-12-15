@@ -1,3 +1,4 @@
+#pragma thumb off
 typedef unsigned char undefined;
 typedef unsigned char undefined1;
 typedef unsigned short undefined2;
@@ -97,18 +98,18 @@ bool func_0200c5d8(int param_1)
   undefined4 uVar1;
 
   uVar1 = func_02008b6c();
-  bVar4 = (*(uint *)(param_1 + 0x14) & 8) == 0;
+  bVar4 = (((volatile struct { unsigned char pad[20]; uint field; } *)(param_1))->field & 8) == 0;
   { if (!(bVar4)) {} else { {
-    uVar2 = *(uint *)(param_1 + 0x14);
+    uVar2 = ((volatile struct { unsigned char pad[20]; uint field; } *)(param_1))->field;
     { if (!(!((uVar2 & 0x10) == 0))) { {
-      *(uint *)(param_1 + 0x14) = uVar2 | 8;
+      ((volatile struct { unsigned char pad[20]; uint field; } *)(param_1))->field = uVar2 | 8;
     } } else { {
-      *(uint *)(param_1 + 0x14) = uVar2 | 0x40;
+      ((volatile struct { unsigned char pad[20]; uint field; } *)(param_1))->field = uVar2 | 0x40;
       uVar3 = func_02008b6c();
-      uVar2 = *(uint *)(param_1 + 0x14);
+      uVar2 = ((volatile struct { unsigned char pad[20]; uint field; } *)(param_1))->field;
       { if ((uVar2 & 0x40) != 0) { do {
         func_02007000(param_1 + 0xc);
-        uVar2 = *(uint *)(param_1 + 0x14);
+        uVar2 = ((volatile struct { unsigned char pad[20]; uint field; } *)(param_1))->field;
       } while ((uVar2 & 0x40) != 0); } }
       func_02008b80(uVar3);
     } } }
