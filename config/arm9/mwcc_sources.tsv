@@ -1118,3 +1118,5 @@ src/main/func_020568cc.c	-O2 -interworking
 src/main/func_0205ad48.c	-O2 -interworking
 src/main/func_0205694c.c	-O2 -interworking
 src/main/func_0205f240.c	-O2 -interworking
+src/main/func_0204a73c.c	-O2 -interworking
+src/main/func_0206155c.c	-O2 -interworking

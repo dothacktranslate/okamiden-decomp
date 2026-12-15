@@ -97,7 +97,7 @@ void func_0203c468(int param_1)
   *(int *)(param_1 + 0x18) = param_1 + *(int *)(param_1 + 0x18);
   *(int *)(param_1 + 0x1c) = param_1 + *(int *)(param_1 + 0x1c);
   *(int *)(param_1 + 0x20) = param_1 + *(int *)(param_1 + 0x20);
-  *(int *)(param_1 + 0x30) = param_1 + *(int *)(param_1 + 0x30);
+  *(volatile int *)(param_1 + 0x30) = param_1 + *(int *)(param_1 + 0x30);
   uVar1 = 0;
   if (*(int *)(param_1 + 0x14) != 0) {
     do {
