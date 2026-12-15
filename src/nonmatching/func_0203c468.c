@@ -1,3 +1,4 @@
+#pragma thumb off
 typedef unsigned char undefined;
 typedef unsigned char undefined1;
 typedef unsigned short undefined2;
@@ -140,7 +141,7 @@ void func_0203c468(int param_1)
     } while (uVar1 < *(uint *)(param_1 + 0x14));
   }
   iVar2 = *(int *)(param_1 + 0x10);
-  uVar1 = (uint)((ulonglong)((unsigned int)0x0203c64c) * (ulonglong)(uint)(*(int *)(param_1 + 8) - iVar2) >> 0x25)
+  uVar1 = (uint)((ulonglong)0xba2e8ba3U * (ulonglong)(uint)(*(int *)(param_1 + 8) - iVar2) >> 0x25)
   ;
   uVar5 = 0;
   if (uVar1 == 0) {

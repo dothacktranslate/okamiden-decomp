@@ -4503,3 +4503,7 @@ src/main/func_0205694c.c:
 src/main/func_0205ad48.c:
     complete
     .text       start:0x0205ad48 end:0x0205ad80
+
+src/main/func_0205f240.c:
+    complete
+    .text       start:0x0205f240 end:0x0205f280
