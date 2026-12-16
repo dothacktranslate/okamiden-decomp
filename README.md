@@ -3,7 +3,7 @@
 <!-- OKAMIDEN_PROGRESS_BEGIN -->
 ## Decompilation progress
 
-![Exact functions: 34.54%](https://img.shields.io/badge/Exact%20functions-34.54%25-2878bc) ![Exact bytes: 9.54%](https://img.shields.io/badge/Exact%20bytes-9.54%25-2878bc) ![Fuzzy functions: 71.72%](https://img.shields.io/badge/Fuzzy%20functions-71.72%25-298b57) ![Fuzzy bytes: 57.16%](https://img.shields.io/badge/Fuzzy%20bytes-57.16%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: V84](https://img.shields.io/badge/Version-V84-8655b5)
+![Exact functions: 34.54%](https://img.shields.io/badge/Exact%20functions-34.54%25-2878bc) ![Exact bytes: 9.54%](https://img.shields.io/badge/Exact%20bytes-9.54%25-2878bc) ![Fuzzy functions: 71.72%](https://img.shields.io/badge/Fuzzy%20functions-71.72%25-298b57) ![Fuzzy bytes: 57.16%](https://img.shields.io/badge/Fuzzy%20bytes-57.16%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: V85](https://img.shields.io/badge/Version-V85-8655b5)
 
 | Metric | Recovered / total | Progress |
 |---|---:|---:|
@@ -33,7 +33,7 @@ Functions with a nonzero similarity score: 3,235 / 3,243. This includes partial 
 | 90% | — | — | — | — |
 | 100% | — | — | — | — |
 
-*Last validated: 2026-12-16 — V84.*
+*Last validated: 2026-12-16 — V85.*
 
 <!-- OKAMIDEN_PROGRESS_END -->
 
