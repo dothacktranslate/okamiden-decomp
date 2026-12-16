@@ -90,9 +90,9 @@ extern int LZCOUNT();
 ushort func_02050840(uint param_1,uint param_2)
 
 {
-  ushort uVar1;
-  ushort uVar2;
   uint uVar3;
+  ushort uVar2;
+  ushort uVar1;
 
   uVar3 = param_2;
   if (param_2 < 0x80) {
@@ -102,11 +102,10 @@ ushort func_02050840(uint param_1,uint param_2)
     if ((int)uVar3 < 0x6c) {
       if ((100 < (int)uVar3) || ((int)uVar3 < 0x61)) goto switchD_020508a0_default;
       if (uVar3 == 0x61) {
-        if (param_1 < 0x80) {
-          uVar1 = *(ushort *)(((unsigned int)(unsigned long)(&data_0206df80)) + param_1 * 2) & 1;
-        }
-        else {
+        if (!(param_1 < 0x80)) {
           uVar1 = 0;
+        } else {
+          uVar1 = *(ushort *)(((unsigned int)(unsigned long)(&data_0206df80)) + param_1 * 2) & 1;
         }
       }
       else if (uVar3 == 99) {
