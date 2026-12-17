@@ -1,3 +1,4 @@
+#pragma thumb off
 typedef unsigned char undefined;
 typedef unsigned char undefined1;
 typedef unsigned short undefined2;
@@ -121,8 +122,8 @@ void func_0200b74c(undefined4 *param_1,undefined4 param_2)
     *(uint *)(iVar6 + 0x18) = uVar7;
     *(undefined4 *)(iVar6 + 0x1c) = param_2;
   }
-  param_1[5] = param_2;
   param_1[3] = param_1[3] & 0xffffff30;
+  param_1[5] = param_2;
   func_02007050(param_1 + 6);
   func_02008b80(uVar4);
   return;

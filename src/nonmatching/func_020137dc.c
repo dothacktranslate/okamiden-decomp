@@ -23,7 +23,7 @@ void func_020137dc(U packed)
         case 131072: W(36)=256; W(40)=3; W(44)=5; H(84)=zero; break;
         default: goto invalid;
         }
-        W(28)=W(36); W(88)|=0x4340; return;
+        W(28)=W(36); W(88)|=0x140; W(88)|=0x4200; return;
     }
     if(kind==2) {
         switch(mask) {
@@ -34,14 +34,14 @@ void func_020137dc(U packed)
         case 4194304:
             W(64)=600; W(68)=3000; W(72)=70; W(76)=150; W(56)=23000; W(60)=800000; H(84)=zero; W(32)=4096; W(88)|=0xd000; break;
         case 8388608:
-            if (!(sub==0 || sub==1)) {} else { W(64)=1000; W(68)=3000; W(56)=68000; W(60)=160000; H(84)=sub?132:zero; W(88)|=0x5000; }
+            if(sub==0 || sub==1) { W(64)=1000; W(68)=3000; W(56)=68000; W(60)=160000; H(84)=sub?132:zero; W(88)|=0x5000; }
             break;
         default: goto invalid;
         }
         W(28)=65536; W(36)=256; W(40)=3; W(44)=5; W(88)|=0xb40; return;
     }
     if(kind==3 && (mask==8192 || mask==32768)) {
-        W(36)=mask; W(28)=mask; W(40)=2; H(84)=zero; W(88)|=0x4340; return;
+        W(36)=mask; W(28)=mask; W(40)=2; H(84)=zero; W(88)|=0x140; W(88)|=0x4200; return;
     }
 invalid:
     W(4)=0; W(24)=0; *data_020778a0=3;

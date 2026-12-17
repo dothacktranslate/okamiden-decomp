@@ -44,6 +44,5 @@ interpolate:
     rc|=func_02060800(b,p,q,table[next]);
     INTERP(0); INTERP(1); INTERP(2); INTERP(3); INTERP(4); INTERP(5);
     func_02002c10(out,out); func_02002c10(out+3,out+3);
-    if(rc) { CROSS(out); }
-    else { INTERP(6); INTERP(7); INTERP(8); func_02002c10(out+6,out+6); }
+    if (!(rc)) { INTERP(6); INTERP(7); INTERP(8); func_02002c10(out+6,out+6); } else { CROSS(out); }
 }
