@@ -8,13 +8,12 @@ extern int func_02046960();
 extern int func_02047d64();
 
 undefined4 func_0204eaa0(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
-
 {
   int iVar1;
   undefined4 uVar2;
 
   iVar1 = func_02019064(param_2,(int)(*(signed char *)((unsigned int)&data_02074564)));
-  if (!(iVar1)) {} else {
+  if (iVar1) {
     param_2 = iVar1 + 1;
   }
   uVar2 = func_02047d64(param_1,param_2,((unsigned int)((unsigned int)&data_02074568)),((unsigned int)((unsigned int)&data_0207456c)));
