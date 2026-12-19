@@ -1,32 +1,18 @@
 # Okamiden Decompilation
 
-Last validated: 2026-12-19 — DS3.
-
-<!-- DS-STUDIO -->
-### Source quality · DS3
-
-We use [DS Decomp Studio](https://github.com/liolu/ds-decomp-studio) to review the C source for completed ARM9 main functions. The checker reads the completed entries in `delinks.txt`. The project build verifies machine-code matching separately.
-
-| Studio check | DS2.1 | DS3 |
-|---|---:|---:|
-| C functions passing the blocking rules | 857 | 887 |
-| C functions pending review | 244 | 214 |
-| Code bytes in passing functions | 30,648 | 32,384 |
-
-DS3 consolidates global declarations and resolves conflicting type definitions. The 1,101 C functions still have placeholder names to review. The 20 assembly entries are outside this C assessment. These changes preserve the existing exact and fuzzy progress figures.
-<!-- /DS-STUDIO -->
-
 <!-- OKAMIDEN_PROGRESS_BEGIN -->
 ## Decompilation progress
 
-![Exact functions: 34.57%](https://img.shields.io/badge/Exact%20functions-34.57%25-2878bc) ![Exact bytes: 9.56%](https://img.shields.io/badge/Exact%20bytes-9.56%25-2878bc) ![Fuzzy functions: 71.73%](https://img.shields.io/badge/Fuzzy%20functions-71.73%25-298b57) ![Fuzzy bytes: 57.18%](https://img.shields.io/badge/Fuzzy%20bytes-57.18%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: V107](https://img.shields.io/badge/Version-V107-8655b5)
+![Exact functions: 34.57%](https://img.shields.io/badge/Exact%20functions-34.57%25-2878bc) ![Exact bytes: 9.56%](https://img.shields.io/badge/Exact%20bytes-9.56%25-2878bc) ![Fuzzy functions: 71.73%](https://img.shields.io/badge/Fuzzy%20functions-71.73%25-298b57) ![Fuzzy bytes: 57.18%](https://img.shields.io/badge/Fuzzy%20bytes-57.18%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: DS3](https://img.shields.io/badge/Version-DS3-8655b5)
 
-| Metric | Recovered / total | Progress |
-|---|---:|---:|
-| Exact functions | 1,121 / 3,243 | 34.57% |
-| Exact bytes | 41,260 / 431,680 | 9.56% |
-| Fuzzy function matching | — | 71.73% |
-| Fuzzy byte matching | — | 57.18% |
+| Metric | Recovered / total | Progress | [DS Decomp Studio](https://github.com/liolu/ds-decomp-studio) |
+|---|---:|---:|---:|
+| Exact functions | 1,121 / 3,243 | 34.57% | 887 / 1,101 (80.56%) |
+| Exact bytes | 41,260 / 431,680 | 9.56% | 32,384 / 40,836 (79.30%) |
+| Fuzzy function matching | — | 71.73% | — |
+| Fuzzy byte matching | — | 57.18% | — |
+
+Studio checks the source of exact ARM9 C functions. Of those, 214 still need review. The 20 assembly entries are excluded.
 
 Exact matching is verified machine-code recovery. Fuzzy matching is a similarity estimate, not a measure of playable recompilation or proven behavioral equivalence.
 
@@ -47,7 +33,7 @@ Exact matching is verified machine-code recovery. Fuzzy matching is a similarity
 | 90% | — | — | — | — |
 | 100% | — | — | — | — |
 
-*Last validated: 2026-12-18 — V107.*
+*Last validated: 2026-12-19 — DS3.*
 
 <!-- OKAMIDEN_PROGRESS_END -->
 
