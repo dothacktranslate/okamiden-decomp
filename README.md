@@ -1,5 +1,21 @@
 # Okamiden Decompilation
 
+Last validated: 2026-12-19 — DS3.
+
+<!-- DS-STUDIO -->
+### Source quality · DS3
+
+We use [DS Decomp Studio](https://github.com/liolu/ds-decomp-studio) to review the C source for completed ARM9 main functions. The checker reads the completed entries in `delinks.txt`. The project build verifies machine-code matching separately.
+
+| Studio check | DS2.1 | DS3 |
+|---|---:|---:|
+| C functions passing the blocking rules | 857 | 887 |
+| C functions pending review | 244 | 214 |
+| Code bytes in passing functions | 30,648 | 32,384 |
+
+DS3 consolidates global declarations and resolves conflicting type definitions. The 1,101 C functions still have placeholder names to review. The 20 assembly entries are outside this C assessment. These changes preserve the existing exact and fuzzy progress figures.
+<!-- /DS-STUDIO -->
+
 <!-- OKAMIDEN_PROGRESS_BEGIN -->
 ## Decompilation progress
 
@@ -43,7 +59,7 @@ producing machine code that matches the original game.
 
 ## Status
 
-Early project bootstrap.
+Active ARM9 matching and source cleanup.
 
 ## Requirements
 

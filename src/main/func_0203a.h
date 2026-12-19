@@ -1,6 +1,8 @@
 #ifndef OKAMIDEN_FUNC_0203A_H
 #define OKAMIDEN_FUNC_0203A_H
 
+#include "src/main/arm9_globals.h"
+
 typedef signed short s16;
 typedef signed int s32;
 typedef unsigned int u32;
@@ -80,7 +82,7 @@ void func_0203a668(void);
 void func_0203ac7c(s32 value);
 void func_0203accc(s32 value);
 
-extern void *data_02078fa8;
+
 
 s32 func_02042e04(
     void *context,

@@ -2,8 +2,6 @@
 
 typedef unsigned int undefined4;
 
-typedef int bool;
-
 #ifndef true
 #define true 1
 #endif
@@ -18,7 +16,7 @@ extern int func_020510d8();
 int func_0205117c(int param_1,int param_2,undefined4 param_3)
 
 {
-  bool bVar1;
+  int bVar1;
   int iVar2;
   int iVar3;
 

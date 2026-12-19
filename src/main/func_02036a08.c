@@ -1,7 +1,7 @@
+#include "src/main/arm9_globals.h"
 #include "src/main/data_02072.h"
 
 #pragma thumb off
-extern unsigned int data_02078d70;
 
 extern int func_02032bcc();
 extern int func_02036b3c();

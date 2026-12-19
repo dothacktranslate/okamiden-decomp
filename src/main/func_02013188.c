@@ -2,9 +2,7 @@
 
 typedef unsigned int uint;
 
-typedef int bool;
-
-bool func_02013188(void)
+int func_02013188(void)
 
 {
   return (*(uint *)(((unsigned int)((unsigned int)&data_020778a0)) + 4) & 4) == 0;
