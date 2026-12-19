@@ -1,25 +1,10 @@
-typedef unsigned char undefined1;
-typedef unsigned short undefined2;
+#include "src/main/data_02073.h"
+
 typedef unsigned int undefined4;
-typedef unsigned long long undefined8;
-
-typedef unsigned int uint;
-typedef unsigned short ushort;
-typedef unsigned char uchar;
-typedef unsigned long ulong;
-typedef unsigned long long ulonglong;
-
-typedef int bool;
-typedef int code();
-
-extern int LZCOUNT();
 
 extern unsigned int func_02035820(unsigned int);
 extern void func_02035924(int);
 
-
-
-extern unsigned char data_02073560[];
 undefined4 * func_02043a98(undefined4 *param_1)
 
 {

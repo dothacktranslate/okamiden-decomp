@@ -1,27 +1,12 @@
+#include "src/main/data_02073.h"
+
 #pragma thumb on
 
 typedef unsigned char undefined1;
-typedef unsigned short undefined2;
 typedef unsigned int undefined4;
-typedef unsigned long long undefined8;
-
-typedef unsigned int uint;
-typedef unsigned short ushort;
-typedef unsigned char uchar;
-typedef unsigned long ulong;
-typedef unsigned long long ulonglong;
-
-typedef int bool;
-typedef int code();
-
-extern int LZCOUNT();
 
 extern void func_02035924(int);
 
-
-
-extern unsigned char data_02073590[];
-extern unsigned char data_020735a0[];
 undefined4 * func_02043f20(undefined1 *param_1,undefined4 param_2)
 
 {
