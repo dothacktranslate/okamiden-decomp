@@ -1,6 +1,6 @@
-#include "src/main/data_02075.h"
+#include "src/main/calls_0200.h"
 
-extern int func_02005e44();
+#include "src/main/data_02075.h"
 
 void func_02004d00(void)
 

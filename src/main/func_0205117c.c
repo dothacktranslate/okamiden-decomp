@@ -1,3 +1,5 @@
+#include "src/main/calls_0205.h"
+
 #include "src/main/data_02074.h"
 
 #ifndef true
@@ -9,7 +11,6 @@
 #endif
 
 extern int func_020478f8();
-extern int func_020510d8();
 
 int func_0205117c(int param_1,int param_2,unsigned int param_3)
 

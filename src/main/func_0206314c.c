@@ -1,8 +1,7 @@
+#include "src/main/calls_0206.h"
+
 #include "src/main/data_02075.h"
 #include "src/main/data_0207c.h"
-extern void func_020632bc(void);
-extern unsigned int func_02063198(int, int, int);
-extern unsigned int func_020632b4(void);
 
 void func_0206314c(unsigned int arg1, int enable)
 {

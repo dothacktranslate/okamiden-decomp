@@ -1,8 +1,7 @@
-#include "src/main/data_02072.h"
+#include "src/main/calls_01ff.h"
+#include "src/main/calls_0203.h"
 
-extern int func_02031fac();
-extern int func_02032098();
-extern int func_01ff99b4();
+#include "src/main/data_02072.h"
 
 unsigned int * func_02031ee0(unsigned int *param_1,unsigned int param_2)
 

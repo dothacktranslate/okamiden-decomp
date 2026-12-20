@@ -1,11 +1,12 @@
+#include "src/main/calls_0201.h"
+#include "src/main/calls_0204.h"
+
 extern int func_02018d9c();
-extern int func_02019064();
-extern int func_02046204();
-extern int func_0204626c();
+
 extern int func_02046414();
 extern int func_02046444();
 extern int func_02046898();
-extern int func_02046b4c();
+
 extern int func_02046bc4();
 extern int func_02046d10();
 

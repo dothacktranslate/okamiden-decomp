@@ -1,6 +1,6 @@
-#pragma thumb off
+#include "src/main/calls_0201.h"
 
-extern int func_02011548();
+#pragma thumb off
 
 typedef struct {
     int active;

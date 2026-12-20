@@ -1,6 +1,7 @@
+#include "src/main/calls_0201.h"
+
 #include "src/main/data_02077.h"
 
-extern void func_02010120(int *, int);
 void func_020101f8(unsigned int param_1)
 
 {

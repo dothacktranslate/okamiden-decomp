@@ -1,9 +1,6 @@
-#include "src/main/data_02077.h"
+#include "src/main/calls_0201.h"
 
-extern void func_020133c0(int);
-extern unsigned int func_02013d8c(void);
-extern void func_02013e4c(unsigned int);
-extern void func_02014578(int);
+#include "src/main/data_02077.h"
 
 void func_02014130(void)
 

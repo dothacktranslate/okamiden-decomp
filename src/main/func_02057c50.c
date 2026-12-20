@@ -1,4 +1,4 @@
-extern void func_02057c60(int);
+#include "src/main/calls_0205.h"
 
 void func_02057c50(unsigned int *dest, unsigned int value)
 {

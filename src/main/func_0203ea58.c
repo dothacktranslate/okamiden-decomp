@@ -1,9 +1,8 @@
+#include "src/main/calls_0204.h"
+
 #include "src/main/data_02073.h"
 
 #pragma thumb on
-
-extern void func_02042650(unsigned int *, int, unsigned int *, unsigned short *);
-extern void func_0204278c(int *, unsigned int, unsigned int);
 
 void func_0203ea58(int param_1)
 

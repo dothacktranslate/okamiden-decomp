@@ -1,7 +1,8 @@
+#include "src/main/calls_0200.h"
+
 #pragma thumb off
 
 extern int WaitByLoop();
-extern int func_0200b5ac();
 
 void func_02014874(unsigned int param_1,unsigned int param_2,unsigned int param_3,unsigned int param_4)
 

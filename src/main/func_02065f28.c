@@ -1,6 +1,6 @@
-extern int func_0200a9ec();
+#include "src/main/calls_0200.h"
+
 extern int func_0200ab88();
-extern int func_0200abf4();
 
 void func_02065f28(void)
 

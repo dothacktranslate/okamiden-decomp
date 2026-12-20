@@ -1,5 +1,5 @@
-extern int func_020300d0();
-extern int func_01ff99a0();
+#include "src/main/calls_01ff.h"
+#include "src/main/calls_0203.h"
 
 unsigned int func_020300ac(unsigned int param_1,unsigned int param_2)
 

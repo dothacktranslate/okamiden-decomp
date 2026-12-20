@@ -1,10 +1,10 @@
-extern int func_02007050();
-extern int func_02008b6c();
-extern int func_02008b80();
+#include "src/main/calls_0200.h"
+
 extern int func_0200b74c();
-extern int func_0200bbc8();
+
 extern int func_0200bd74();
 
+/* A zero result from func_0200bbc8 skips the subsequent call to func_0200bd74. */
 void func_0200c6c4(int param_1,unsigned int param_2)
 
 {

@@ -1,6 +1,7 @@
+#include "src/main/calls_0202.h"
+
 #include "src/main/data_02079.h"
 #pragma thumb on
-extern void func_020243e8(int);
 
 int func_02024338(int address)
 {

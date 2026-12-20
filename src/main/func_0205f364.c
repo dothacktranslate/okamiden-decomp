@@ -1,4 +1,4 @@
-extern int func_0205f3d8();
+#include "src/main/calls_0205.h"
 
 int func_0205f364(int param_1,unsigned int param_2,unsigned int param_3)
 

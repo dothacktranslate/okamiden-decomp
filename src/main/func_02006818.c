@@ -1,15 +1,10 @@
+#include "src/main/calls_0200.h"
+
 #pragma thumb off
 
 typedef int code();
 
-extern int func_02008b98();
-extern int func_02008bac();
-extern int func_02008b98();
-extern int func_02008bac();
-extern int func_02009f98();
-extern int func_02008b6c();
-extern int func_02008b80();
-
+/* Preserve the value returned by func_02008b6c for the paired call to func_02008b80. */
 int func_02006818(unsigned int param_1,int param_2,code *param_3,int param_4)
 
 {

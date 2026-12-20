@@ -1,4 +1,4 @@
-extern void func_020070b8(int);
+#include "src/main/calls_0200.h"
 
 void func_02007270(int *slot)
 {

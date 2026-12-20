@@ -1,9 +1,10 @@
+#include "src/main/calls_0203.h"
+
 #include "src/main/data_02078.h"
 
 #pragma thumb on
 
-extern int func_02039318();
-
+/* A zero result from func_02039318 skips the subsequent call to func_02039318. */
 unsigned int func_02023308(unsigned int param_1,int param_2,int param_3,int param_4)
 
 {

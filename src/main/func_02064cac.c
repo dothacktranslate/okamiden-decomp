@@ -1,6 +1,6 @@
-#pragma thumb off
+#include "src/main/calls_0206.h"
 
-extern int func_02064224();
+#pragma thumb off
 
 int func_02064cac(int param_1,int param_2,int param_3)
 

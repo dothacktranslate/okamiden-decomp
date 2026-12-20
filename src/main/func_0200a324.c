@@ -1,5 +1,6 @@
-extern int func_0200a6b8();
+#include "src/main/calls_0200.h"
 
+/* Pass selector 3 with 3 of the four payload words fixed at zero. */
 void func_0200a324(unsigned int param_1)
 
 {

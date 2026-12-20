@@ -1,4 +1,4 @@
-extern int func_02008bdc();
+#include "src/main/calls_0200.h"
 
 void func_02008be8(int param_1)
 

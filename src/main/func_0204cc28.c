@@ -1,16 +1,18 @@
+#include "src/main/calls_0204.h"
+
 #pragma thumb off
 /* Serialization coordinator; callee 0204c9c8 reads four ABI arguments. */
-typedef unsigned int U;
-extern void func_0204c9fc(U,U *);
-extern void func_0204c980(U,U *);
-extern void func_0204c964(U,U *);
-extern void func_0204c9c8(U,U,U,U *);
-extern void func_0204ca6c(U *,U *);
-extern void func_0204cb40(U *,U *);
-void func_0204cc28(U *obj,U old,U *stream) {
-    U v=obj[8];
+
+extern void func_0204c9fc(unsigned int,unsigned int *);
+extern void func_0204c980(unsigned int,unsigned int *);
+
+extern void func_0204c9c8(unsigned int,unsigned int,unsigned int,unsigned int *);
+
+extern void func_0204cb40(unsigned int *,unsigned int *);
+void func_0204cc28(unsigned int *obj,unsigned int old,unsigned int *stream) {
+    unsigned int v=obj[8];
     unsigned char *bytes=(unsigned char *)obj;
-    U same=1; if(v!=old && !stream[3]) same=0; if(same) v=0;
+    unsigned int same=1; if(v!=old && !stream[3]) same=0; if(same) v=0;
     func_0204c9fc(v,stream);
     func_0204c980(obj[15],stream);
     func_0204c980(obj[16],stream);

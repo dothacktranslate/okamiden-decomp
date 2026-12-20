@@ -1,3 +1,4 @@
+/* Clear the eight-word block except for word 3, which receives the flag mask 0x2300. */
 void func_0200c8e0(unsigned int *param_1)
 
 {

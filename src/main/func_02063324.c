@@ -1,6 +1,4 @@
-extern int func_02004db8();
-extern int func_02004e14();
-extern int func_02004f60();
+#include "src/main/calls_0200.h"
 
 void func_02063324(unsigned int param_1,unsigned int param_2,unsigned int param_3)
 

@@ -1,4 +1,5 @@
-extern void func_0200a648(unsigned int, unsigned int, unsigned int, unsigned int);
+#include "src/main/calls_0200.h"
+
 void func_0200a364(unsigned int param_1,unsigned int param_2)
 
 {

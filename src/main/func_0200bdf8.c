@@ -1,13 +1,14 @@
+#include "src/main/calls_0200.h"
+
 #pragma thumb off
 
 extern int func_02007000();
-extern int func_02008b6c();
-extern int func_02008b80();
+
 extern void func_0200b74c(int, unsigned int);
-extern int func_0200b848();
-extern int func_0200bbc8();
+
 extern int func_0200bd74();
 
+/* Recheck flag 0x40 after restoring the saved state, since it may have changed during the wait. */
 void func_0200bdf8(int param_1)
 
 {

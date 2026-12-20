@@ -1,5 +1,6 @@
+#include "src/main/calls_0205.h"
+
 extern int func_0205721c();
-extern int func_02057c88();
 
 void func_02057dd8(int param_1)
 

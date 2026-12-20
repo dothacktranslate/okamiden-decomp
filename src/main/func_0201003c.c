@@ -1,8 +1,8 @@
+#include "src/main/calls_0200.h"
+
 #pragma thumb off
 
 extern int func_020033b0();
-extern int func_020033c0();
-extern int func_0200fe3c();
 
 void func_0201003c(int param_1)
 

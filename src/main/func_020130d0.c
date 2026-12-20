@@ -1,10 +1,8 @@
+#include "src/main/calls_0200.h"
+
 #include "src/main/data_02077.h"
 
-extern int func_02007050();
-extern int func_02008b6c();
-extern int func_02008b80();
-extern int func_02008e58();
-
+/* Preserve the value returned by func_02008b6c for the paired call to func_02008b80. */
 void func_020130d0(int param_1,int param_2)
 
 {

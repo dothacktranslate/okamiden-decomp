@@ -1,7 +1,6 @@
-extern int func_020449e8();
-extern int func_02044b6c();
-extern int func_02044bf4();
+#include "src/main/calls_0204.h"
 
+/* A zero result from func_020449e8 skips the subsequent call to func_02044bf4. */
 void func_02044e20(int param_1,unsigned int param_2,int param_3,unsigned int param_4,unsigned int param_5)
 
 {

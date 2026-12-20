@@ -1,10 +1,11 @@
+#include "src/main/calls_0204.h"
+
 #include "src/main/data_02073.h"
 
 #pragma thumb on
 
 extern void func_02035924(int);
 extern int func_02048278();
-extern void func_0204e4dc(unsigned int);
 
 unsigned int * func_02045eb8(unsigned char *param_1,unsigned int param_2)
 

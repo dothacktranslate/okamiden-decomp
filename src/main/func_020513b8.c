@@ -1,6 +1,7 @@
+#include "src/main/calls_0205.h"
+
 /* Locally recovered Ghidra pseudocode; not behaviorally verified. */
 
-extern int func_020511f4(unsigned int, int);
 void func_020513b8(unsigned int param_1)
 
 {

@@ -1,15 +1,14 @@
+#include "src/main/calls_0204.h"
+#include "src/main/calls_0205.h"
+
 #include "src/main/data_02074.h"
 
 extern int func_0204b490();
 extern int func_0204bdc4();
-extern int func_0204cff8();
+
 extern int func_020539b8();
-extern int func_020539e8();
+
 extern int func_02053a00();
-extern int func_02053a58();
-extern int func_02053ab4();
-extern int func_02053b10();
-extern int func_02053cc0();
 
 int func_02053e74(int *param_1,unsigned int param_2)
 

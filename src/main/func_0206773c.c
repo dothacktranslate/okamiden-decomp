@@ -1,8 +1,9 @@
-extern int func_02008b6c();
-extern int func_02008b80();
+#include "src/main/calls_0200.h"
+
 extern int func_02056310();
 extern int func_02056370();
 
+/* Preserve the value returned by func_02008b6c for the paired call to func_02008b80. */
 int func_0206773c(unsigned int param_1)
 
 {

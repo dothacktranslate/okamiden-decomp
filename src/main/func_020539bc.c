@@ -1,8 +1,10 @@
+#include "src/main/calls_0205.h"
+
 #include "src/main/data_02074.h"
 
 extern int func_020539b8();
-extern int func_02056100();
 
+/* A zero result from func_02056100 skips the subsequent call to func_020539b8. */
 void func_020539bc(int param_1)
 
 {

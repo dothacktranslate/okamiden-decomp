@@ -1,4 +1,4 @@
-extern void func_02013cd8(unsigned int, unsigned int);
+#include "src/main/calls_0201.h"
 
 void func_02013d58(unsigned int value, unsigned int param_2, unsigned int param_3, unsigned int param_4)
 {

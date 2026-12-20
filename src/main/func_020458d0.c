@@ -1,4 +1,4 @@
-extern int func_0205765c();
+#include "src/main/calls_0205.h"
 
 void func_020458d0(int param_1)
 

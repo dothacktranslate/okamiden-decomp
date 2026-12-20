@@ -1,8 +1,8 @@
+#include "src/main/calls_0206.h"
+
 #include "src/main/data_0207d.h"
 
 #pragma thumb off
-
-extern int func_020648a8();
 
 void func_02064400(unsigned int param_1)
 

@@ -1,12 +1,12 @@
+#include "src/main/calls_0200.h"
+
 #pragma thumb off
 /* MMIO accesses must retain their observed width and order. */
-typedef unsigned int U;
-extern int func_02003a50(U *);
-extern int func_02003a7c(U *);
-#define CONTROL (*(volatile U *)0x04000600)
-#define PORT ((volatile U *)0x04000440)
+
+#define CONTROL (*(volatile unsigned int *)0x04000600)
+#define PORT ((volatile unsigned int *)0x04000440)
 void func_02003804(void) {
-    U a,b;
+    unsigned int a,b;
     CONTROL=CONTROL|0x8000;
     while (func_02003a50(&a)) {}
     while (func_02003a7c(&b)) {}

@@ -1,7 +1,8 @@
+#include "src/main/calls_0205.h"
+
 #include "src/main/data_02070.h"
 
 extern int func_02018d9c();
-extern int func_02050028();
 
 void func_020538b4(int param_1)
 

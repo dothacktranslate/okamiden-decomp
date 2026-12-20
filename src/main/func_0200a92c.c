@@ -1,12 +1,11 @@
+#include "src/main/calls_0200.h"
+
 #pragma thumb off
 
-extern int func_0200a82c();
-extern int func_0200a9ec();
 extern int func_0200ace8();
 extern int func_0200ad8c();
-extern int func_0200adb4();
-extern int func_0200adfc();
 
+/* A zero result from func_0200adfc skips the subsequent call to func_0200adb4. */
 int func_0200a92c(unsigned int param_1)
 
 {

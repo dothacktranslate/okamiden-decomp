@@ -1,4 +1,4 @@
-extern void func_02064fdc(int);
+#include "src/main/calls_0206.h"
 
 void func_02064f24(int address)
 {

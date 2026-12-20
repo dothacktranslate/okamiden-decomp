@@ -1,13 +1,8 @@
+#include "src/main/calls_0200.h"
+
 #include "src/main/data_02075.h"
 
-extern int func_02006acc();
-extern int func_02006bac();
-extern int func_02007050();
 extern int func_0200710c();
-extern int func_020072c8();
-extern int func_020072f8();
-extern int func_020075b8();
-extern int func_02008e58();
 
 void func_02006fa4(void)
 

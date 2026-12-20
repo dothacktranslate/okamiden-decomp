@@ -1,5 +1,6 @@
+#include "src/main/calls_0200.h"
+
 #include "src/main/data_02075.h"
-extern int func_020060b4(unsigned int);
 
 void func_02006108(void)
 {

@@ -1,7 +1,6 @@
-#pragma thumb off
+#include "src/main/calls_0205.h"
 
-extern int func_02053958();
-extern int func_020542c0();
+#pragma thumb off
 
 unsigned int
 func_020546b0(unsigned int param_1,unsigned int param_2,unsigned int param_3,unsigned int param_4,

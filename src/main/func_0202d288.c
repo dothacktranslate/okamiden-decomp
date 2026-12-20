@@ -1,13 +1,15 @@
+#include "src/main/calls_0202.h"
+#include "src/main/calls_overlay.h"
+
 #include "src/main/data_02078.h"
 
 #pragma thumb on
 
 extern int func_0202b26c();
-extern int func_0202c774();
+
 extern int func_0202f6e4();
 extern int func_02035870();
 extern int func_02038208();
-extern int func_ov006_020a0ff0();
 
 void func_0202d288(int param_1,int param_2,int param_3,unsigned int param_4)
 

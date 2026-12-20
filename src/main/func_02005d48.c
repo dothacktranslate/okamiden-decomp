@@ -1,6 +1,8 @@
+#include "src/main/calls_0200.h"
+
 #include "src/main/data_02075.h"
 
-extern unsigned short func_02005d10(unsigned short *);
+/* Pass the address of data_020754e2 to func_02005d10. */
 void func_02005d48(void)
 
 {

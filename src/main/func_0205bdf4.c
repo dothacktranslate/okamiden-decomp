@@ -1,6 +1,6 @@
-#include "src/main/data_0207a.h"
+#include "src/main/calls_0200.h"
 
-extern int func_020014f0();
+#include "src/main/data_0207a.h"
 
 unsigned int func_0205bdf4(void)
 

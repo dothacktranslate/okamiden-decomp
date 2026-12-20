@@ -1,5 +1,6 @@
+#include "src/main/calls_0201.h"
+
 extern int func_02012f68();
-extern void func_02013030(unsigned int);
 
 void func_02032db4(unsigned char *object)
 {

@@ -1,4 +1,4 @@
-extern int func_0200f790();
+#include "src/main/calls_0200.h"
 
 unsigned int func_0200f89c(int param_1,int param_2,unsigned int param_3,unsigned int param_4)
 

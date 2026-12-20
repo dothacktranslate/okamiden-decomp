@@ -1,3 +1,4 @@
+/* Read the fourth word before clearing the four words in the order 1, 0, 2, 3. */
 void func_02007534(unsigned int *param_1)
 
 {

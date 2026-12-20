@@ -1,10 +1,11 @@
+#include "src/main/calls_0203.h"
+
 #pragma thumb on
 
 typedef int code();
 
 extern int func_02034924();
-extern int func_020349d4();
-extern int func_02035834();
+
 extern int func_02035870();
 
 void func_02034b98(int param_1,int param_2,int param_3)

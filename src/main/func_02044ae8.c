@@ -1,7 +1,8 @@
+#include "src/main/calls_0204.h"
+
 #include "src/main/data_02078.h"
 
 extern int func_02036eb8();
-extern int func_020449e8();
 
 void func_02044ae8(unsigned int param_1,unsigned int param_2)
 

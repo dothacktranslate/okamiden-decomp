@@ -1,10 +1,9 @@
+#include "src/main/calls_0203.h"
+
 #include "src/main/arm9_globals.h"
 #include "src/main/data_02072.h"
 
 #pragma thumb off
-
-extern int func_02032bcc();
-extern int func_02036b3c();
 
 int func_02036a08(int param_1)
 

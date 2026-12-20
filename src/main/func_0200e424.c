@@ -1,5 +1,6 @@
+#include "src/main/calls_0200.h"
+
 extern void func_02009b68(unsigned short *, unsigned short *, unsigned int);
-extern int func_0200e748(int, int);
 
 unsigned int func_0200e424(unsigned int param_1,unsigned int param_2,unsigned int param_3,unsigned int param_4)
 

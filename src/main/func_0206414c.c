@@ -1,8 +1,7 @@
-extern int func_0200a82c();
-extern int func_0200a9ec();
-extern int func_0206464c();
+#include "src/main/calls_0200.h"
+#include "src/main/calls_0206.h"
+
 extern int func_0206521c();
-extern int func_02067080();
 
 void func_0206414c(void)
 

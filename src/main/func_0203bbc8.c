@@ -1,6 +1,6 @@
-#include "src/main/data_02072.h"
+#include "src/main/calls_0203.h"
 
-extern void func_0203bbe8(int);
+#include "src/main/data_02072.h"
 
 unsigned int *func_0203bbc8(unsigned int *object)
 {

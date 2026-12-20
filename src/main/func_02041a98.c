@@ -1,6 +1,6 @@
-#pragma thumb on
+#include "src/main/calls_0204.h"
 
-extern int func_020419d4();
+#pragma thumb on
 
 void func_02041a98(int param_1)
 

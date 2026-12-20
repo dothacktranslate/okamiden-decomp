@@ -1,5 +1,5 @@
-extern int func_02045fac();
-extern int func_02052a90();
+#include "src/main/calls_0204.h"
+#include "src/main/calls_0205.h"
 
 void func_02046b84(int param_1,unsigned int param_2,unsigned int param_3)
 

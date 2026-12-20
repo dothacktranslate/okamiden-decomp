@@ -1,4 +1,5 @@
-extern void func_02056bd0(unsigned short *);
+#include "src/main/calls_0205.h"
+
 void func_02056900(int param_1)
 
 {

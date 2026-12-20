@@ -1,4 +1,5 @@
-extern void func_02015e80(void);
+#include "src/main/calls_0201.h"
+
 void func_02021574(void)
 
 {

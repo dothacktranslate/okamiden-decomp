@@ -1,9 +1,8 @@
+#include "src/main/calls_0200.h"
+
 typedef int code();
 
-extern int func_02007050();
-extern int func_02008b6c();
-extern int func_02008b80();
-
+/* Preserve the value returned by func_02008b6c for the paired call to func_02008b80. */
 void func_020133c0(int param_1)
 
 {

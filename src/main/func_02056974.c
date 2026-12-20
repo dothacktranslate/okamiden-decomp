@@ -1,6 +1,7 @@
+#include "src/main/calls_0205.h"
+
 #pragma thumb off
 
-extern int func_020568e4();
 extern int func_02056900();
 extern int func_0205694c();
 

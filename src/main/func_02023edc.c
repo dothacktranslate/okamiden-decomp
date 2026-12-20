@@ -1,4 +1,4 @@
-extern void func_02008c94(unsigned int);
+#include "src/main/calls_0200.h"
 
 void func_02023edc(void)
 {

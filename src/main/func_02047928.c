@@ -1,5 +1,6 @@
+#include "src/main/calls_0204.h"
+
 extern int func_02046444();
-extern int func_02047674();
 
 void func_02047928(unsigned int param_1,unsigned int param_2,int param_3)
 

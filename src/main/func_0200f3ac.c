@@ -1,9 +1,7 @@
+#include "src/main/calls_0200.h"
+
 #include "src/main/arm9_globals.h"
 #pragma thumb off
-
-extern int func_02008bc4();
-extern int func_02008bd0();
-extern int func_0200b624();
 
 void func_0200f3ac(void)
 

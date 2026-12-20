@@ -1,4 +1,5 @@
-extern void func_0200a5e0(unsigned int, unsigned int);
+#include "src/main/calls_0200.h"
+
 extern void func_0200b1a8(int);
 extern void func_02066680(int, int, unsigned int);
 

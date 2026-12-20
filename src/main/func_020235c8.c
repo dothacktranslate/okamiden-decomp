@@ -1,7 +1,6 @@
-#pragma thumb on
+#include "src/main/calls_0202.h"
 
-extern int func_02023448();
-extern int func_020234b0();
+#pragma thumb on
 
 unsigned int func_020235c8(int param_1)
 

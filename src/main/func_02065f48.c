@@ -1,4 +1,4 @@
-extern int func_02065f60();
+#include "src/main/calls_0206.h"
 
 int func_02065f48(void)
 

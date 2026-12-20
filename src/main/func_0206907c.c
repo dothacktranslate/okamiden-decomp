@@ -1,4 +1,4 @@
-extern int func_ov006_02080b7c();
+#include "src/main/calls_overlay.h"
 
 int func_0206907c(int param_1)
 

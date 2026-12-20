@@ -1,9 +1,10 @@
+#include "src/main/calls_0200.h"
+
 #include "src/main/arm9_globals.h"
 
 extern int func_0200f3ac();
 extern int func_0200f94c();
 
-extern void func_0200f430(unsigned int, unsigned int *);
 int func_0200f978(void)
 
 {

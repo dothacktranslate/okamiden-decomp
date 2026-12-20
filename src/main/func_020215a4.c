@@ -1,5 +1,6 @@
 #include "src/main/data_02078.h"
 
+/* Link the previous head into the first word before publishing the new node. */
 void func_020215a4(int param_1,int param_2,int *param_3)
 
 {

@@ -1,4 +1,5 @@
-extern int func_0200be7c(unsigned int *, int, int);
+#include "src/main/calls_0200.h"
+
 void func_0200cafc(unsigned int param_1)
 
 {

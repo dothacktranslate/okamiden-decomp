@@ -1,3 +1,4 @@
+/* Set bit 9 only for an in-range entry that already has bit 8 set. */
 void func_0205ad80(int param_1,int param_2)
 
 {

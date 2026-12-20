@@ -1,5 +1,4 @@
-extern unsigned int func_0201aa50(int, int);
-extern void func_0201aabc(int, int);
+#include "src/main/calls_0201.h"
 
 void func_0201ab0c(int address, int value)
 {

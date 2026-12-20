@@ -1,19 +1,10 @@
+#include "src/main/calls_0200.h"
+#include "src/main/calls_0201.h"
+
 extern int func_02006358();
-extern int func_020065c8();
-extern int func_02006668();
-extern int func_02006cb8();
-extern int func_02007878();
-extern int func_020078ec();
-extern int func_02007a08();
-extern int func_0200807c();
-extern int func_0200875c();
-extern int func_02008c40();
-extern int func_02008da0();
+
 extern int func_0200a2c4();
 extern int func_0200b434();
-extern int func_0200f4a0();
-extern int func_02012e3c();
-extern int func_02014954();
 
 void func_020078a4(void)
 

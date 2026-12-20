@@ -1,4 +1,5 @@
-extern unsigned char func_020108e4(unsigned int);
+#include "src/main/calls_0201.h"
+
 void func_020108c4(void)
 
 {

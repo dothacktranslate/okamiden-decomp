@@ -1,6 +1,6 @@
-#include "src/main/data_02070.h"
+#include "src/main/calls_0204.h"
 
-extern int func_02045fac();
+#include "src/main/data_02070.h"
 
 unsigned int func_02046444(void)
 

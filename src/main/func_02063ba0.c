@@ -1,10 +1,8 @@
+#include "src/main/calls_0206.h"
+
 #include "src/main/data_0207c.h"
 #include "src/main/data_027e0.h"
 
-extern void func_02063ce8(void);
-
-extern unsigned int func_02063bf8(int, int, unsigned int, unsigned int);
-extern int func_02063c7c(unsigned int, unsigned int, unsigned int, unsigned int);
 void func_02063ba0(unsigned int param_1,unsigned int param_2,unsigned int param_3,unsigned int param_4,
                  int param_5)
 

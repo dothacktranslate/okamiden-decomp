@@ -1,4 +1,4 @@
-extern int func_02038d88();
+#include "src/main/calls_0203.h"
 
 void func_02038e34(unsigned int param_1,unsigned int param_2,unsigned int param_3,unsigned int param_4)
 

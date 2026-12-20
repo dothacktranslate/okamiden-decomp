@@ -1,9 +1,7 @@
-#include "src/main/data_02074.h"
+#include "src/main/calls_0201.h"
+#include "src/main/calls_0204.h"
 
-extern int func_02019064();
-extern int func_0204626c();
-extern int func_02046960();
-extern int func_02047d64();
+#include "src/main/data_02074.h"
 
 unsigned int func_0204eaa0(unsigned int param_1,int param_2,unsigned int param_3,unsigned int param_4)
 {

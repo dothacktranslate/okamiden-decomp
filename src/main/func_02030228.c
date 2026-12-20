@@ -1,6 +1,7 @@
+#include "src/main/calls_0203.h"
+
 #include "src/main/data_02072.h"
 extern void func_02032af0(int);
-extern void func_02030294(void);
 
 unsigned int *func_02030228(unsigned int *object)
 {

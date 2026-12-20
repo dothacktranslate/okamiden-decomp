@@ -1,12 +1,12 @@
+#include "src/main/calls_0200.h"
+
 #ifndef true
 #define true 1
 #endif
 
 extern int WaitByLoop();
-extern int func_020068c0();
+
 extern int func_02006978();
-extern int func_02008b6c();
-extern int func_02008b80();
 
 void func_020147f4(unsigned int param_1,unsigned int *param_2)
 

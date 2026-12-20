@@ -1,9 +1,8 @@
+#include "src/main/calls_0205.h"
+
 #ifndef true
 #define true 1
 #endif
-
-extern int func_02050ab0();
-extern int func_02050d78();
 
 int func_02050c18(int param_1,unsigned char *param_2,unsigned int param_3,int param_4)
 

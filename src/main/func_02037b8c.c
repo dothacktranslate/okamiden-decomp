@@ -1,4 +1,4 @@
-extern void func_02065dd4(unsigned int *, int);
+#include "src/main/calls_0206.h"
 
 void func_02037b8c(int address, int index)
 {

@@ -1,7 +1,7 @@
-#include "src/main/data_02074.h"
+#include "src/main/calls_0204.h"
+#include "src/main/calls_0205.h"
 
-extern int func_0204b744();
-extern int func_0205411c();
+#include "src/main/data_02074.h"
 
 void func_0204b820(unsigned int param_1,unsigned int param_2,unsigned int param_3)
 

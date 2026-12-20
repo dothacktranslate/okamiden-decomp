@@ -1,12 +1,11 @@
-extern int func_02008e98();
+#include "src/main/calls_0200.h"
 
 #ifndef true
 #define true 1
 #endif
 
-extern int func_02008b6c();
 extern int func_02008be8();
-extern int func_02008b6c();
+
 extern int func_0200947c();
 extern int func_0200f978();
 

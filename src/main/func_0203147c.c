@@ -1,7 +1,8 @@
+#include "src/main/calls_0203.h"
+
 #include "src/main/data_02072.h"
 #pragma thumb on
 
-extern int func_020314f0();
 extern int func_02031f8c();
 extern int func_02032af0();
 

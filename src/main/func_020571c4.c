@@ -1,4 +1,4 @@
-extern void func_02057204(unsigned int *);
+#include "src/main/calls_0205.h"
 
 void func_020571c4(unsigned int *object)
 {

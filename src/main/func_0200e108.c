@@ -1,5 +1,4 @@
-extern int func_0200de9c();
-extern int func_0200df6c();
+#include "src/main/calls_0200.h"
 
 void func_0200e108(unsigned int param_1,unsigned int param_2,unsigned int param_3,unsigned int param_4,
                  unsigned int param_5)

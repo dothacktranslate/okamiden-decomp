@@ -1,9 +1,9 @@
+#include "src/main/calls_0201.h"
+#include "src/main/calls_0202.h"
+
 #include "src/main/data_02078.h"
 
 typedef int code();
-
-extern int func_02015eec();
-extern int func_02021530();
 
 void func_02015ea8(unsigned int param_1)
 

@@ -1,8 +1,9 @@
+#include "src/main/calls_0202.h"
+
 #pragma thumb on
 
 typedef int code();
 
-extern int func_02021a28();
 extern int func_02032014();
 extern void func_02030208();
 extern int func_0203246c();

@@ -1,4 +1,5 @@
-extern int func_02008e58();
+#include "src/main/calls_0200.h"
+
 extern int func_0200947c();
 extern int func_0200f9c4();
 extern int func_020145c8();

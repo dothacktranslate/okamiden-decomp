@@ -1,4 +1,4 @@
-extern int func_0200b5ac();
+#include "src/main/calls_0200.h"
 
 void func_0200ad8c(void)
 
