@@ -1,2 +1,15 @@
 #pragma thumb on
-void func_02000de4(unsigned int a0,unsigned int a1,unsigned int a2){unsigned int v0,v1,v2,v3;*(unsigned int *)(a0+0U)=a2;*(unsigned int *)(a0+32U)=a2;v0=(0U);*(unsigned int *)(a0+4U)=v0;*(unsigned int *)(a0+12U)=v0;*(unsigned int *)(a0+20U)=v0;*(unsigned int *)(a0+28U)=v0;v1=-(a1);v2=(1U);v3=(v2 << 12U);*(unsigned int *)(a0+24U)=a1;*(unsigned int *)(a0+8U)=v1;*(unsigned int *)(a0+16U)=v3;return;}
+
+/* Place sine and its negative on opposite sides of the fixed-point diagonal. */
+void func_02000de4(unsigned int *matrix, unsigned int sine, unsigned int cosine)
+{
+  matrix[1] = 0;
+  matrix[3] = 0;
+  matrix[5] = 0;
+  matrix[7] = 0;
+  matrix[0] = cosine;
+  matrix[2] = -sine;
+  matrix[4] = 4096;
+  matrix[6] = sine;
+  matrix[8] = cosine;
+}
