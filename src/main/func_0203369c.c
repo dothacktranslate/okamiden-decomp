@@ -2,23 +2,20 @@
 
 #pragma thumb on
 
-typedef unsigned char undefined1;
-typedef unsigned int undefined4;
-
 extern int func_02032238();
 extern int func_0203326c();
 extern int func_01ff99b4();
 extern int func_01ff9a0c();
 
-undefined4
-func_0203369c(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,int param_4,int param_5)
+unsigned int
+func_0203369c(unsigned int *param_1,unsigned int *param_2,unsigned int param_3,int param_4,int param_5)
 
 {
-  undefined1 auStack_20 [12];
-  undefined1 auStack_2c [12];
-  undefined1 auStack_44 [24];
-  undefined1 auStack_48 [4];
-  undefined4 uVar3;
+  unsigned char auStack_20 [12];
+  unsigned char auStack_2c [12];
+  unsigned char auStack_44 [24];
+  unsigned char auStack_48 [4];
+  unsigned int uVar3;
   int iVar2;
   int iVar1;
 
@@ -32,7 +29,7 @@ func_0203369c(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,int par
   if (0 < param_5) {
     do {
       iVar1 = func_02032238(uVar3,auStack_20,auStack_2c,auStack_48,((unsigned int)(0x0000ffffu)),
-                           *(undefined4 *)(param_4 + iVar2 * 4));
+                           *(unsigned int *)(param_4 + iVar2 * 4));
       if (iVar1 != 0) {
         func_0203326c(param_3,auStack_48);
         return 1;

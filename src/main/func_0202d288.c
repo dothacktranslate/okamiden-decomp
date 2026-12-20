@@ -2,9 +2,6 @@
 
 #pragma thumb on
 
-typedef unsigned char undefined1;
-typedef unsigned int undefined4;
-
 extern int func_0202b26c();
 extern int func_0202c774();
 extern int func_0202f6e4();
@@ -12,13 +9,13 @@ extern int func_02035870();
 extern int func_02038208();
 extern int func_ov006_020a0ff0();
 
-void func_0202d288(int param_1,int param_2,int param_3,undefined4 param_4)
+void func_0202d288(int param_1,int param_2,int param_3,unsigned int param_4)
 
 {
   int iVar1;
   int iVar2;
-  undefined1 auStack_18 [4];
-  undefined4 uStack_14;
+  unsigned char auStack_18 [4];
+  unsigned int uStack_14;
 
   uStack_14 = param_4;
   iVar1 = func_0202c774(param_1,param_2 + param_3 * 0x10000);

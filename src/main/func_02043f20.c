@@ -2,12 +2,9 @@
 
 #pragma thumb on
 
-typedef unsigned char undefined1;
-typedef unsigned int undefined4;
-
 extern void func_02035924(int);
 
-undefined4 * func_02043f20(undefined1 *param_1,undefined4 param_2)
+unsigned int * func_02043f20(unsigned char *param_1,unsigned int param_2)
 
 {
 unsigned int okm19_r1; okm19_r1 = (((unsigned int)((((unsigned int)(unsigned long)(param_1)) + ((unsigned int)(0u))))));

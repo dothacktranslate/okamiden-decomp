@@ -1,9 +1,7 @@
-typedef unsigned int undefined4;
-
 extern int func_020561c4();
 extern int func_02065eec();
 
-int func_02065eb8(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+int func_02065eb8(unsigned int *param_1,unsigned int param_2,unsigned int param_3,unsigned int param_4)
 
 {
   int iVar1;

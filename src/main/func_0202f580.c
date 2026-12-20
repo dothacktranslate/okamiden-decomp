@@ -1,8 +1,7 @@
+#include "src/main/func_02035820.h"
 #include "src/main/data_02071.h"
 
-extern unsigned int func_02035820(unsigned int);
-extern void func_02035924(int);
-
+/* Both helper calls operate on the same subobject at byte offset 28. */
 unsigned int *func_0202f580(unsigned int *object)
 {
     object[0] = (unsigned int)data_02071954;

@@ -1,28 +1,12 @@
 #pragma thumb off
-typedef unsigned char undefined1;
-typedef unsigned short undefined2;
-typedef unsigned int undefined4;
-typedef unsigned long long undefined8;
-
-typedef unsigned int uint;
-typedef unsigned short ushort;
-typedef unsigned char uchar;
-typedef unsigned long ulong;
-typedef unsigned long long ulonglong;
-
-typedef int bool;
-typedef int code();
-
-extern int LZCOUNT();
 
 extern int func_020449e8();
 extern int func_02044c54();
 extern int func_02044cd0();
 extern int func_02044da8();
 
-
-void func_02044e80(undefined4 param_1,undefined4 param_2,int param_3,int param_4,undefined4 param_5,
-                 undefined4 param_6,undefined4 param_7,undefined4 param_8)
+void func_02044e80(unsigned int param_1,unsigned int param_2,int param_3,int param_4,unsigned int param_5,
+                 unsigned int param_6,unsigned int param_7,unsigned int param_8)
 
 {
   int iVar1;

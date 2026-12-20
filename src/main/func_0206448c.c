@@ -1,2 +1,9 @@
 #pragma thumb off
-void func_0206448c(unsigned int a0,unsigned int a1){unsigned int v0,v1;v0=*(volatile unsigned int *)(a0+0U);if(v0!=0U){v1=*(volatile unsigned int *)(a0+0U);*(volatile unsigned char *)(v1+64U)=a1;return;}else{return;}}
+
+/* Set byte 64 only when the referenced object exists. */
+void func_0206448c(unsigned int slot, unsigned int value)
+{
+    volatile unsigned char *volatile *object = (volatile unsigned char *volatile *)slot;
+    if (*object)
+        (*object)[64] = (unsigned char)value;
+}

@@ -1,8 +1,6 @@
 #include "src/main/data_0207d.h"
 
-typedef unsigned int undefined4;
-
-void func_02065b10(undefined4 *param_1)
+void func_02065b10(unsigned int *param_1)
 
 {
     unsigned int okm19_r1 = ((unsigned int)((*(volatile unsigned int *)(unsigned long)(((unsigned int)(unsigned long)(&data_0207da80)) + 0u))));

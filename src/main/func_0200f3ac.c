@@ -1,8 +1,6 @@
 #include "src/main/arm9_globals.h"
 #pragma thumb off
 
-typedef unsigned int uint;
-
 extern int func_02008bc4();
 extern int func_02008bd0();
 extern int func_0200b624();
@@ -12,7 +10,7 @@ void func_0200f3ac(void)
 {
   int *piVar1;
   int iVar4;
-  uint *puVar3;
+  unsigned int *puVar3;
   unsigned short *psVar2;
 
   piVar1 = (int *)data_020777e8;

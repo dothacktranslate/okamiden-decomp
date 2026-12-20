@@ -1,5 +1,3 @@
-typedef unsigned int undefined4;
-
 #ifndef true
 #define true 1
 #endif
@@ -16,7 +14,7 @@ extern int func_02056674();
 extern int func_02065eec();
 extern int func_02065f28();
 
-void func_02065c60(undefined4 *param_1)
+void func_02065c60(unsigned int *param_1)
 
 {
   int iVar2;
@@ -29,8 +27,8 @@ void func_02065c60(undefined4 *param_1)
     { iVar3 = func_02056388(iVar2,0); { if (iVar3 != 0) { do { {
       if (*(code **)(iVar3 + 0xc) != (code *)0x0) {
         (**(code **)(iVar3 + 0xc))
-                  (iVar3 + 0x20,*(undefined4 *)(iVar3 + 8),*(undefined4 *)(iVar3 + 0x10),
-                   *(undefined4 *)(iVar3 + 0x14));
+                  (iVar3 + 0x20,((unsigned int *)iVar3)[2],((unsigned int *)iVar3)[4],
+                   ((unsigned int *)iVar3)[5]);
         bVar1 = true;
       }
     } iVar3 = func_02056388(iVar2,iVar3); } while (iVar3 != 0); } } }

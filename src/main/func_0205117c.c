@@ -1,7 +1,5 @@
 #include "src/main/data_02074.h"
 
-typedef unsigned int undefined4;
-
 #ifndef true
 #define true 1
 #endif
@@ -13,7 +11,7 @@ typedef unsigned int undefined4;
 extern int func_020478f8();
 extern int func_020510d8();
 
-int func_0205117c(int param_1,int param_2,undefined4 param_3)
+int func_0205117c(int param_1,int param_2,unsigned int param_3)
 
 {
   int bVar1;
@@ -21,14 +19,14 @@ int func_0205117c(int param_1,int param_2,undefined4 param_3)
   int iVar3;
 
   bVar1 = false;
-  iVar3 = *(int *)(param_1 + 0xc);
+  iVar3 = ((int *)param_1)[3];
   if ((iVar3 == 0) && (param_2 != 0)) {
     bVar1 = true;
   }
   if (bVar1) {
     iVar3 = 1;
   }
-  func_020478f8(*(undefined4 *)(param_1 + 8),iVar3,((unsigned int)((unsigned int)&data_02074a48)));
+  func_020478f8(((unsigned int *)param_1)[2],iVar3,((unsigned int)((unsigned int)&data_02074a48)));
   iVar2 = 0;
   if (0 < iVar3) {
     do {

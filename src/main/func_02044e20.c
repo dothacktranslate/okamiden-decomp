@@ -1,25 +1,8 @@
-typedef unsigned char undefined1;
-typedef unsigned short undefined2;
-typedef unsigned int undefined4;
-typedef unsigned long long undefined8;
-
-typedef unsigned int uint;
-typedef unsigned short ushort;
-typedef unsigned char uchar;
-typedef unsigned long ulong;
-typedef unsigned long long ulonglong;
-
-typedef int bool;
-typedef int code();
-
-extern int LZCOUNT();
-
 extern int func_020449e8();
 extern int func_02044b6c();
 extern int func_02044bf4();
 
-
-void func_02044e20(int param_1,undefined4 param_2,int param_3,undefined4 param_4,undefined4 param_5)
+void func_02044e20(int param_1,unsigned int param_2,int param_3,unsigned int param_4,unsigned int param_5)
 
 {
   int iVar1;

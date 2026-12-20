@@ -1,11 +1,9 @@
 #include "src/main/data_02073.h"
 
-typedef unsigned int undefined4;
-
 extern int func_020460b4();
 extern int func_02047714();
 
-void func_020478f8(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+void func_020478f8(unsigned int param_1,unsigned int param_2,unsigned int param_3)
 
 {
   int iVar1;

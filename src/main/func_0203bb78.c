@@ -1,8 +1,6 @@
 #include "src/main/data_02072.h"
 
-typedef unsigned int undefined4;
-
-void func_0203bb78(undefined4 *param_1)
+void func_0203bb78(unsigned int *param_1)
 
 {
     (param_1)[2] = (unsigned int)(((unsigned int)(0u)));

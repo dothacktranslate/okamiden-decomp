@@ -4,7 +4,6 @@
 
 extern void func_0203d2c0(int);
 extern void func_0203d850(int);
-extern int func_02041034();
 extern void func_0204106c(void);
 
 extern void func_02041038(int, int);

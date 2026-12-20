@@ -1,16 +1,14 @@
 #include "src/main/data_02074.h"
 
-typedef unsigned int undefined4;
-
 extern int func_02019064();
 extern int func_0204626c();
 extern int func_02046960();
 extern int func_02047d64();
 
-undefined4 func_0204eaa0(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+unsigned int func_0204eaa0(unsigned int param_1,int param_2,unsigned int param_3,unsigned int param_4)
 {
   int iVar1;
-  undefined4 uVar2;
+  unsigned int uVar2;
 
   iVar1 = func_02019064(param_2,(int)(*(signed char *)((unsigned int)&data_02074564)));
   if (iVar1) {

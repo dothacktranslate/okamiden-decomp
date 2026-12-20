@@ -1,5 +1,4 @@
 #include "src/main/arm9_globals.h"
-typedef unsigned int undefined4;
 
 extern int func_0200f3ac();
 extern int func_0200f94c();
@@ -8,11 +7,11 @@ extern void func_0200f430(unsigned int, unsigned int *);
 int func_0200f978(void)
 
 {
-  undefined4 *puVar1;
+  unsigned int *puVar1;
   int iVar2;
-  undefined4 in_r3;
+  unsigned int in_r3;
   int iStack_10;
-  undefined4 uStack_c;
+  unsigned int uStack_c;
 
   uStack_c = in_r3;
   iVar2 = func_0200f94c(((unsigned int)((unsigned int)&func_0200f430)),&iStack_10);

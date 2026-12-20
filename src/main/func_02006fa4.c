@@ -1,7 +1,5 @@
 #include "src/main/data_02075.h"
 
-typedef unsigned int undefined4;
-
 extern int func_02006acc();
 extern int func_02006bac();
 extern int func_02007050();
@@ -19,11 +17,11 @@ void func_02006fa4(void)
   iVar1 = **(int **)(((unsigned int)((unsigned int)&data_02075564)) + 8);
   func_020072c8();
   func_020075b8(iVar1);
-  if (*(int *)(iVar1 + 0x78) != 0) {
-    func_02006acc(*(int *)(iVar1 + 0x78),iVar1);
+  if (((int *)iVar1)[30] != 0) {
+    func_02006acc(((int *)iVar1)[30],iVar1);
   }
   func_02006bac(iVar1);
-  *(undefined4 *)(iVar1 + 100) = 2;
+  ((unsigned int *)iVar1)[25] = 2;
   func_02007050(iVar1 + 0x9c);
   func_020072f8();
   func_0200710c();

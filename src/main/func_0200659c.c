@@ -1,3 +1,4 @@
+/* Keep the extra register read before restoring the saved interrupt state. */
 unsigned int func_0200659c(unsigned int mask)
 {
     volatile unsigned short *master = (volatile unsigned short *)0x04000208;
