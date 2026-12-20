@@ -1,2 +1,48 @@
 #pragma thumb off
-unsigned int func_02003f34(void){unsigned int v0,v1,v2,v3,v4,v5,v6,v7,v8,v9,v10,v11,v12,v13;v0=67112960U;v1=*(unsigned int *)(v0+0U);v2=*(unsigned short *)(v0+12U);v3=(v1 & 7U);if((int)v3<(int)5U){v4=(v2 & 60U);v5=(v4 >> 2U);v6=(v5 << 14U);v7=(v6 + 102760448U);return v7;}else{v8=(v2 & 128U);if(v8!=0U){v9=(0U);return v9;}else{v10=(v2 & 60U);v11=(v10 >> 2U);v12=(v11 << 14U);v13=(v12 + 102760448U);return v13;}}}
+
+/* Use mask 7U to isolate the selected bits. */
+unsigned int func_02003f34(void)
+{
+  unsigned int word;
+  unsigned int word2;
+  unsigned int word3;
+  unsigned int word4;
+  unsigned int word5;
+  unsigned int word6;
+  unsigned int word7;
+  unsigned int output;
+  unsigned int word8;
+  unsigned int output2;
+  unsigned int word9;
+  unsigned int word10;
+  unsigned int word11;
+  unsigned int output3;
+  word = 67112960U;
+  word2 = ((unsigned int *) word)[0];
+  word3 = ((unsigned short *) word)[6];
+  word4 = word2 & 7U;
+  if (((int) word4) >= ((int) 5U))
+  {
+    word8 = word3 & 128U;
+    if (word8 == 0U)
+    {
+      word9 = word3 & 60U;
+      word10 = word9 >> 2U;
+      word11 = word10 << 14U;
+      output3 = word11 + 102760448U;
+      return output3;
+    }
+    {
+      output2 = 0U;
+      return output2;
+    }
+  }
+  else
+  {
+    word5 = word3 & 60U;
+    word6 = word5 >> 2U;
+    word7 = word6 << 14U;
+    output = word7 + 102760448U;
+    return output;
+  }
+}
