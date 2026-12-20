@@ -11,11 +11,11 @@ typedef unsigned char u8;
 typedef struct {
     s16 a;
     s16 b;
-} Entry;
+} Func0203aListEntry;
 
 typedef struct {
     s32 unk0;
-    Entry *entries;
+    Func0203aListEntry *entries;
     s32 count;
     u32 capacity;
 } List;

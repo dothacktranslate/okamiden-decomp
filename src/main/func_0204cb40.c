@@ -1,7 +1,9 @@
+#include "src/main/api_0204.h"
+
 #pragma thumb off
 
 extern int func_0204c980();
-extern int func_0204c9c8();
+
 extern int func_0204c9fc();
 
 void func_0204cb40(int param_1,int param_2,unsigned int param_3,unsigned int param_4)

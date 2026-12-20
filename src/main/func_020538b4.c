@@ -1,8 +1,8 @@
+#include "src/main/api_02018.h"
+
 #include "src/main/calls_0205.h"
 
 #include "src/main/data_02070.h"
-
-extern int func_02018d9c();
 
 void func_020538b4(int param_1)
 
@@ -17,7 +17,7 @@ void func_020538b4(int param_1)
   iVar4 = 0;
   do {
     uVar5 = *(unsigned int *)(iVar1 + iVar4 * 4);
-    uVar2 = func_02018d9c(uVar5);
+    uVar2 = func_02018d9c((char *)(uVar5));
     uVar2 = func_02050028(param_1,uVar5,uVar2);
     *(unsigned int *)(((int *)param_1)[4] + iVar4 * 4 + 0xa0) = uVar2;
     iVar3 = *(int *)(((int *)param_1)[4] + iVar4 * 4 + 0xa0);

@@ -1,9 +1,8 @@
+#include "src/main/api_0200.h"
+
 #include "src/main/calls_0200.h"
 
 #pragma thumb off
-
-extern int func_0200ace8();
-extern int func_0200ad8c();
 
 /* A zero result from func_0200adfc skips the subsequent call to func_0200adb4. */
 int func_0200a92c(unsigned int param_1)

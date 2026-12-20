@@ -1,7 +1,8 @@
+#include "src/main/api_0206.h"
+
 #include "src/main/calls_0200.h"
 
 extern void func_0200b1a8(int);
-extern void func_02066680(int, int, unsigned int);
 
 void func_02066730(int param_1,int param_2,unsigned int param_3,unsigned int param_4)
 

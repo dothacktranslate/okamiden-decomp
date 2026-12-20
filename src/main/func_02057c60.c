@@ -1,4 +1,4 @@
-extern int func_0200986c();
+#include "src/main/api_0200.h"
 
 void func_02057c60(int param_1)
 

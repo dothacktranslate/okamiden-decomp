@@ -1,6 +1,7 @@
+#include "src/main/api_0200.h"
+
 extern int func_02007a50();
 extern int func_02007a64();
-extern int func_02007c10();
 
 /* A zero result from func_02007a64 skips the subsequent call to func_02007a50. */
 unsigned int func_02007c24(unsigned int param_1,int param_2,int param_3)

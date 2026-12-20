@@ -1,14 +1,12 @@
+#include "src/main/api_0200.h"
+#include "src/main/api_0201.h"
+
 #include "src/main/calls_0200.h"
 #include "src/main/calls_0201.h"
 
 #include "src/main/data_02077.h"
 
 #pragma thumb off
-
-extern int func_02008c24();
-extern int func_02012f88();
-
-extern int func_02013004();
 
 void func_020143e8(void)
 

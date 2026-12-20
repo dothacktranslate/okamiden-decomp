@@ -1,9 +1,10 @@
+#include "src/main/api_0205.h"
+
 #include "src/main/calls_0205.h"
 
 #pragma thumb off
 
 extern int func_02056900();
-extern int func_0205694c();
 
 void func_02056974(unsigned short *param_1)
 

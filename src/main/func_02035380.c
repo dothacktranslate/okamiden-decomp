@@ -1,5 +1,6 @@
+#include "src/main/api_0203.h"
+
 extern int func_02035334();
-extern int func_02035870();
 
 void func_02035380(unsigned int param_1,int param_2,unsigned int param_3,unsigned int param_4)
 
@@ -10,6 +11,6 @@ void func_02035380(unsigned int param_1,int param_2,unsigned int param_3,unsigne
 
   uStack_c = param_4;
   uVar1 = func_02035334();
-  func_02035870(auStack_10,uVar1,param_2 + 4);
+  func_02035870((int *)(auStack_10), (int *)(uVar1), (int *)(param_2 + 4));
   return;
 }

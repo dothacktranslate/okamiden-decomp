@@ -1,3 +1,6 @@
+#include "src/main/api_0205.h"
+#include "src/main/api_0206.h"
+
 #ifndef true
 #define true 1
 #endif
@@ -8,11 +11,7 @@
 
 typedef int code();
 
-extern int func_02056310();
-extern int func_02056388();
-extern int func_02056674();
 extern int func_02065eec();
-extern int func_02065f28();
 
 void func_02065c60(unsigned int *param_1)
 
@@ -32,7 +31,7 @@ void func_02065c60(unsigned int *param_1)
         bVar1 = true;
       }
     } iVar3 = func_02056388(iVar2,iVar3); } while (iVar3 != 0); } } }
-    func_02056310(param_1 + 1,iVar2);
+    func_02056310((unsigned int *)(param_1 + 1), iVar2);
     iVar2 = func_02056388(param_1 + 1,0);
   } while (!(iVar2 == 0)); } }
   func_02056674(*param_1,3);

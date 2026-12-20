@@ -1,5 +1,7 @@
+#include "src/main/api_0203.h"
+
 #include "src/main/data_02072.h"
-extern void func_02032af0(int);
+
 extern void func_02032014(void);
 
 unsigned int *func_02031f64(unsigned int *object)

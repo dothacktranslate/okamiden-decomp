@@ -1,5 +1,5 @@
-extern int func_020130d0();
-extern int func_02013cc0();
+#include "src/main/api_0201.h"
+
 extern int func_02013ccc();
 
 void func_02013030(unsigned int param_1)

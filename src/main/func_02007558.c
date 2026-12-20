@@ -1,11 +1,10 @@
+#include "src/main/api_0200.h"
+
 #include "src/main/calls_0200.h"
 
 #include "src/main/data_02075.h"
 
 #pragma thumb off
-
-extern int func_02007000();
-extern int func_02007000();
 
 /* Preserve the value returned by func_02008b6c for the paired call to func_02008b80. */
 void func_02007558(unsigned int param_1)

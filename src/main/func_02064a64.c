@@ -1,7 +1,6 @@
-#include "src/main/calls_0206.h"
+#include "src/main/api_0200.h"
 
-extern int func_0200a2dc();
-extern int func_0200a364();
+#include "src/main/calls_0206.h"
 
 void func_02064a64(int param_1)
 

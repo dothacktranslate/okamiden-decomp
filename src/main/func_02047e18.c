@@ -1,13 +1,12 @@
+#include "src/main/api_02018.h"
+#include "src/main/api_0204.h"
+
 #include "src/main/calls_0201.h"
 #include "src/main/calls_0204.h"
 
-extern int func_02018d9c();
-
 extern int func_02046414();
 extern int func_02046444();
-extern int func_02046898();
 
-extern int func_02046bc4();
 extern int func_02046d10();
 
 char * func_02047e18(unsigned int param_1,unsigned int param_2,char *param_3,unsigned int param_4)
@@ -21,7 +20,7 @@ char * func_02047e18(unsigned int param_1,unsigned int param_2,char *param_3,uns
   do {
     pcVar1 = (char *)func_02019064(param_3,0x2e);
     if (pcVar1 == (char *)0x0) {
-      iVar2 = func_02018d9c(param_3);
+      iVar2 = func_02018d9c((char *)(param_3));
       pcVar1 = param_3 + iVar2;
     }
     func_02046898(param_1,param_3,(int)pcVar1 - (int)param_3);

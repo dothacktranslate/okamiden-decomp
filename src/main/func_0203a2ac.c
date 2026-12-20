@@ -2,6 +2,7 @@
 
 #include "src/main/func_0203a.h"
 
+/* Normalize the result of the entry comparison to zero or one. */
 s32 func_0203a2ac(
     void *base,
     void *other,

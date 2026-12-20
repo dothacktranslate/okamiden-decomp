@@ -1,6 +1,6 @@
-#include "src/main/calls_0204.h"
+#include "src/main/api_0204.h"
 
-extern int func_020461e8();
+#include "src/main/calls_0204.h"
 
 extern int func_02047294();
 

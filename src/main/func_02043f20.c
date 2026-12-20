@@ -1,8 +1,8 @@
+#include "src/main/func_02035820.h"
+
 #include "src/main/data_02073.h"
 
 #pragma thumb on
-
-extern void func_02035924(int);
 
 unsigned int * func_02043f20(unsigned char *param_1,unsigned int param_2)
 

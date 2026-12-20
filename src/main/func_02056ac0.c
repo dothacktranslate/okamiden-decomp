@@ -1,12 +1,12 @@
-extern int func_02056b48();
-extern int func_02056b88();
+#include "src/main/api_0205.h"
 
+/* Expose the PLTT payload after its eight-byte header, or clear the output on failure. */
 unsigned int func_02056ac0(unsigned int param_1,int *param_2,unsigned int param_3,unsigned int param_4)
 
 {
   int iVar1;
 
-  iVar1 = func_02056b88(param_1,((unsigned int)0x504c5454));
+  iVar1 = (int)func_02056b88(param_1,((unsigned int)0x504c5454));
   if (iVar1 != 0) {
     func_02056b48(iVar1 + 8);
     *param_2 = iVar1 + 8;

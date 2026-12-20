@@ -1,3 +1,4 @@
+/* Unlink the node, decrement the count and return the previous link through the first argument. */
 void func_02035870(int *param_1,int *param_2,int *param_3)
 
 {

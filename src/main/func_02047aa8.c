@@ -1,5 +1,5 @@
-extern int func_02046444();
-extern int func_02047a64();
+#include "src/main/api_0204.h"
+#include "src/main/api_02046.h"
 
 unsigned int func_02047aa8(unsigned int param_1,unsigned int param_2,unsigned int param_3)
 

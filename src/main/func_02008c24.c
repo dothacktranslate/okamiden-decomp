@@ -1,4 +1,4 @@
-extern int func_02008c34();
+#include "src/main/api_0200.h"
 
 unsigned short func_02008c24(void)
 

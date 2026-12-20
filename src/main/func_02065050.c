@@ -1,7 +1,8 @@
+#include "src/main/api_0205.h"
+
 #include "src/main/calls_0206.h"
 
 #include "src/main/data_0207d.h"
-extern void func_02056310(unsigned int *, int);
 
 void func_02065050(int address)
 {

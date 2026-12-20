@@ -1,6 +1,6 @@
-#include "src/main/calls_0200.h"
+#include "src/main/api_0200.h"
 
-extern int func_02007000();
+#include "src/main/calls_0200.h"
 
 /* Preserve the value returned by func_02008b6c for the paired call to func_02008b80. */
 int func_0200b7f0(int param_1,int param_2)

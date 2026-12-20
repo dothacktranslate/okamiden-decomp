@@ -2,6 +2,7 @@
 
 #pragma thumb off
 
+/* Double the current size when the increment fits, otherwise add the full increment. */
 void func_0204bdc4(int param_1,int param_2,unsigned int param_3,unsigned int param_4)
 
 {

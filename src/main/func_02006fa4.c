@@ -1,8 +1,8 @@
+#include "src/main/api_0200.h"
+
 #include "src/main/calls_0200.h"
 
 #include "src/main/data_02075.h"
-
-extern int func_0200710c();
 
 void func_02006fa4(void)
 

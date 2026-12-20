@@ -5,6 +5,7 @@
 
 #pragma thumb on
 
+/* Clear bit 17 of word 73 and reload the shared handle after func_0204106c. */
 void func_0204201c(int param_1)
 
 {

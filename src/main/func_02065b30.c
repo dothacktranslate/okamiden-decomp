@@ -1,5 +1,6 @@
 #include "src/main/data_0207d.h"
 
+/* Return zero for an out-of-range index. The table uses a 16-byte stride. */
 unsigned int func_02065b30(unsigned int param_1)
 
 {

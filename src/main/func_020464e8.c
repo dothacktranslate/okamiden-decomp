@@ -1,4 +1,4 @@
-extern int func_02046444();
+#include "src/main/api_02046.h"
 
 int func_020464e8(void)
 

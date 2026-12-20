@@ -1,5 +1,6 @@
 #pragma thumb off
 
+/* Search by block tag, advancing by each block's byte length. Return null if no tag matches. */
 int * func_02056b88(int param_1,int param_2)
 
 {

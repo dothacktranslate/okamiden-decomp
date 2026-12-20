@@ -1,3 +1,4 @@
+/* Count bytes up to the first NUL, excluding the terminator. */
 int func_02018d9c(char *param_1)
 
 {

@@ -1,3 +1,4 @@
+/* Convert hours, minutes and seconds to a single count of seconds. */
 int func_020109a4(int *param_1)
 
 {

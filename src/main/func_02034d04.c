@@ -1,8 +1,8 @@
+#include "src/main/api_0203.h"
+
 #include "src/main/calls_0203.h"
 
 #pragma thumb on
-
-extern int func_02034b58();
 
 unsigned int func_02034d04(int param_1,int param_2,unsigned int param_3,unsigned int param_4)
 

@@ -1,7 +1,7 @@
+#include "src/main/api_0201.h"
+
 #include "src/main/calls_0201.h"
 
-extern int func_02016050();
-extern int func_02016068();
 extern int func_02018d9c();
 
 unsigned int func_0201909c(unsigned int param_1,unsigned int param_2)

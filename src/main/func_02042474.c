@@ -1,8 +1,8 @@
+#include "src/main/api_0203.h"
+
 #include "src/main/calls_0204.h"
 
 #pragma thumb on
-
-extern int func_02039a1c();
 
 int func_02042474(int param_1)
 

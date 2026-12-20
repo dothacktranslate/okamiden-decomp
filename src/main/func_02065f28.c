@@ -1,6 +1,6 @@
-#include "src/main/calls_0200.h"
+#include "src/main/api_0200.h"
 
-extern int func_0200ab88();
+#include "src/main/calls_0200.h"
 
 void func_02065f28(void)
 

@@ -1,13 +1,10 @@
+#include "src/main/api_0200.h"
+
 #include "src/main/calls_0200.h"
 
 #ifndef true
 #define true 1
 #endif
-
-extern int func_02008be8();
-
-extern int func_0200947c();
-extern int func_0200f978();
 
 void func_0200f9c4(void)
 

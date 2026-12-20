@@ -1,5 +1,6 @@
+#include "src/main/api_0200.h"
+
 #include "src/main/data_0206d.h"
-extern unsigned short func_02008c24(void);
 
 unsigned int func_02007464(void)
 {

@@ -1,6 +1,6 @@
-#include "src/main/calls_0201.h"
+#include "src/main/api_0201.h"
 
-extern int func_02012f68();
+#include "src/main/calls_0201.h"
 
 void func_02032db4(unsigned char *object)
 {

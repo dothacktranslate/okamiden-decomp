@@ -7,17 +7,18 @@ static inline s32 list_full(List *list)
     return ((u32)list->count >= list->capacity);
 }
 
-static inline s32 entry_ended(Entry *entry)
+static inline s32 entry_ended(Func0203aListEntry *entry)
 {
     return entry->a == -1;
 }
 
+/* Append a (-1, -1) terminator only to a nonempty, unterminated list with space below the 384-entry limit. */
 void func_0203a228(void *base, s32 index)
 {
     List *list;
     s32 count;
     s32 previous;
-    Entry *entries;
+    Func0203aListEntry *entries;
     s32 ended;
 
     list = *(List **)((char *)base + 0x1F04 + index * 4);

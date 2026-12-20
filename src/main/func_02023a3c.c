@@ -1,6 +1,6 @@
-#include "src/main/data_02078.h"
+#include "src/main/api_0203.h"
 
-extern int func_02038208();
+#include "src/main/data_02078.h"
 
 unsigned int func_02023a3c(int param_1)
 

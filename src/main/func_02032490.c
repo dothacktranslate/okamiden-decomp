@@ -1,3 +1,5 @@
+#include "src/main/api_0203.h"
+
 #include "src/main/calls_0202.h"
 
 #pragma thumb on
@@ -7,7 +9,6 @@ typedef int code();
 extern int func_02032014();
 extern void func_02030208();
 extern int func_0203246c();
-extern int func_02032b04();
 
 void func_02032490(int param_1,unsigned int param_2,unsigned int param_3,unsigned int param_4)
 

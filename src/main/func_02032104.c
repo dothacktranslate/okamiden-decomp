@@ -1,5 +1,4 @@
-extern int func_020320f4();
-extern int func_020320fc();
+#include "src/main/api_0203.h"
 
 void func_02032104(int param_1,int param_2,int param_3)
 

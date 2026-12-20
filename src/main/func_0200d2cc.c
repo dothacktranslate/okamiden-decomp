@@ -1,7 +1,8 @@
+#include "src/main/api_0200.h"
+
 typedef int code();
 
 extern int func_02009b68();
-extern int func_0200b7f0();
 
 unsigned int func_0200d2cc(int *param_1,unsigned int param_2,int param_3)
 

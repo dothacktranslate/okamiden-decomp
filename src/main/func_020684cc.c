@@ -1,5 +1,6 @@
+#include "src/main/api_0206.h"
+
 extern int func_02009b68();
-extern int func_02065b30();
 
 unsigned int func_020684cc(int param_1,unsigned int param_2)
 

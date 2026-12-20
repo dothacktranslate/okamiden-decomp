@@ -1,4 +1,4 @@
-extern int func_02008c24();
+#include "src/main/api_0200.h"
 
 unsigned int func_02013150(void)
 

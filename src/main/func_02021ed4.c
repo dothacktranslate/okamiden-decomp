@@ -1,3 +1,5 @@
+#include "src/main/api_0201.h"
+
 #include "src/main/calls_0202.h"
 #include "src/main/calls_0203.h"
 
@@ -7,7 +9,6 @@
 #pragma thumb on
 
 extern int func_02009b68();
-extern int func_020154bc();
 
 unsigned int func_02021ed4(unsigned int param_1,int param_2,int param_3,unsigned int param_4)
 

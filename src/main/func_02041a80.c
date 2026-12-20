@@ -1,6 +1,6 @@
-#pragma thumb on
+#include "src/main/api_0204.h"
 
-extern int func_02041a4c();
+#pragma thumb on
 
 void func_02041a80(int param_1)
 

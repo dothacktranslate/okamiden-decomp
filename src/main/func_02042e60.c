@@ -1,13 +1,10 @@
+#include "src/main/api_0204.h"
+
 #pragma thumb on
 
 #include "src/main/func_0203a.h"
 
-extern void func_02042c8c(
-    void *context,
-    void *descriptor,
-    s32 mode
-);
-
+/* Mode 2 accepts a null descriptor. Supply the local defaults in that case. */
 void func_02042e60(
     void *context,
     Func0203aDescriptor *descriptor

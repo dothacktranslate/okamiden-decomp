@@ -1,11 +1,8 @@
+#include "src/main/api_0204.h"
+
 #pragma thumb on
 
 #include "src/main/func_0203a.h"
-
-extern void func_02042ea4(
-    void *context,
-    void *descriptor
-);
 
 void func_02042ebc(
     void *context,

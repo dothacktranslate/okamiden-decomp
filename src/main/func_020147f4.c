@@ -1,3 +1,5 @@
+#include "src/main/api_0200.h"
+
 #include "src/main/calls_0200.h"
 
 #ifndef true
@@ -5,8 +7,6 @@
 #endif
 
 extern int WaitByLoop();
-
-extern int func_02006978();
 
 void func_020147f4(unsigned int param_1,unsigned int *param_2)
 

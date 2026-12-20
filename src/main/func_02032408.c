@@ -1,8 +1,10 @@
+#include "src/main/api_0203.h"
+
 #include "src/main/calls_0203.h"
 
 #include "src/main/data_02072.h"
 #pragma thumb on
-extern unsigned int * func_02031e8c(unsigned int *);
+
 extern void func_0203246c(int);
 
 unsigned int *func_02032408(unsigned int *object, unsigned int first, unsigned int second)

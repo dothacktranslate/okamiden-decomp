@@ -1,5 +1,6 @@
+#include "src/main/api_0203.h"
+
 #pragma thumb on
-extern void func_02039564(int, unsigned int);
 
 void func_02041984(int address, unsigned int value)
 {

@@ -1,6 +1,7 @@
+#include "src/main/api_02018.h"
+
 #include "src/main/calls_0205.h"
 
-extern int func_02018d9c();
 extern int func_0204bdc4();
 
 void func_0204f64c(int param_1,unsigned int param_2)
@@ -10,7 +11,7 @@ void func_0204f64c(int param_1,unsigned int param_2)
   unsigned int *puVar2;
 
   puVar2 = ((unsigned int **)param_1)[2];
-  uVar1 = func_02018d9c(param_2);
+  uVar1 = func_02018d9c((char *)(param_2));
   uVar1 = func_02050028(param_1,param_2,uVar1);
   *puVar2 = uVar1;
   puVar2[1] = 4;

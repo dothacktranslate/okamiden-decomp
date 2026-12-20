@@ -1,6 +1,7 @@
+#include "src/main/api_0200.h"
+
 /* Locally recovered Ghidra pseudocode; not behaviorally verified. */
 
-extern void func_0200cafc(unsigned int);
 void func_02068474(int param_1)
 
 {

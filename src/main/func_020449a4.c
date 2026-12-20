@@ -1,6 +1,6 @@
-#pragma thumb off
+#include "src/main/api_0204.h"
 
-extern int func_02044998();
+#pragma thumb off
 
 unsigned int func_020449a4(unsigned int param_1,unsigned int param_2)
 

@@ -1,8 +1,9 @@
+#include "src/main/api_0200.h"
+
 #include "src/main/calls_0200.h"
 
 #include "src/main/arm9_globals.h"
 
-extern int func_0200f3ac();
 extern int func_0200f94c();
 
 int func_0200f978(void)
