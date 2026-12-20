@@ -4587,3 +4587,11 @@ src/main/func_0204e5d0.c:
 src/main/func_0204f4c0.c:
     complete
     .text       start:0x0204f4c0 end:0x0204f4f0
+
+src/main/AutoloadCallback.c:
+    complete
+    .text       start:0x02000a74 end:0x02000a78
+
+src/main/main.c:
+    complete
+    .text       start:0x02000bc4 end:0x02000be8
