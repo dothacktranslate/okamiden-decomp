@@ -1,3 +1,16 @@
 #pragma thumb off
-typedef unsigned long long Q; typedef unsigned int U;
-Q func_0201e0a4(U x){U e=1054,lo,hi;if(!x)return 0;while(!(x&0x80000000U)){x<<=1;--e;}lo=x<<21;hi=(x<<1)>>12;hi|=e<<20;return ((Q)hi<<32)|lo;}
+
+/* Normalize the leading bit before assembling the exponent and fraction. */
+unsigned long long func_0201e0a4(unsigned int value)
+{
+  if (!value)
+    return 0;
+  unsigned int exponent = 1054;
+  while (!(value & 0x80000000U))
+  {
+    value <<= 1;
+    --exponent;
+  }
+
+  return (((unsigned long long) exponent) << 52) | (((unsigned long long) (value & 0x7fffffffU)) << 21);
+}

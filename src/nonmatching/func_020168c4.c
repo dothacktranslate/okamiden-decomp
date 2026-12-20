@@ -1,3 +1,14 @@
 #pragma thumb off
-typedef unsigned long long Q; typedef unsigned int U;
-U func_020168c4(U lo,U hi){Q x=((Q)hi<<32)|lo;x=x-((x>>1)&0x5555555555555555ULL);x=(x&0x3333333333333333ULL)+((x>>2)&0x3333333333333333ULL);x=(x+(x>>4))&0x0f0f0f0f0f0f0f0fULL;x+=x>>8;x+=x>>16;return ((U)x+(U)(x>>32))&255U;}
+
+/* Count set bits in two words by combining adjacent bit groups. */
+unsigned int func_020168c4(unsigned int low, unsigned int high)
+{
+  unsigned long long bits = (((unsigned long long) high) << 32) | low;
+  bits -= (bits >> 1) & 0x5555555555555555ULL;
+  bits = (bits & 0x3333333333333333ULL) + ((bits >> 2) & 0x3333333333333333ULL);
+  bits = (bits + (bits >> 4)) & 0x0f0f0f0f0f0f0f0fULL;
+  bits += bits >> 8;
+  bits += bits >> 16;
+  bits += bits >> 32;
+  return ((unsigned int) bits) & 127U;
+}
