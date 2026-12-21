@@ -4599,3 +4599,7 @@ src/main/main.c:
 src/main/func_02001ddc.c:
     complete
     .text       start:0x02001ddc end:0x02001f00
+
+src/main/func_020694dc.c:
+    complete
+    .text       start:0x020694dc end:0x020694f4

@@ -4,22 +4,22 @@ OKAMIDEN DECOMPILATION PROGRESS
 Primary Stable V2 progress
 --------------------------
 Fuzzy-equivalent code:
-  247465.636425 / 431680
-  57.326176%
+  247469.836425 / 431680
+  57.327149%
 
 Fuzzy-equivalent functions:
-  2335.551976 / 3245
-  71.973867%
+  2335.726976 / 3245
+  71.979260%
 
 Strict exact progress
 ---------------------
 Exact code:
-  42134 / 431680
-  9.760471%
+  42158 / 431680
+  9.766030%
 
 Exact functions:
-  1138 / 3245
-  35.069337%
+  1139 / 3245
+  35.100154%
 
 decomp.dev reporting
 --------------------
@@ -32,5 +32,5 @@ Non-exact V2 scores of 100 are exported as 99.999999 only in
 the decomp.dev report so they remain fuzzy until authoritative
 exact validation promotes them.
 
-V2 fuzzy rows          : 2099
+V2 fuzzy rows          : 2098
 V2 100% rows clamped   : 0
