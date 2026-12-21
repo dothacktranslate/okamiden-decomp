@@ -1140,3 +1140,4 @@ src/main/func_0204f4c0.c	-O3 -interworking
 src/main/func_0204cf2c.c	-O2 -interworking
 src/main/AutoloadCallback.c	-O1 -interworking
 src/main/main.c	-O1 -interworking
+src/main/func_02001ddc.c	-O2 -interworking

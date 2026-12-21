@@ -4595,3 +4595,7 @@ src/main/AutoloadCallback.c:
 src/main/main.c:
     complete
     .text       start:0x02000bc4 end:0x02000be8
+
+src/main/func_02001ddc.c:
+    complete
+    .text       start:0x02001ddc end:0x02001f00
