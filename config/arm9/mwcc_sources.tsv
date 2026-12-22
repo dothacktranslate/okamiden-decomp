@@ -1142,3 +1142,5 @@ src/main/AutoloadCallback.c	-O1 -interworking
 src/main/main.c	-O1 -interworking
 src/main/func_02001ddc.c	-O2 -interworking
 src/main/func_020694dc.c	-O2 -interworking
+src/main/func_02021f44.c	-O1,p -interworking
+src/main/func_020449c0.c	-O2 -interworking
