@@ -4615,3 +4615,15 @@ src/main/func_020449c0.c:
 src/main/func_02014be8.c:
     complete
     .text       start:0x02014be8 end:0x02014c10
+
+src/main/func_0205815c.c:
+    complete
+    .text       start:0x0205815c end:0x020581b0
+
+src/main/func_020581dc.c:
+    complete
+    .text       start:0x020581dc end:0x02058230
+
+src/main/func_020642b4.c:
+    complete
+    .text       start:0x020642b4 end:0x020642f8

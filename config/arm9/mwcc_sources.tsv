@@ -1145,3 +1145,6 @@ src/main/func_020694dc.c	-O2 -interworking
 src/main/func_02021f44.c	-O1,p -interworking
 src/main/func_020449c0.c	-O2 -interworking
 src/main/func_02014be8.c	-O2 -interworking
+src/main/func_020581dc.c	-O2 -interworking
+src/main/func_0205815c.c	-O2 -interworking
+src/main/func_020642b4.c	-O3 -interworking
