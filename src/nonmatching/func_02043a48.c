@@ -1,34 +1,20 @@
-typedef unsigned char undefined1;
-typedef unsigned short undefined2;
-typedef unsigned int undefined4;
-typedef unsigned long long undefined8;
+#pragma thumb off
+#include "src/main/data_02073.h"
+#include "src/main/ds34_calls.h"
+#include "src/main/func_02035820.h"
 
-typedef unsigned int uint;
-typedef unsigned short ushort;
-typedef unsigned char uchar;
-typedef unsigned long ulong;
-typedef unsigned long long ulonglong;
-
-typedef int bool;
-typedef int code();
-
-extern int LZCOUNT();
-
-extern int func_02035924();
-
-
-undefined4 * func_02043a48(undefined4 *param_1,undefined4 param_2)
-
+/* Initialize the owner and the self-linked list before installing the final table. */
+unsigned int func_02043a48(unsigned int *obj, unsigned int owner)
 {
-  *param_1 = ((unsigned int)0x02043a90);
-  param_1[1] = param_2;
-  param_1[2] = 0;
-  param_1[4] = 0;
-  param_1[5] = 0;
-  param_1[3] = 0;
-  param_1[4] = param_1 + 4;
-  param_1[5] = param_1 + 4;
-  func_02035924(param_1 + 3);
-  *param_1 = ((unsigned int)0x02043a94);
-  return param_1;
+  obj[0] = (unsigned int) data_02073560;
+  obj[1] = owner;
+  obj[2] = 0;
+  obj[4] = 0;
+  obj[5] = 0;
+  obj[3] = 0;
+  obj[4] = (unsigned int) (obj + 4);
+  obj[5] = (unsigned int) (obj + 4);
+  func_02035924((int) (obj + 3));
+  obj[0] = (unsigned int) data_02073550;
+  return (unsigned int) obj;
 }
