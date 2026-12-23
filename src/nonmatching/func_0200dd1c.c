@@ -1,107 +1,22 @@
-typedef unsigned char undefined;
-typedef unsigned char undefined1;
-typedef unsigned short undefined2;
-typedef unsigned int undefined4;
-typedef unsigned long long undefined8;
+#pragma thumb off
+#include "src/main/ds38_calls.h"
 
-typedef unsigned int uint;
-typedef unsigned short ushort;
-typedef unsigned char uchar;
-typedef signed char sbyte;
-typedef unsigned char byte;
-
-typedef long long longlong;
-typedef unsigned long long ulonglong;
-
-typedef int bool;
-
-#ifndef true
-#define true 1
-#endif
-
-#ifndef false
-#define false 0
-#endif
-
-typedef int code();
-
-extern int LZCOUNT();
-
-#define CONCAT11(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT12(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 16) | \
-     ((unsigned int)(b) & 0xffffU))
-
-#define CONCAT13(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 24) | \
-     ((unsigned int)(b) & 0xffffffU))
-
-#define CONCAT14(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 32) | \
-     ((unsigned long long)(b) & 0xffffffffULL))
-
-#define CONCAT15(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 40) | \
-     ((unsigned long long)(b) & 0xffffffffffULL))
-
-#define CONCAT16(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 48) | \
-     ((unsigned long long)(b) & 0xffffffffffffULL))
-
-#define CONCAT17(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 56) | \
-     ((unsigned long long)(b) & 0xffffffffffffffULL))
-
-#define CONCAT21(a,b) \
-    ((((unsigned int)(a) & 0xffffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT22(a,b) \
-    ((((unsigned int)(a) & 0xffffU) << 16) | \
-     ((unsigned int)(b) & 0xffffU))
-
-#define CONCAT31(a,b) \
-    ((((unsigned int)(a) & 0xffffffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT44(a,b) \
-    ((((unsigned long long)(a)) << 32) | \
-     ((unsigned int)(b)))
-
-#define CARRY4(a,b) \
-    ((uint)(a) > (uint)(0xffffffffU - (uint)(b)))
-
-#define SCARRY4(a,b) \
-    ((((int)(a) < 0) == ((int)(b) < 0)) && \
-     (((int)((uint)(a) + (uint)(b)) < 0) != \
-      ((int)(a) < 0)))
-
-#define SBORROW4(a,b) \
-    ((((int)(a) < 0) != ((int)(b) < 0)) && \
-     (((int)((uint)(a) - (uint)(b)) < 0) != \
-      ((int)(a) < 0)))
-
-extern int func_0200dbc4();
-
-void func_0200dd1c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
-
+/* Return early when number != 0. */
+void func_0200dd1c(register unsigned int input, int input2, unsigned int input3, unsigned int input4)
 {
-  int iVar1;
-
-  *(short *)(param_2 + 0x34) = (short)param_3;
-  *(undefined4 *)(param_2 + 8) = param_1;
-  *(undefined4 *)(param_2 + 0x30) = param_1;
-  *(short *)(param_2 + 0x36) = (short)((uint)param_3 >> 0x10);
-  *(unsigned short *)(param_2 + 0x38) = param_4;
-  iVar1 = func_0200dbc4(param_2,2,1,param_4,param_4);
-  if (iVar1 != 0) {
+  int number;
+  ((short *) input2)[26] = (short) input3;
+  ((unsigned int *) input2)[2] = input;
+  ((unsigned int *) input2)[12] = input;
+  ((short *) input2)[27] = (short) (((unsigned int) input3) >> 0x10);
+  ((unsigned int *) input2)[14] = input4;
+  number = func_0200dbc4(input2, 2, 1);
+  if (number != 0)
+  {
     return;
   }
-  *(uint *)(param_2 + 0xc) = *(uint *)(param_2 + 0xc) & 0xffffffef | 0x20;
-  *(int *)(param_2 + 4) = param_2 + 0x20;
-  *(undefined4 *)(param_2 + 8) = param_1;
+  ((unsigned int *) input2)[3] = (((unsigned int *) input2)[3] & 0xffffffef) | 0x20;
+  ((int *) input2)[1] = input2 + 0x20;
+  ((unsigned int *) input2)[2] = input;
   return;
 }
