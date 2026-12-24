@@ -1,122 +1,58 @@
-typedef unsigned char undefined;
-typedef unsigned char undefined1;
-typedef unsigned short undefined2;
-typedef unsigned int undefined4;
-typedef unsigned long long undefined8;
+#pragma thumb off
+#include "src/main/ds45_calls.h"
 
-typedef unsigned int uint;
-typedef unsigned short ushort;
-typedef unsigned char uchar;
-typedef signed char sbyte;
-typedef unsigned char byte;
-
-typedef long long longlong;
-typedef unsigned long long ulonglong;
-
-typedef int bool;
-
-#ifndef true
-#define true 1
-#endif
-
-#ifndef false
-#define false 0
-#endif
-
-typedef int code();
-
-extern int LZCOUNT();
-
-#define CONCAT11(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT12(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 16) | \
-     ((unsigned int)(b) & 0xffffU))
-
-#define CONCAT13(a,b) \
-    ((((unsigned int)(a) & 0xffU) << 24) | \
-     ((unsigned int)(b) & 0xffffffU))
-
-#define CONCAT14(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 32) | \
-     ((unsigned long long)(b) & 0xffffffffULL))
-
-#define CONCAT15(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 40) | \
-     ((unsigned long long)(b) & 0xffffffffffULL))
-
-#define CONCAT16(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 48) | \
-     ((unsigned long long)(b) & 0xffffffffffffULL))
-
-#define CONCAT17(a,b) \
-    ((((unsigned long long)(a) & 0xffULL) << 56) | \
-     ((unsigned long long)(b) & 0xffffffffffffffULL))
-
-#define CONCAT21(a,b) \
-    ((((unsigned int)(a) & 0xffffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT22(a,b) \
-    ((((unsigned int)(a) & 0xffffU) << 16) | \
-     ((unsigned int)(b) & 0xffffU))
-
-#define CONCAT31(a,b) \
-    ((((unsigned int)(a) & 0xffffffU) << 8) | \
-     ((unsigned int)(b) & 0xffU))
-
-#define CONCAT44(a,b) \
-    ((((unsigned long long)(a)) << 32) | \
-     ((unsigned int)(b)))
-
-#define CARRY4(a,b) \
-    ((uint)(a) > (uint)(0xffffffffU - (uint)(b)))
-
-#define SCARRY4(a,b) \
-    ((((int)(a) < 0) == ((int)(b) < 0)) && \
-     (((int)((uint)(a) + (uint)(b)) < 0) != \
-      ((int)(a) < 0)))
-
-#define SBORROW4(a,b) \
-    ((((int)(a) < 0) != ((int)(b) < 0)) && \
-     (((int)((uint)(a) - (uint)(b)) < 0) != \
-      ((int)(a) < 0)))
-
-extern int func_0204e148();
-
-void func_0204e284(int param_1)
-
+/* Process the first iteration before testing 0 < number3. */
+void func_0204e284(int input)
 {
-  int iVar1;
-  int iVar2;
-  int iVar3;
-
-  iVar2 = *(int *)(param_1 + 0x10);
-  iVar3 = *(int *)(iVar2 + 0x54) * 10;
-  if (iVar3 == 0) {
-    iVar3 = 0x7ffffffe;
+  int inputCopy = input;
+  register int number;
+  int number2;
+  int number3;
+  number2 = ((int *) inputCopy)[4];
+  number3 = ((int *) number2)[21] * 10;
+  {
+    int branchTaken = !(!(number3 == 0));
+    if (branchTaken)
+    {
+      number3 = 0x7ffffffe;
+    }
   }
-  *(int *)(iVar2 + 0x4c) =
-       *(int *)(iVar2 + 0x4c) + (*(int *)(iVar2 + 0x44) - *(int *)(iVar2 + 0x40));
-  do {
-    iVar1 = func_0204e148(param_1);
-    iVar3 = iVar3 - iVar1;
-    if (*(char *)(iVar2 + 0x15) == '\0') break;
-  } while (0 < iVar3);
-  if (*(char *)(iVar2 + 0x15) == '\0') {
-    *(uint *)(iVar2 + 0x40) =
-         (uint)((ulonglong)((unsigned int)0x51eb851f) * (ulonglong)*(uint *)(iVar2 + 0x48) >> 0x25) *
-         *(int *)(iVar2 + 0x50);
+  ((int *) number2)[19] = ((int *) number2)[19] + (((int *) number2)[17] - ((int *) number2)[16]);
+  for (;;)
+  {
+    {
+      number = func_0204e148(inputCopy);
+      number3 = number3 - number;
+      {
+        int conditionMet = !(!(((char *) number2)[21] == '\0'));
+        if (conditionMet)
+        {
+          break;
+        }
+      }
+    }
+    if (0 >= number3)
+    {
+      break;
+    }
+  }
+
+  if (((char *) number2)[21] != '\0')
+  {
+    if (((unsigned int *) number2)[19] < 0x400)
+    {
+      ((int *) number2)[16] = ((int *) number2)[17] + 0x400;
+    }
+    else
+    {
+      ((unsigned int *) number2)[19] = ((unsigned int *) number2)[19] - 0x400;
+      ((unsigned int *) number2)[16] = ((unsigned int *) number2)[17];
+    }
     return;
   }
-  if (*(uint *)(iVar2 + 0x4c) < 0x400) {
-    *(int *)(iVar2 + 0x40) = *(int *)(iVar2 + 0x44) + 0x400;
+  else
+  {
+    ((unsigned int *) number2)[16] = ((unsigned int) ((((unsigned long long) ((unsigned int) 0x51eb851f)) * ((unsigned long long) ((unsigned int *) number2)[18])) >> 0x25)) * ((int *) number2)[20];
+    return;
   }
-  else {
-    *(uint *)(iVar2 + 0x4c) = *(uint *)(iVar2 + 0x4c) - 0x400;
-    *(undefined4 *)(iVar2 + 0x40) = *(undefined4 *)(iVar2 + 0x44);
-  }
-  return;
 }
