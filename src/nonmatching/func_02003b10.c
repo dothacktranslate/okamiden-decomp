@@ -1,6 +1,6 @@
 #pragma thumb off
 
-/* Clear the 128 selected slots in order. */
+/* Clear the 125 selected slots in order. */
 void func_02003b10(unsigned int *words)
 {
   *words = 0;
@@ -10,11 +10,11 @@ void func_02003b10(unsigned int *words)
   }
 
   *words = 0;
-  words[1] = 0;
-  words[2] = 0;
-  words[3] = 0;
   *words = 0;
   words[1] = 0;
+  words[1] = 0;
+  words[3] = 0;
+  words[2] = 0;
   words[2] = 0;
   words[3] = 0;
   *words = 0;

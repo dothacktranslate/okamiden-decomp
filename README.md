@@ -3,7 +3,7 @@
 <!-- OKAMIDEN_PROGRESS_BEGIN -->
 ## Decompilation progress
 
-![Exact functions: 35.65%](https://img.shields.io/badge/Exact%20functions-35.65%25-2878bc) ![Exact bytes: 9.98%](https://img.shields.io/badge/Exact%20bytes-9.98%25-2878bc) ![Fuzzy functions: 72.60%](https://img.shields.io/badge/Fuzzy%20functions-72.60%25-298b57) ![Fuzzy bytes: 57.70%](https://img.shields.io/badge/Fuzzy%20bytes-57.70%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: DS47](https://img.shields.io/badge/Version-DS47-8655b5)
+![Exact functions: 35.65%](https://img.shields.io/badge/Exact%20functions-35.65%25-2878bc) ![Exact bytes: 9.98%](https://img.shields.io/badge/Exact%20bytes-9.98%25-2878bc) ![Fuzzy functions: 72.60%](https://img.shields.io/badge/Fuzzy%20functions-72.60%25-298b57) ![Fuzzy bytes: 57.70%](https://img.shields.io/badge/Fuzzy%20bytes-57.70%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: DS48](https://img.shields.io/badge/Version-DS48-8655b5)
 
 | Metric | Recovered / total | Progress | [DS Decomp Studio](https://github.com/liolu/ds-decomp-studio) |
 |---|---:|---:|---:|
@@ -33,7 +33,7 @@ Exact matching is verified machine-code recovery. Fuzzy matching is a similarity
 | 90% | — | — | — | — |
 | 100% | — | — | — | — |
 
-*Last validated: 2026-12-24 — DS47.*
+*Last validated: 2026-12-24 — DS48.*
 
 <!-- OKAMIDEN_PROGRESS_END -->
 
