@@ -4663,3 +4663,15 @@ src/main/func_0203d410.c:
 src/main/func_02047674.c:
     complete
     .text       start:0x02047674 end:0x0204769c
+
+src/main/func_02035010.c:
+    complete
+    .text       start:0x02035010 end:0x02035038
+
+src/main/func_02046204.c:
+    complete
+    .text       start:0x02046204 end:0x0204626c
+
+src/main/func_02046770.c:
+    complete
+    .text       start:0x02046770 end:0x020467a0

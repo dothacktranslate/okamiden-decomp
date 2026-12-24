@@ -1,26 +1,28 @@
 #pragma thumb off
-#include "src/main/ds13_calls.h"
+#include "src/main/ds43_calls.h"
 
 /* Return the value of -1. */
 int func_0205e228(unsigned char *bytes)
 {
-  int output;
-  output = (int) (*((char *) (((unsigned int) data_02070aa8) + ((unsigned int) (*bytes)))));
-  if (output < 0)
+  int output = (int) (*((char *) (((unsigned int) data_02070aa8) + ((unsigned int) (*bytes)))));
+  if (0 > output)
   {
     return -1;
   }
-  if (!(output <= 0))
+  if (output <= 0)
   {
+    if (!(!(!((*bytes) == 9))))
+    {
+      output = -1;
+    }
+    else
+    {
+      output = (bytes[2] + 1) * 3;
+    }
     return output;
-  }
-  if ((*bytes) == 9)
-  {
-    output = (bytes[2] + 1) * 3;
   }
   else
   {
-    output = -1;
+    return output;
   }
-  return output;
 }
