@@ -3,14 +3,14 @@
 <!-- OKAMIDEN_PROGRESS_BEGIN -->
 ## Decompilation progress
 
-![Exact functions: 35.69%](https://img.shields.io/badge/Exact%20functions-35.69%25-2878bc) ![Exact bytes: 9.99%](https://img.shields.io/badge/Exact%20bytes-9.99%25-2878bc) ![Fuzzy functions: 72.62%](https://img.shields.io/badge/Fuzzy%20functions-72.62%25-298b57) ![Fuzzy bytes: 57.73%](https://img.shields.io/badge/Fuzzy%20bytes-57.73%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: DS52](https://img.shields.io/badge/Version-DS52-8655b5)
+![Exact functions: 35.69%](https://img.shields.io/badge/Exact%20functions-35.69%25-2878bc) ![Exact bytes: 9.99%](https://img.shields.io/badge/Exact%20bytes-9.99%25-2878bc) ![Fuzzy functions: 72.64%](https://img.shields.io/badge/Fuzzy%20functions-72.64%25-298b57) ![Fuzzy bytes: 57.74%](https://img.shields.io/badge/Fuzzy%20bytes-57.74%25-298b57) ![Build: verified](https://img.shields.io/badge/Build-verified-298b57) ![Version: DS54](https://img.shields.io/badge/Version-DS54-8655b5)
 
 | Metric | Recovered / total | Progress | [DS Decomp Studio](https://github.com/liolu/ds-decomp-studio) |
 |---|---:|---:|---:|
 | Exact functions | 1,158 / 3,245 | 35.69% | 1,116 / 1,138 (98.07%) |
 | Exact bytes | 43,106 / 431,680 | 9.99% | 41,400 / 42,682 (97.00%) |
-| Fuzzy function matching | — | 72.62% | — |
-| Fuzzy byte matching | — | 57.73% | — |
+| Fuzzy function matching | — | 72.64% | — |
+| Fuzzy byte matching | — | 57.74% | — |
 
 Studio checks the source of exact ARM9 C functions. Of those, 22 still need review. The 20 assembly entries are excluded.
 
@@ -33,7 +33,7 @@ Exact matching is verified machine-code recovery. Fuzzy matching is a similarity
 | 90% | — | — | — | — |
 | 100% | — | — | — | — |
 
-*Last validated: 2026-12-25 — DS52.*
+*Last validated: 2026-12-25 — DS54.*
 
 <!-- OKAMIDEN_PROGRESS_END -->
 
