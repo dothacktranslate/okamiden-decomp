@@ -1,52 +1,53 @@
 #pragma thumb off
 
-/* Return early when number2 == input. */
-void func_02006a20(int *words, int input)
+/* Insert in ascending key order, skipping a node already in the list. */
+void func_02006a20(int *list, int input)
 {
-  int inputCopy = input;
-  int number;
-  int number2;
-  for (number2 = *words; (number2 != 0) && (((unsigned int *) number2)[28] <= ((unsigned int *) inputCopy)[28]); number2 = ((int *) number2)[32])
+  int node = input;
+  int previous;
+  int current;
+  for (current = *list; (current != 0) && (((unsigned int *) current)[28] <= ((unsigned int *) node)[28]); current = ((int *) current)[32])
   {
-    if (number2 == inputCopy)
+    if (current == node)
     {
       return;
     }
   }
 
-  if (number2 == 0)
+  if (current == 0)
   {
-    number2 = words[1];
-    if (number2 == 0)
+    current = list[1];
     {
-      *words = inputCopy;
+      if (current == 0)
+      {
+        *list = node;
+      }
+      else
+      {
+        ((int *) current)[32] = node;
+      }
     }
-    else
-    {
-      ((int *) number2)[32] = inputCopy;
-    }
-    ((int *) inputCopy)[31] = number2;
-    ((unsigned int *) inputCopy)[32] = 0;
-    words[1] = inputCopy;
+    ((int *) node)[31] = current;
+    ((int *) node)[32] = 0;
+    list[1] = node;
     return;
   }
   else
   {
-    number = ((int *) number2)[31];
+    previous = ((int *) current)[31];
     {
-      int conditionMet = !(!(number == 0));
-      if (!(!conditionMet))
+      if (previous == 0)
       {
-        *words = inputCopy;
+        *list = node;
       }
       else
       {
-        ((int *) number)[32] = inputCopy;
+        ((int *) previous)[32] = node;
       }
     }
-    ((int *) inputCopy)[31] = number;
-    ((int *) inputCopy)[32] = number2;
-    ((int *) number2)[31] = inputCopy;
+    ((int *) node)[31] = previous;
+    ((int *) node)[32] = current;
+    ((int *) current)[31] = node;
     return;
   }
 }

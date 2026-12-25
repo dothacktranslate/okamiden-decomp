@@ -4679,3 +4679,11 @@ src/main/func_02046770.c:
 src/main/func_02038ba0.c:
     complete
     .text       start:0x02038ba0 end:0x02038bbc
+
+src/main/func_02007290.c:
+    complete
+    .text       start:0x02007290 end:0x020072b8
+
+src/main/func_0200ef9c.c:
+    complete
+    .text       start:0x0200ef9c end:0x0200efbc

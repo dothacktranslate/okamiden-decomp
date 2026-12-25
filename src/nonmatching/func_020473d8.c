@@ -1,10 +1,9 @@
 #pragma thumb off
-#include "src/main/ds44_calls.h"
+#include "src/main/ds55_calls.h"
 
 /* Return 0 when words[1] != 6. */
-int func_020473d8(int *words, int input, int *words2)
+int func_020473d8(int *words, register int input, int *words2)
 {
-  int inputCopy = input;
   int number;
   int number2;
   if (words[1] != 6)
@@ -14,23 +13,24 @@ int func_020473d8(int *words, int input, int *words2)
   number2 = *words;
   if (((char *) number2)[6] != '\0')
   {
-    if ((1 <= inputCopy) && (inputCopy <= ((int) ((unsigned int) ((unsigned char *) number2)[7]))))
+    if (!((1 <= input) && (input <= ((int) ((unsigned int) ((unsigned char *) number2)[7])))))
     {
-      *words2 = (number2 + 0x14) + ((inputCopy + (-1)) * 8);
-      {
-        return (int) ((unsigned int) data_020739ac);
-      }
+      return 0;
     }
-    return 0;
+    else
+    {
+      *words2 = (number2 + 0x14) + ((input + (-1)) * 8);
+      return (unsigned int) data_020739ac;
+    }
   }
   number = ((int *) number2)[4];
-  if (!((1 <= inputCopy) && (inputCopy <= ((int *) number)[9])))
   {
-    return 0;
+    int conditionMet = !(!((1 <= input) && (input <= ((int *) number)[9])));
+    if (conditionMet)
+    {
+      *words2 = *((int *) ((*((int *) ((number2 + ((input + (-1)) * 4)) + 0x14))) + 8));
+      return (*((int *) (((int *) number)[7] + ((input + (-1)) * 4)))) + 0x10;
+    }
   }
-  else
-  {
-    *words2 = *((int *) ((*((int *) ((number2 + ((inputCopy + (-1)) * 4)) + 0x14))) + 8));
-    return (*((int *) (((int *) number)[7] + ((inputCopy + (-1)) * 4)))) + 0x10;
-  }
+  return 0;
 }
